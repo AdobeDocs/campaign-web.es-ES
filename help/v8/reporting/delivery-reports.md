@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
-source-wordcount: '288'
-ht-degree: 25%
+source-wordcount: '380'
+ht-degree: 19%
 ---
 # Introducción a los informes de envío {#reports}
 
@@ -68,3 +68,28 @@ Para mostrar y administrar informes, siga estos pasos:
    Las opciones de **[!UICONTROL Ver por]** permiten filtrar por direcciones URL, etiquetas o categorías.
 
    ![Ver por opciones para filtrar direcciones URL, etiquetas o categorías](assets/manage_delivery_report_5.png){zoomable="yes"}
+
+>[!CONTEXTUALHELP]
+>id="acw_delivery_reporting_line_deliveries_overview"
+>title="Resumen del envío de LINE"
+>abstract="Vea los mensajes para entregar, los mensajes enviados y los errores de entrega para su entrega LINE."
+
+>[!CONTEXTUALHELP]
+>id="acw_delivery_reporting_line_targeted_population"
+>title="Población de destino LINE"
+>abstract="El gráfico y la tabla **Población de destino** muestran datos relativos a su audiencia de LINE: mensajes que enviar y exclusiones."
+
+>[!CONTEXTUALHELP]
+>id="acw_delivery_reporting_line_overall_stats"
+>title="Estadísticas generales de LINE"
+>abstract="El informe **Estadísticas generales** presenta datos para los mensajes de LINE enviados: resultados satisfactorios y errores."
+
+>[!CONTEXTUALHELP]
+>id="acw_delivery_reporting_line_exclusions"
+>title="Exclusiones de LINE"
+>abstract="El gráfico y la tabla **Exclusions** muestran los motivos que impidieron que los perfiles excluidos recibieran el mensaje de LINE."
+
+>[!CONTEXTUALHELP]
+>id="acw_delivery_reporting_throughput_line"
+>title="Rendimiento de entrega de LINE"
+>abstract="El informe **Delivery throughput** presenta la velocidad de entrega de los mensajes de LINE en un intervalo de tiempo especificado."
