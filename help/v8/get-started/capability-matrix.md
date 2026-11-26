@@ -52,10 +52,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: 9f6e7f05783276d217311e1b2ab6ea6bb1f8b536
 workflow-type: tm+mt
-source-wordcount: '2543'
-ht-degree: 99%
+source-wordcount: '2498'
+ht-degree: 94%
 ---
 # Web y consola de cliente de Campaign {#capabilities-matrix}
 
@@ -78,19 +78,19 @@ Utilice los vínculos proporcionados para examinar la documentación de la versi
 
 * **Calendario de marketing**. El calendario de campañas muestra todos los programas, planes, campañas y envíos en una cronología global. Esta funcionalidad solo está disponible en la consola de cliente. [Más información](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-create.html?lang=es#campaign-calendar){target="_blank"}
 * **Programas y planes** Cada campaña pertenece a un programa que, a su vez, pertenece a un plan. En la interfaz de usuario web de Campaign, todas las campañas están asociadas a un plan y programa integrados predeterminados. Solo puede crear y administrar planes y programas en la consola de cliente. [Más información](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-create.html?lang=es#work-with-plan-and-program){target="_blank"}
-* **Gestión de proveedores, presupuestos y costes**. Puede configurar los proveedores de servicios implicados en los trabajos realizados en las campañas, incluidas las estructuras de costes, y administrar los presupuestos dentro de cada programa y campaña. Esta funcionalidad solo está disponible en la consola de cliente. [Más información](https://experienceleague.adobe.com/es/docs/campaign/automation/campaign-orchestration/providers-stocks-and-budgets){target="_blank"}
+* **Gestión de proveedores, presupuestos y costes**. Puede configurar los proveedores de servicios implicados en los trabajos realizados en las campañas, incluidas las estructuras de costes, y administrar los presupuestos dentro de cada programa y campaña. Esta funcionalidad solo está disponible en la consola de cliente. [Más información](https://experienceleague.adobe.com/en/docs/campaign/automation/campaign-orchestration/providers-stocks-and-budgets){target="_blank"}
 * **Marketing distribuido** (marketing central/local). Adobe Campaign ofrece una aplicación de marketing distribuido para implementar campañas cooperativas entre entidades centrales (sedes centrales, departamentos de Marketing, y otros) y entidades locales (puntos de ventas, agencias regionales, y otros). Esta funcionalidad solo está disponible en la consola de cliente. [Más información](https://experienceleague.adobe.com/docs/campaign/automation/distributed-marketing/about-distributed-marketing.html?lang=es){target="_blank"}
 * **Administración de recursos de marketing** (MRM), objetivos, simulaciones y control de costes. Adobe Campaign ofrece una aplicación Gestor de recursos de marketing (MRM) que le permite controlar las acciones de marketing de forma colaborativa mediante la administración completa y el seguimiento en tiempo real de las tareas, los presupuestos y los recursos de marketing involucrados. Esta funcionalidad solo está disponible en la consola de cliente. [Más información](https://experienceleague.adobe.com/docs/campaign/automation/mrm/about-marketing-resource-management.html?lang=es){target="_blank"}
 * **Administración de tareas**. Como parte de la aplicación MRM, las tareas de Campaign se pueden crear, asignar, rastrear y monitorizar desde el panel de control de campañas. Esta funcionalidad solo está disponible en la consola de cliente. [Más información](https://experienceleague.adobe.com/docs/campaign/automation/mrm/creating-and-managing-tasks.html?lang=es){target="_blank"}
 
 ## Canales de comunicación {#channels-capabilities}
 
-Con la interfaz de usuario web de Campaign, puede crear, diseñar y enviar **correos electrónicos**, **SMS**, **notificaciones push** y **correos directos**, además de medir su impacto utilizando varios informes específicos, tal como se detalla [en esta sección](../msg/gs-messages.md). Sin embargo, actualmente **no** están disponibles los siguientes canales: in-app, LINE, centro de llamadas/canal personalizado, marketing social con X (Twitter).
+Con la interfaz de usuario web de Campaign, puede crear, diseñar y enviar **correos electrónicos**, **SMS**, **notificaciones push**, **correo directo**, **mensajes LINE**, **envíos del centro de llamadas** y **envíos del canal personalizado**, y medir su impacto con varios informes dedicados, como se detalla [en esta sección](../msg/gs-messages.md). Sin embargo, los siguientes canales están actualmente **no** disponibles: en la aplicación, marketing social con X (Twitter).
 
-Utilice los vínculos proporcionados para examinar la documentación de la versión 8 de Campaign (consola de cliente) y obtener más información sobre estos canales.
+Algunas funciones de canal solo están disponibles en la consola del cliente:
 
-* **Mensajería LINE**: LINE es una aplicación gratuita de mensajería instantánea, llamadas de voz y vídeo disponible en todos los sistemas operativos móviles y en PC. Adobe Campaign le permite enviar mensajes LINE únicamente desde la consola del cliente. [Más información](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/line.html?lang=es){target="_blank"}
-* **Centro de llamadas y canales personalizados**. El centro de llamadas y otros canales personalizados se pueden implementar en el entorno de Campaign. Estos canales solo pueden estar disponibles en la consola del cliente. [Más información en la documentación de la versión 7 de Campaign Classic](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/communication-channels.html?lang=es#other-channels){target="_blank"}
+* **Informes del centro de llamadas**. Los informes no están disponibles en la interfaz de usuario web para el canal del centro de llamadas. Utilice la consola del cliente para acceder a ellos. [Más información](../call-center/gs-call-center.md)
+* **Configuración de canal personalizado**. Puede crear envíos para canales personalizados en la interfaz de usuario web, pero puede configurar el canal personalizado en sí mismo en la consola del cliente. [Más información](../call-center/gs-custom-channel.md)
 * **Marketing social** con X (Twitter). Interactúa con sus clientes a través de X (Twitter) publicando mensajes y enviando mensajes directos. Esta capacidad, que viene con el complemento de marketing social, solo está disponible desde la consola del cliente. [Más información](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-tw.html?lang=es){target="_blank"}
 
 ## Páginas de destino y aplicaciones web {#Webapps-capabilities}
@@ -120,7 +120,7 @@ Los trabajos de importación y exportación en un solo paso que se describen en 
 
 Transactional messaging capabilities coming with the Message Center product package are currently not available in the new Campaign Web user interface. 
 
-Browse the [Campaign v8 (client console) documentation](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/real-time/transactional.html?lang=es){target="_blank"} and learn more about real-time messaging capabilities, such as:
+Browse the [Campaign v8 (client console) documentation](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/real-time/transactional.html){target="_blank"} and learn more about real-time messaging capabilities, such as:
 
 * Realtime message authoring and execution on email, SMS and push
 * Message enrichment and personalization
@@ -153,16 +153,16 @@ Se pueden seleccionar reglas de tipología para un envío o una plantilla de env
 Utilice los vínculos proporcionados para examinar la documentación de la versión 8 de Campaign (consola de cliente) y obtener más información sobre las reglas de tipología:
 
 <!--
-* Control rules creation. [Learn more](https://experienceleague.adobe.com/docs/campaign/automation/campaign-optimization/control-rules.html?lang=es){target="_blank"}
+* Control rules creation. [Learn more](https://experienceleague.adobe.com/docs/campaign/automation/campaign-optimization/control-rules.html){target="_blank"}
 -->
 * Creación de reglas de fatiga/presión. [Más información](https://experienceleague.adobe.com/docs/campaign/automation/campaign-optimization/pressure-rules.html?lang=es){target="_blank"}
 <!--
-* Filtering rules creation. [Learn more](https://experienceleague.adobe.com/docs/campaign/automation/campaign-optimization/filtering-rules.html?lang=es){target="_blank"}
-* Typology rules management. [Learn more](https://experienceleague.adobe.com/docs/campaign/automation/campaign-optimization/apply-rules.html?lang=es){target="_blank"}
+* Filtering rules creation. [Learn more](https://experienceleague.adobe.com/docs/campaign/automation/campaign-optimization/filtering-rules.html){target="_blank"}
+* Typology rules management. [Learn more](https://experienceleague.adobe.com/docs/campaign/automation/campaign-optimization/apply-rules.html){target="_blank"}
 -->
 * Simulación de campaña. [Más información](https://experienceleague.adobe.com/docs/campaign/automation/campaign-optimization/campaign-simulations.html?lang=es){target="_blank"}
 <!--
-* JavaScript coding for typology rules authoring. [Learn more](https://experienceleague.adobe.com/docs/campaign/automation/campaign-optimization/pressure-rules.html?lang=es#use-cases-on-pressure-rules){target="_blank"}
+* JavaScript coding for typology rules authoring. [Learn more](https://experienceleague.adobe.com/docs/campaign/automation/campaign-optimization/pressure-rules.html#use-cases-on-pressure-rules){target="_blank"}
 -->
 
 ## Flujos de trabajo {#wf-capabilities}
@@ -230,7 +230,7 @@ La administración de datos combina un conjunto de actividades para resolver pro
 
 ### Configuración del acceso de datos federado (FDA) {#fda}
 
-La configuración de Campaign y la conexión a sistemas externos están restringidas a usuarios avanzados y solo están disponibles desde la consola del cliente. [Más información](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/fda.html?lang=es){target="_blank"}
+La configuración de Campaign y la conexión a sistemas externos están restringidas a usuarios avanzados y solo están disponibles desde la consola del cliente. [Más información](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/fda.html){target="_blank"}
 
 ## Aprobaciones {#approvals-capabilities}
 
