@@ -14,18 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 9f6e7f05783276d217311e1b2ab6ea6bb1f8b536
 workflow-type: tm+mt
-source-wordcount: '172'
-ht-degree: 100%
+source-wordcount: '176'
+ht-degree: 74%
 ---
 # Introducción a los mensajes{#gs-messages}
 
-Con Adobe Campaign, puede enviar campañas de canales múltiples, incluidos correos electrónicos, SMS, notificaciones push, [WhatsApp](../whatsapp/get-started-whatsapp.md) y correo postal, y medir su impacto mediante varios informes especializados.
+Con Adobe Campaign, puede enviar campañas en canales múltiples, incluidos correos electrónicos, SMS, notificaciones push y correo directo, y medir su impacto mediante varios informes dedicados.
 
 Estos mensajes están diseñados y enviados por medio de envíos y pueden personalizarse para cada destinatario. Estos envíos pueden ser independientes o incluirse en flujos de trabajo en el contexto de una campaña de marketing. Aprenda a crear y administrar envíos en Adobe Campaign en [esta sección](gs-deliveries.md).
 
-La versión 8 de Adobe Campaign incluye los siguientes canales de envío: correos electrónicos, SMS, notificaciones push y correos directos. Otros canales, como la mensajería in-app o el marketing social con X (Twitter), aún no son compatibles.
+Adobe Campaign v8 incluye los siguientes canales de entrega: correo electrónico, SMS, notificaciones push, correo directo, LINE, centro de llamadas y canales personalizados. Otros canales, como la mensajería in-app o el marketing social con X (Twitter), aún no son compatibles.
 
 Examine las secciones siguientes para aprender a crear y enviar mensajes.
 

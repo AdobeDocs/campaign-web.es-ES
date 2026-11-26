@@ -1,7 +1,7 @@
 ---
 audience: end-user
 title: Uso de una actividad de flujo de trabajo de envío
-description: Obtenga información sobre cómo añadir una actividad de flujo de trabajo de entrega (correo electrónico, push, SMS, WhatsApp, correo directo)
+description: Obtenga información sobre cómo añadir una actividad de flujo de trabajo de entrega (correo electrónico, push, SMS, correo directo)
 exl-id: 155b40e2-1aa2-4251-bbaa-7e16e36f649e
 TQID: 'https://experienceleague.adobe.com/A58FyTL-G-NDqeY27VY8ZKw5iHg7iQ9KMdOob-yFCFM'
 product_v2:
@@ -14,14 +14,14 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 9f6e7f05783276d217311e1b2ab6ea6bb1f8b536
 workflow-type: tm+mt
-source-wordcount: '995'
-ht-degree: 40%
+source-wordcount: '987'
+ht-degree: 41%
 ---
-# Correo electrónico, SMS, WhatsApp, push, actividades de correo directo {#channel}
+# Actividades de correo electrónico, SMS, push, correo directo {#channel}
 
-Adobe Campaign Web le permite automatizar y ejecutar campañas de marketing por correo electrónico, SMS, WhatsApp, correo directo y canales push. Puede combinar actividades del canal en el lienzo del flujo de trabajo para crear flujos de trabajo entre canales que desencadenan acciones basadas en el comportamiento y los datos del cliente.
+Adobe Campaign Web le permite automatizar y ejecutar campañas de marketing por correo electrónico, SMS, correo directo y canales push. Puede combinar actividades del canal en el lienzo del flujo de trabajo para crear flujos de trabajo entre canales que desencadenan acciones basadas en el comportamiento y los datos del cliente.
 
 Por ejemplo, cree una campaña de correo electrónico de bienvenida que incluya una serie de mensajes en diferentes canales, como correo electrónico, SMS, push y correo directo. También puede enviar un correo electrónico de seguimiento después de que un cliente complete una compra o enviar un mensaje de cumpleaños personalizado a un cliente a través de SMS.
 
@@ -34,7 +34,6 @@ Mediante actividades de canal, cree campañas completas y personalizadas que inv
 >* [Crear envío de SMS independiente](../../sms/create-sms.md)
 >* [Crear envío push independiente](../../push/create-push.md)
 >* [Crear envío de correo postal independiente](../../direct-mail/create-direct-mail.md)
->* [Crear envío independiente de WhatsApp](../../whatsapp/create-whatsapp.md)
 
 ## Requisitos previos {#channel-activity-prereq}
 
@@ -81,7 +80,7 @@ Comience a crear su flujo de trabajo con las actividades relevantes:
 
 Para configurar una entrega en el contexto de un flujo de trabajo, siga los pasos a continuación:
 
-1. Agregue una actividad de canal: **[!UICONTROL Correo electrónico]**, **[!UICONTROL SMS]**, **[!UICONTROL WhatsApp]**, **[!UICONTROL Notificación push (Android)]**, **[!UICONTROL Notificación push (iOS)]** o **[!UICONTROL Correo directo]**.
+1. Agregue una actividad de canal: **[!UICONTROL Correo electrónico]**, **[!UICONTROL SMS]**, **[!UICONTROL Notificación push (Android)]**, **[!UICONTROL Notificación push (iOS)]** o **[!UICONTROL Correo directo]**.
 
 1. Seleccione **Tipo de entrega**: individual o recurrente.
 
