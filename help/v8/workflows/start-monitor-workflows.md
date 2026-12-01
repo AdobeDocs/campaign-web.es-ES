@@ -11,9 +11,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '567'
+source-wordcount: '583'
 ht-degree: 5%
 ---
 # Iniciar y monitorizar sus flujos de trabajo {#start-monitor}
@@ -23,6 +23,8 @@ Una vez creado el flujo de trabajo y diseñado las tareas que se realizan en el 
 ## Inicio del flujo de trabajo {#start}
 
 Para iniciar el flujo de trabajo, vaya al menú **[!UICONTROL Flujos de trabajo]** o a la campaña asociada y haga clic en el botón **[!UICONTROL Iniciar]** en la esquina superior derecha del lienzo.
+
+El flujo de trabajo no se puede iniciar si una actividad habilitada necesita datos de una actividad deshabilitada. [Más información](orchestrate-activities.md#manage)
 
 Una vez que se esté ejecutando el flujo de trabajo, cada actividad del lienzo se ejecuta secuencialmente hasta que se llega al final del flujo de trabajo.
 

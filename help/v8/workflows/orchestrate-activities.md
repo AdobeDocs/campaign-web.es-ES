@@ -11,9 +11,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '1791'
+source-wordcount: '1827'
 ht-degree: 9%
 ---
 # Organización de actividades {#orchestrate}
@@ -74,6 +74,10 @@ Se puede:
 * **Mover** una actividad y todos sus nodos secundarios a otra transición. Consulte [esta sección](#move).
 * Acceda a las **opciones de ejecución** de la actividad.
 * Acceda a los **registros y tareas** de la actividad.
+
+>[!NOTE]
+>
+>Una actividad deshabilitada no produce datos, por lo que no puede iniciar el flujo de trabajo si una actividad habilitada necesita estos datos, incluso con otras actividades intermedias. Para detener el flujo de trabajo en una actividad, pause la actividad en su lugar.
 
 Varias actividades **Targeting**, como **Combine** o **Deduplication**, le permiten procesar la población restante e incluirla en una transición saliente adicional. Por ejemplo, si está usando una actividad **Split**, el complemento consiste en la población que no coincide con ninguno de los subconjuntos definidos anteriormente. Para usar esta capacidad, active la opción **Generar complemento**.
 
