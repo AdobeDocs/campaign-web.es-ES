@@ -20,7 +20,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '377'
-ht-degree: 9%
+ht-degree: 23%
 ---
 # Introducción a los informes de campaña {#campaign-reports}
 
@@ -49,7 +49,7 @@ Para acceder y administrar los informes de campaña, siga estos pasos:
 
    ![Captura de pantalla que muestra el menú de la izquierda con las opciones y fichas del informe para los datos del canal](assets/manage_campaign_report_4.png){zoomable="yes"}
 
-1. En el tablero, haga clic en **[!UICONTROL Seleccionar entregas]** para segmentar una entrega específica incluida en la campaña.
+1. En el tablero, haga clic en **[!UICONTROL Envíos de Select]** para segmentar un envío específico incluido en la campaña.
 
 1. En el menú **[!UICONTROL Rendimiento de entrega]**, elija un **Inicio** y **[!UICONTROL Hora de finalización]** para centrarse en datos específicos.
 
@@ -68,19 +68,19 @@ Para acceder y administrar los informes de campaña, siga estos pasos:
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_deliveries_overview"
 >title="Información general sobre el envío"
->abstract="Ver mensajes para enviar, mensajes enviados y errores de entrega para LINE."
+>abstract="Ver mensajes para enviar, mensajes enviados y errores de envío de LINE."
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_target"
 >title="Estadísticas de público destinatario inicial"
->abstract="Revise la población de destinatarios inicial y los perfiles excluidos antes de ejecutar la entrega LINE."
+>abstract="Revise la población de destinatarios inicial y los perfiles excluidos antes de ejecutar el envío de LINE."
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_exec_stats"
 >title="Estadísticas de ejecución"
->abstract="Revise los resultados de procesamiento y entrega de los mensajes de LINE, incluidos los mensajes enviados y los errores."
+>abstract="Revise los resultados de procesamiento y envío de los mensajes de LINE, incluidos los mensajes enviados y los errores."
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_click_streams"
 >title="Flujos de clics generados"
->abstract="Vea la actividad de vínculo rastreado generada por los destinatarios de la entrega LINE."
+>abstract="Vea la actividad de vínculo rastreado generada por los destinatarios del envío de LINE."
