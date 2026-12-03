@@ -19,7 +19,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '380'
-ht-degree: 19%
+ht-degree: 21%
 ---
 # Introducción a los informes de envío {#reports}
 
@@ -57,7 +57,7 @@ Para mostrar y administrar informes, siga estos pasos:
 
    ![Menú de selección de informes en el panel izquierdo](assets/manage_delivery_report_3.png){zoomable="yes"}
 
-1. Si tu entrega es recurrente, selecciona una entrega específica sobre la que informar haciendo clic en **[!UICONTROL Seleccionar entregas]**.
+1. Si su entrega es recurrente, seleccione una entrega específica sobre la que informar haciendo clic en **[!UICONTROL Envíos de Select]**.
 
    También puede aplicar un período de tiempo a su informe seleccionando la **[!UICONTROL fecha de contacto]**.
 
@@ -71,7 +71,7 @@ Para mostrar y administrar informes, siga estos pasos:
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_deliveries_overview"
->title="Resumen del envío de LINE"
+>title="Información general de entrega de LINE"
 >abstract="Vea los mensajes para entregar, los mensajes enviados y los errores de entrega para su entrega LINE."
 
 >[!CONTEXTUALHELP]
@@ -91,5 +91,5 @@ Para mostrar y administrar informes, siga estos pasos:
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_throughput_line"
->title="Rendimiento de entrega de LINE"
+>title="Rendimiento del envío de LINE"
 >abstract="El informe **Delivery throughput** presenta la velocidad de entrega de los mensajes de LINE en un intervalo de tiempo especificado."

@@ -22,7 +22,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '389'
-ht-degree: 21%
+ht-degree: 42%
 ---
 # Introducción a los informes globales {#global-report-gs}
 
@@ -68,13 +68,13 @@ Para acceder y administrar sus informes globales, siga estos pasos:
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_deliveries_overview"
->title="Resumen del envío de LINE"
->abstract="Ver mensajes para enviar, mensajes enviados y errores de entrega para LINE."
+>title="Información general de entrega de LINE"
+>abstract="Ver mensajes para enviar, mensajes enviados y errores de envío de LINE."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_targeted_audience"
->title="Audiencia objetivo de LINE"
->abstract="Vea la audiencia a la que se dirige el envío LINE y los resultados de envío resultantes."
+>title="Público objetivo de LINE"
+>abstract="Vea el público destinatario del envío de LINE y los resultados de entrega resultantes."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_delivery_stats"
@@ -88,5 +88,5 @@ Para acceder y administrar sus informes globales, siga estos pasos:
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_throughput_line"
->title="Rendimiento de entrega de LINE"
+>title="Rendimiento del envío de LINE"
 >abstract="Ver la tasa de envío de mensajes de LINE a lo largo del tiempo."
