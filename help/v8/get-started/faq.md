@@ -24,7 +24,7 @@ En la siguiente sección se indican las preguntas más frecuentes sobre la nueva
 
 +++ ¿Qué versión de Adobe Campaign se requiere para acceder a la nueva interfaz de usuario web?
 
-Para tener acceso a la nueva interfaz de usuario, se requiere la versión 8.6 de Adobe Campaign y [Adobe Identity Management System (IMS)](https://helpx.adobe.com/es/enterprise/using/identity.html){target="_blank"} es obligatorio. Puede consultar información adicional sobre IMS [aquí](https://experienceleague.adobe.com/es/docs/campaign/technotes-ac/tn-new/migrate-users-to-ims){target="_blank"}. Para los clientes de Adobe Campaign Managed Cloud Services que busquen información adicional sobre la actualización a la nueva versión, póngase en contacto con el administrador de transición asignado.
+Para tener acceso a la nueva interfaz de usuario, se requiere la versión 8.6 de Adobe Campaign y [el sistema de administración de identidades (IMS) de Adobe](https://helpx.adobe.com/es/enterprise/using/identity.html){target="_blank"} es obligatorio. Puede consultar información adicional sobre IMS [aquí](https://experienceleague.adobe.com/es/docs/campaign/technotes-ac/tn-new/migrate-users-to-ims){target="_blank"}. Para los clientes de Adobe Campaign Managed Cloud Services que busquen información adicional sobre la actualización a la nueva versión, póngase en contacto con el administrador de transición asignado.
 
 +++
 
