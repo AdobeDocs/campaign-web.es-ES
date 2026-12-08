@@ -30,18 +30,12 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '2077'
-ht-degree: 4%
+source-wordcount: '2032'
+ht-degree: 2%
 ---
 # Aplicar temáticas al contenido del correo electrónico {#apply-email-themes}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn2"
->title="Temas en el Diseñador de correo electrónico (LA)"
->abstract="Aplique estilos y variables de temas reutilizables para mantener el contenido del correo electrónico coherente con su marca. Esta función solo está disponible para un conjunto de organizaciones (disponibilidad limitada)"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=es" text="Consulte las notas de la versión"
 
 >[!CONTEXTUALHELP]
 >id="acw_email_apply_theme"
@@ -92,11 +86,11 @@ Para definir una temática que pueda aprovechar en el contenido futuro del corre
 
 1. Para empezar, cree una nueva [plantilla de contenido](../content/create-email-templates.md).
 
-1. Seleccione la opción **[!UICONTROL Crear o editar temáticas]**.
+1. Select usa la opción **[!UICONTROL Crear o editar temáticas]**.
 
    ![Editor de plantillas de contenido que muestra la opción Crear o editar temas](assets/theme-create.png)
 
-1. Seleccione un tema de Adobe. En este ejemplo, seleccione el **[!UICONTROL tema predeterminado]** y haga clic en **[!UICONTROL Crear]**.
+1. Select y Adobe. En este ejemplo, seleccione el **[!UICONTROL tema predeterminado]** y haga clic en **[!UICONTROL Crear]**.
 
    ![Selector de temas con el tema predeterminado seleccionado y el botón Crear](assets/theme-select.png)
 
@@ -114,7 +108,7 @@ Para definir una temática que pueda aprovechar en el contenido futuro del corre
 
 1. Desde la ficha **[!UICONTROL Colores]**:
 
-   * Use el botón **[!UICONTROL Editar]** para configurar una **[!UICONTROL paleta de colores]** con colores predeterminados para su marca. Seleccione un **[!UICONTROL ajuste preestablecido]** para crear rápidamente una combinación de colores o ajustar cada color de su tema individualmente. También puede utilizar una combinación de ambos.
+   * Use el botón **[!UICONTROL Editar]** para configurar una **[!UICONTROL paleta de colores]** con colores predeterminados para su marca. Use un **[!UICONTROL ajuste preestablecido]** para crear rápidamente una combinación de colores o ajustar cada color de la temática individualmente. También puede utilizar una combinación de ambos.
 
      ![Animación de la edición de la paleta de colores del tema con ajustes preestablecidos y colores personalizados](assets/theme-colors.gif)
 
@@ -154,7 +148,7 @@ Para aplicar temáticas de estilo predeterminadas o personalizadas a una plantil
 
 1. Puede seleccionar una de las siguientes acciones:
 
-   * Seleccione una [plantilla de correo electrónico](../content/use-email-templates.md) integrada para abrir el Designer de correo electrónico. Se aplica automáticamente una temática predeterminada específica a cada plantilla.
+   * Select ha creado una [plantilla de correo electrónico](../content/use-email-templates.md) integrada para abrir el Designer de correo electrónico. Se aplica automáticamente una temática predeterminada específica a cada plantilla.
 
    * Diseña [nuevo contenido desde cero](create-email-content.md) y selecciona **[!UICONTROL Usar temas]** para comenzar con un tema de estilo predefinido.
 
@@ -226,7 +220,7 @@ Para crear un fragmento compatible con temáticas, siga los pasos a continuació
 
 1. En [!DNL Adobe Campaign], cree un fragmento visual y haga clic en **[!UICONTROL Crear]** para diseñar el contenido del fragmento. [Descubra cómo](../content/create-fragment.md#create-from-scratch)
 
-1. Seleccione **[!UICONTROL Usar temas]** para comenzar con un tema de estilo predefinido.
+1. Select **[!UICONTROL Use Themes]** para comenzar con un tema de estilo predefinido.
 
    ![Opciones de inicio de Designer de correo electrónico de fragmento con Usar temas seleccionados](assets/fragment-use-themes.png){width="100%"}
 
@@ -240,13 +234,13 @@ Para crear un fragmento compatible con temáticas, siga los pasos a continuació
 
    ![Contenido de fragmento en Designer de correo electrónico con el carril Temas que muestra el tema predeterminado](assets/fragment-default-theme.png){width="100%" align="center" zoomable="yes"}
 
-1. Puede seleccionar otras temáticas para previsualizar el contenido del fragmento. Para ello, seleccione la flecha junto al tema predeterminado y haga clic en **[!UICONTROL Seleccionar temas]**.
+1. Puede seleccionar otras temáticas para previsualizar el contenido del fragmento. Para ello, seleccione la flecha junto al tema predeterminado y haga clic en **[!UICONTROL Select themes]**.
 
-   ![Encabezado del tema con flecha y control Seleccionar temas para vista previa del fragmento](assets/fragment-select-themes.png){width="40%"}
+   ![Encabezado del tema con control de temas Select y de flecha para la vista previa del fragmento](assets/fragment-select-themes.png){width="40%"}
 
 1. Puede navegar entre las pestañas **[!UICONTROL Adobe themes]** y **[!UICONTROL Mis temáticas]**, y seleccionar hasta cinco temáticas compatibles (de ambas pestañas) para su fragmento.
 
-   ![Seleccionar cuadro de diálogo de temas compatibles con las fichas de temas de Adobe y Mis temas](assets/fragment-select-compatible-themes.png){width=70%}
+   ![Cuadro de diálogo de temas compatibles con Select con temas de Adobe y fichas Mis temas](assets/fragment-select-compatible-themes.png){width=70%}
 
    >[!CAUTION]
    >
@@ -254,11 +248,11 @@ Para crear un fragmento compatible con temáticas, siga los pasos a continuació
 
 1. Haga clic en **[!UICONTROL Cerrar]**.
 
-1. Seleccione de nuevo la flecha junto al **[!UICONTROL tema predeterminado]**. Ahora puede alternar entre los diferentes temas que acaba de seleccionar para previsualizar cada renderización de estilo.
+1. Select vuelve a mostrar la flecha junto al **[!UICONTROL tema predeterminado]**. Ahora puede alternar entre los diferentes temas que acaba de seleccionar para previsualizar cada renderización de estilo.
 
    ![Lienzo de fragmento con varios temas seleccionados para vista previa en el panel Temas](assets/fragment-selected-themes.png){width=90%}
 
-1. Vuelva a hacer clic en **[!UICONTROL Seleccionar temas]** para agregar más temas o cambiar su selección.
+1. Vuelva a hacer clic en **[!UICONTROL temas de Select]** para agregar más temas o cambiar la selección.
 
 ## Hacer una plantilla compatible con las temáticas {#theme-convertor}
 
@@ -270,7 +264,7 @@ Para crear un fragmento compatible con temáticas, siga los pasos a continuació
 
 1. Abra una [plantilla de contenido](../content/create-email-templates.md) de correo electrónico y edite su contenido con el Designer de correo electrónico.
 
-1. Seleccione el icono **[!UICONTROL Temas]** en el carril derecho y haga clic en el botón **[!UICONTROL Generar tema a partir del contenido]**.
+1. Select el icono **[!UICONTROL Temas]** en el carril derecho y haga clic en el botón **[!UICONTROL Generar tema a partir del contenido]**.
 
    ![Panel de temas con el botón Generar tema a partir del contenido resaltado](assets/generate-theme.png){width=100%}
 

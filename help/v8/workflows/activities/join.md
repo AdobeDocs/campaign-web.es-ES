@@ -10,18 +10,12 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '489'
-ht-degree: 38%
+source-wordcount: '427'
+ht-degree: 29%
 ---
 # Unirse {#join}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn5"
->title="Varias ramas de flujo de trabajo y Unirse a la actividad"
->abstract="Ahora se admiten varias ramas. En lugar de utilizar una bifurcación, puede hacer clic en Añadir rama en la barra de herramientas. También se ha mejorado la actividad AND-join. Ahora es una actividad Join genérica que le permite elegir entre las opciones de unión AND y OR."
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=es" text="Consulte las notas de la versión"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_and-join"
