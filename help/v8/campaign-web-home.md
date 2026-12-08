@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '703'
-ht-degree: 100%
+source-wordcount: '707'
+ht-degree: 89%
 ---
 # Documentación de la interfaz de usuario web de Adobe Campaign {#campaign-documentation}
 
@@ -66,13 +66,13 @@ Eche un vistazo a las mejoras más recientes del producto Adobe Campaign Web y a
 >[!BEGINTABS]
 
 
->[!TAB Versión de marzo de 2026]
+>[!TAB Versión de septiembre de 2026]
 
-Ya está aquí la versión de marzo. Ahora hay nuevas funciones y mejoras disponibles en la interfaz de usuario web de Campaign. Los aspectos destacados incluyen:
+La versión de septiembre está activa. Ahora hay nuevas funciones y mejoras disponibles en la interfaz de usuario web de Campaign. Los aspectos destacados incluyen:
 
-* **Creación de esquemas (GA)**: cree y administre esquemas directamente en la interfaz de usuario web de Campaign.
-* **Temas en el Diseñador de correo electrónico (LA)**: aplique estilos y variables de temas reutilizables para mantener el contenido del correo electrónico coherente con su marca.
-* **Mejoras en el flujo de trabajo**: las actividades de **Envío automatizado** e **Inicio** ya están disponibles y **Unirse** ahora admite la opción OR. Ahora también puede añadir varias ramas a los flujos de trabajo.
+* **Canal LINE**: cree y envíe mensajes de LINE con contenido de texto, imagen o vídeo, en envíos independientes o en flujos de trabajo, junto con sus otros canales.
+* **Tipos de aprobación adicionales**: Ahora puede requerir aprobaciones de presupuesto y de inicio de entrega para los envíos de Campaign, además de aprobaciones de contenido y objetivo.
+* **Enriquecimiento de la base de datos externa**: ahora puede enriquecer datos de una base de datos externa en la actividad **Enrichment** o **Build audience**.
 
 Para obtener una descripción general completa, consulte las notas de la versión.
 

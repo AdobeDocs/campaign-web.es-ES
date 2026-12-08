@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '2702'
+source-wordcount: '2734'
 ht-degree: 28%
 ---
 # Enriquecimiento {#enrichment}
+
+>[!CONTEXTUALHELP]
+>id="acw_homepage_welcome_rn3"
+>title="Enriquecimiento de base de datos externa"
+>abstract="Ahora puede enriquecer datos de una base de datos externa en la actividad Enrichment o Build audience."
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=es" text="Consulte las notas de la versión"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment"
@@ -144,7 +150,7 @@ Para crear un vínculo, siga estos pasos:
 
 1. Defina los criterios de reconciliación para hacer coincidir los datos del conjunto principal con el esquema vinculado. Hay dos tipos de uniones disponibles:
 
-   * **Combinación simple**: seleccione un atributo específico para hacer coincidir los datos de los dos esquemas. Haga clic en **Agregar unión** y seleccione los atributos **Source** y **Destination** que se utilizarán como criterios de reconciliación.
+   * **Combinación simple**: Select usa un atributo específico para hacer coincidir los datos de los dos esquemas. Haga clic en **Agregar unión** y seleccione los atributos **Source** y **Destination** que se utilizarán como criterios de reconciliación.
    * **Unión avanzada**: cree una unión con condiciones avanzadas. Haga clic en **Agregar unión** y haga clic en el botón **Crear condición** para abrir el modelador de consultas.
 
 Hay disponible un ejemplo de flujo de trabajo con vínculos en la sección [Ejemplos](#link-example).
@@ -160,8 +166,8 @@ Las actividades **Enrichment** y **Build audience** (query type) permiten agrega
 Para añadir campos de base de datos externos, siga estos pasos:
 
 1. En la sección **[!UICONTROL Datos de enriquecimiento]** del panel de actividad, haga clic en **[!UICONTROL Agregar campo de base de datos externo]**.
-1. Seleccione la cuenta externa de FDA que desea utilizar y, a continuación, busque o introduzca el nombre de la tabla que desee utilizar.
-1. Seleccione las columnas que necesita y haga clic en **Agregar**.
+1. Select utiliza la cuenta externa de FDA y, a continuación, busque o escriba el nombre de la tabla que desee utilizar.
+1. Select las columnas que necesita y haga clic en **Agregar**.
 
    ![Captura de pantalla que muestra el botón de base de datos externa](../assets/workflow-enrichment8.png)
 
@@ -297,7 +303,7 @@ Aquí es donde se selecciona el vínculo de colección que se utilizará como da
 
 1. Haga clic dentro del campo **Atributo**.
 1. Haga clic en **Mostrar atributos avanzados**.
-1. Seleccione el campo **Price** de la tabla **Purchases**.
+1. Select eliminó el campo **Precio** de la tabla **Compras**.
 
 <!-- ![](../assets/workflow-enrichment3.png) -->
 

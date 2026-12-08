@@ -10,18 +10,12 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '643'
-ht-degree: 20%
+source-wordcount: '593'
+ht-degree: 13%
 ---
 # Envío automatizado {#automated-delivery}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn4"
->title="Actividad de envío automatizado"
->abstract="La actividad del flujo de trabajo de envío automatizado ya está disponible en la paleta de flujo de trabajo. Puede utilizarlo para crear o ejecutar acciones de envío (preparar, enviar una prueba, preparar e iniciar, etc.) directamente en el flujo de trabajo."
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=es" text="Consulte las notas de la versión"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_automated-delivery"
@@ -37,7 +31,7 @@ La actividad **Envío automatizado** le permite crear, configurar y ejecutar acc
 Para configurar esta actividad, siga estos pasos:
 
 1. Defina la configuración de envío, [leer más](#delivery-settings)
-1. Seleccione la acción que desea realizar, [leer más](#action-to-execute)
+1. Select la acción que se va a realizar, [leer más](#action-to-execute)
 1. Configura la transición, [leer más](#transition-to-execute)
 1. Defina un script de modificación, [leer más](#script)
 
@@ -47,11 +41,11 @@ Al configurar la actividad, puede elegir de dónde proviene la entrega. Hay dos 
 
 ![Captura de pantalla que muestra el envío automatizado](../assets/automated-delivery.png){zoomable="yes"}
 
-* Seleccione **Envío explícito** cuando desee actuar sobre un envío existente, por ejemplo un envío independiente o un envío creado a partir de una campaña. Elija la entrega con el botón **Seleccionar entrega**. Cada vez que el flujo de trabajo se ejecuta y alcanza esta actividad, actúa en **la misma entrega de**. No se crea ningún nuevo envío por ejecución. La actividad reutiliza el mismo envío. Esto resulta útil cuando tiene una sola entrega que desea preparar o enviar repetidamente, por ejemplo en una programación o después de un paso de aprobación.
+* Select **Envío explícito** cuando desea actuar sobre un envío existente, por ejemplo un envío independiente o un envío creado a partir de una campaña. Elija la entrega con el botón **Select delivery**. Cada vez que el flujo de trabajo se ejecuta y alcanza esta actividad, actúa en **la misma entrega de**. No se crea ningún nuevo envío por ejecución. La actividad reutiliza el mismo envío. Esto resulta útil cuando tiene una sola entrega que desea preparar o enviar repetidamente, por ejemplo en una programación o después de un paso de aprobación.
 
 <!-- by default, the list shows unfinished deliveries in the Deliveries folder. You can browse other folders to select a delivery from another campaign. You choose the action to perform (prepare, prepare and start, send a proof, and so on).-->
 
-* Seleccione **Nuevo, creado a partir de una plantilla** cuando quiera que se cree un envío **nuevo** cada vez que se ejecute la actividad. Elija la plantilla de envío con el botón **Seleccionar plantilla**. Cada ejecución genera un nuevo envío basado en esa plantilla. Utilícelo cuando cada ejecución del flujo de trabajo deba dar como resultado su propia entrega distinta (por ejemplo, un correo electrónico por ejecución).
+* Select **Nuevo, creado a partir de una plantilla** cuando desea que se cree un envío **nuevo** cada vez que se ejecute la actividad. Elija la plantilla de envío con el botón **Select template**. Cada ejecución genera un nuevo envío basado en esa plantilla. Utilícelo cuando cada ejecución del flujo de trabajo deba dar como resultado su propia entrega distinta (por ejemplo, un correo electrónico por ejecución).
 
 <!-- Unlike the Continuous delivery activity, there is no “append” to a previous execution—each run produces a separate delivery. -->
 
@@ -59,7 +53,7 @@ Al configurar la actividad, puede elegir de dónde proviene la entrega. Hay dos 
 >
 >Las opciones **Especificadas en la transición** y **Calculadas por script**, utilizadas para casos de uso avanzados, solo se pueden configurar en la consola del cliente. Consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/automation/workflows/wf-activities/action-activities/delivery){target="_blank"}.
 
-## Seleccione la acción que desea realizar {#action-to-execute}
+## Select la acción que se va a realizar {#action-to-execute}
 
 En esta sección, elija qué hace la actividad con el envío. Estas son las opciones disponibles:
 
