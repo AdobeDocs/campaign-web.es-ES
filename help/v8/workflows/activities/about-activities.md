@@ -45,7 +45,7 @@ Todas las actividades se detallan en las secciones siguientes:
 
 Estas actividades son específicas de la segmentación. Permiten crear una o más audiencias de destino definiendo una audiencia y dividiendo o combinando estas audiencias mediante operaciones de intersección, unión o exclusión.
 
-* [Generar audiencia](build-audience.md): defina la población objetivo. Seleccione una audiencia existente o utilice el modelador de consultas para definir su propia consulta. También puede configurar **datos de enriquecimiento** (disponibles para consultas).
+* [Generar audiencia](build-audience.md): defina la población objetivo. Select crea una audiencia existente o utiliza el modelador de consultas para definir su propia consulta. También puede configurar **datos de enriquecimiento** (disponibles para consultas).
 * [Cambiar origen de datos](change-data-source.md): cambie el origen de datos de la tabla de trabajo del flujo de trabajo.
 * [Cambiar dimensión](change-dimension.md): cambie la dimensión de segmentación al crear el flujo de trabajo.
 * [Combinar](combine.md): realice la segmentación en la población entrante. Utilice una unión, una intersección o una exclusión.
