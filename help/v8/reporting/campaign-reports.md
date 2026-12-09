@@ -20,7 +20,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '377'
-ht-degree: 23%
+ht-degree: 24%
 ---
 # Introducción a los informes de campaña {#campaign-reports}
 
@@ -33,7 +33,7 @@ La lista completa de informes y las métricas asociadas para cada canal se encue
 * [Canal de campaña push](campaign-reports-push.md)
 * [Canal de campaña de correo directo](campaign-reports-direct-mail.md)
 
-## Administrar el tablero de informes {#manage-reports}
+## Administrar el panel de control de informes {#manage-reports}
 
 Para acceder y administrar los informes de campaña, siga estos pasos:
 
