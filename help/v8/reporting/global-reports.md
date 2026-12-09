@@ -22,7 +22,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '389'
-ht-degree: 42%
+ht-degree: 43%
 ---
 # Introducción a los informes globales {#global-report-gs}
 
@@ -42,7 +42,7 @@ La lista completa de informes y las métricas asociadas para cada canal están d
 * [Informes globales push](global-report-push.md)
 * [Informes globales de correo directo](global-report-direct.md)
 
-## Administrar el tablero de informes {#manage-reports}
+## Administrar el panel de control de informes {#manage-reports}
 
 Para acceder y administrar sus informes globales, siga estos pasos:
 
