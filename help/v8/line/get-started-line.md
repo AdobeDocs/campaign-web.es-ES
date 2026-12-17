@@ -25,7 +25,7 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '213'
 ht-degree: 17%

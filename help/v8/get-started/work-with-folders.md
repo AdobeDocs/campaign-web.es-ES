@@ -11,7 +11,7 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '837'
 ht-degree: 100%

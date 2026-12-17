@@ -14,7 +14,7 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '740'
 ht-degree: 3%
@@ -41,17 +41,17 @@ Para realizar un nuevo envío personalizado independiente, siga estos pasos prin
 
 En primer lugar, debe configurar el canal personalizado. Estos son los pasos principales que se deben seguir en la consola del cliente. Estos pasos son comunes a los canales externos y API personalizados:
 
-1. Configure el esquema para añadir el nuevo canal a la lista de canales disponibles. [Más información](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html?lang=es#configure-schema){target="_blank"}
-1. Cree una nueva cuenta externa de enrutamiento. [Más información](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html?lang=es#create-ext-account){target="_blank"}
-1. Cree una nueva plantilla de envío asociada al nuevo canal. [Más información](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html?lang=es#create-template){target="_blank"}
+1. Configure el esquema para añadir el nuevo canal a la lista de canales disponibles. [Más información](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html#configure-schema){target="_blank"}
+1. Cree una nueva cuenta externa de enrutamiento. [Más información](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html#create-ext-account){target="_blank"}
+1. Cree una nueva plantilla de envío asociada al nuevo canal. [Más información](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html#create-template){target="_blank"}
 
-Los canales de API personalizados requieren una configuración adicional. [Más información](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html?lang=es#api-additional){target="_blank"}
+Los canales de API personalizados requieren una configuración adicional. [Más información](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html#api-additional){target="_blank"}
 
 ## Creación de la entrega{#create-delivery}
 
 Siga estos pasos para crear la entrega y configurar sus propiedades:
 
-1. Seleccione el menú **[!UICONTROL Envíos]** y haga clic en el botón **[!UICONTROL Crear envío]**.
+1. Select el menú **[!UICONTROL Envíos]** y haga clic en el botón **[!UICONTROL Crear envío]**.
 
 1. Elija el canal personalizado que desee, seleccione la plantilla asociada y haga clic en **[!UICONTROL Crear envío]** para confirmar.
 
@@ -67,7 +67,7 @@ Para obtener más información sobre la creación de envíos, consulte la [docum
 
 Ahora, debe definir la audiencia a la que desea dirigirse.
 
-1. En la sección **[!UICONTROL Audiencia]** del panel de envío, haga clic en **[!UICONTROL Seleccionar audiencia]**.
+1. En la sección **[!UICONTROL Audiencia]** del panel de envío, haga clic en **[!UICONTROL Audiencia de Select]**.
 
 1. Elija una audiencia existente o cree la suya propia.
 
@@ -93,7 +93,7 @@ Ahora, vamos a editar el contenido del envío.
 
 1. En el panel de envío, haga clic en el botón **[!UICONTROL Editar contenido]**.
 
-1. Rellene los campos según sea necesario. Para aprender a configurar esta pantalla, consulte esta [página](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html?lang=es#api-additional-screen){target="_blank"}.
+1. Rellene los campos según sea necesario. Para aprender a configurar esta pantalla, consulte esta [página](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html#api-additional-screen){target="_blank"}.
 
    ![Captura de pantalla que muestra los atributos y las opciones de configuración para el canal API.](assets/cc-content-attributes-api.png)
 
@@ -121,7 +121,7 @@ Cuando el contenido de la entrega está listo, se puede obtener una vista previa
 
 1. En la página de contenido de la entrega, haga clic en el botón **[!UICONTROL Simular contenido]** y seleccione perfiles de prueba.
 
-1. En el lado derecho, haga clic en **Abrir vista previa**. Esta capacidad debe configurarse con JSSP. Consulte [esta página](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html?lang=es#api-additional-preview){target="_blank"}.
+1. En el lado derecho, haga clic en **Abrir vista previa**. Esta capacidad debe configurarse con JSSP. Consulte [esta página](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html#api-additional-preview){target="_blank"}.
 
    ![Captura de pantalla que muestra la opción de simular contenido en la página de entrega de contenido para la API](assets/cus-simulate-api.png){zoomable="yes"}
 
