@@ -19,7 +19,7 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '233'
 ht-degree: 100%

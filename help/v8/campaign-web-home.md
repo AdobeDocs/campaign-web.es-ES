@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f151003c2cda09a454a8280720c92dd0e84fb1d1
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 89%
+source-wordcount: '752'
+ht-degree: 84%
 ---
 # Documentación de la interfaz de usuario web de Adobe Campaign {#campaign-documentation}
 
@@ -77,6 +77,13 @@ La versión de septiembre está activa. Ahora hay nuevas funciones y mejoras dis
 Para obtener una descripción general completa, consulte las notas de la versión.
 
 [![Botón Más información](assets/do-not-localize/learn-more-button.svg)](../v8/rn/release-notes.md)
+
+
+>[!TAB Compañero de trabajo en la web de Campaign]
+
+Ahora puede usar **Adobe Coworker** con Campaign Web. Pida en el lenguaje diario encontrar campañas, flujos de trabajo y envíos, crear y monitorizar flujos de trabajo, crear y actualizar envíos y explorar el modelo de datos con su aprobación antes de cualquier cambio.
+
+[![Botón Más información](assets/do-not-localize/learn-more-button.svg)](get-started/coworker.md)
 
 
 >[!TAB Generar contenido]

@@ -1,11 +1,11 @@
 ---
-title: Trabajo con IA
-description: Utilice Adobe Coworker en Campaign Web para explorar, crear y supervisar su instancia de Adobe Campaign con lenguaje natural
+title: Lo que puede hacer
+description: Descubra lo que Adobe Coworker puede hacer en Adobe Campaign con mensajes de ejemplo, los mensajes que sugiere en cada página y un ejemplo
 feature: Overview
 role: User
 level: Beginner
 mini-toc-levels: 2
-exl-id: e2a28ef3-b673-40db-b554-386f112d2d01
+exl-id: 5a2eb212-5bd7-48db-9631-849e7920d7e2
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
@@ -34,117 +34,32 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
+source-git-commit: df4469c72d42165c5edc7cfe60d59a556322f2f4
 workflow-type: tm+mt
-source-wordcount: '2485'
-ht-degree: 0%
+source-wordcount: '1507'
+ht-degree: 1%
 ---
-# Trabajo con IA {#ai-features}
+# Lo que puede hacer {#what-you-can-do}
 
 >[!BEGINSHADEBOX]
 
-**En esta página:** Aprenda a abrir Adobe Coworker desde la web de Campaign, lo que puede pedirle que haga en su instancia de Adobe Campaign, lo que le solicita que comience con y qué protecciones le mantienen en control.
+**En esta página:** Aprenda lo que puede pedirle a su compañero que haga en Adobe Campaign, qué le pide que comience y cómo una sola conversación pasa de una idea a un correo electrónico de oferta.
 
 >[!ENDSHADEBOX]
 
-Adobe Coworker es la experiencia de conversación de Adobe para el trabajo de experiencia del cliente. En Campaign Web, se describe lo que se necesita en el lenguaje cotidiano y el colaborador busca, crea, comprueba e informa sobre objetos de Campaign reales, como flujos de trabajo, envíos, informes y el modelo de datos. Solicita su aprobación antes de que cambie algo.
-
-El compañero se conecta a la instancia de Campaign a través del servidor MCP de Campaign y siempre trabaja con su propio inicio de sesión de Adobe y permisos de Campaign.
-
-## Navegación rápida {#quick-navigation}
-
-Utilice estos vínculos agrupados para ir al tema que necesita:
-
-* **Inteligencia artificial aplicada a la conversación y Compañero de trabajo:** [Acerca de Compañero de trabajo](#about-cx-coworker), [Acceder a Compañero de trabajo](#access-coworker), [Cómo funciona](#how-it-works), [Introducción](#get-started)
-* **Habilidades:** [Lo que puedes hacer](#what-you-can-do), [Mensajes sugeridos](#suggested-prompts), [Ejemplo: de idea a correo electrónico de oferta](#example)
-* **Control y seguridad:** [Protecciones integradas](#guardrails), [Ámbito actual](#scope)
-* **Ayuda:** [Preguntas frecuentes](#faq)
-
-## Acerca de Coworker {#about-cx-coworker}
-
-Coworker es la experiencia de conversación de Adobe que se integra con sus aplicaciones empresariales para ayudarle a trabajar de forma más eficiente, automatizando la experiencia del cliente y los flujos de trabajo de marketing en sus aplicaciones de Adobe. En lugar de ejecutar los pasos de configuración manuales de uno en uno, se describe un objetivo empresarial en lenguaje natural y el colaborador planifica, ejecuta y valida el trabajo.
-
-Obtenga más información en la documentación de Coworker:
-
-* [Empiece a usar el chat de compañeros](https://experienceleague.adobe.com/es/docs/coworker/content/chat/ui-guide){target="_blank"}; aprenda a acceder al chat de compañeros y navegar por él, y averigüe dónde está disponible cada experiencia.
-* [Casos de uso de chat con compañeros](https://experienceleague.adobe.com/es/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}: todas las habilidades de Campaign, las herramientas subyacentes y los mensajes de ejemplo.
-
-## Acceder a Compañero {#access-coworker}
-
-Puede utilizar Coworker con Adobe Campaign de dos maneras:
-
-* **En el sitio web de Campaign:** Abra Colaborador directamente desde la interfaz web de Campaign, en el panel derecho.
-* **En la aplicación Coworker:** Abra Coworker como una experiencia independiente de página completa.
-
-Para ambas opciones, se trabaja con la instancia de Campaign a la que está conectado.
-
-### Abrir Compañero desde la web de Campaign {#access-campaign-web}
-
-1. En el sitio web de Campaign, haga clic en el icono **[!UICONTROL Preguntar al compañero]** de la barra superior.
-
-   ![](assets/coworker-ask-icon.png){width="100%"}
-
-1. El panel **[!UICONTROL Preguntar al compañero]** se abre en el lado derecho de la pantalla. Seleccione uno de los indicadores sugeridos o ingrese su propia solicitud en el campo **[!UICONTROL Preguntar a su compañero]**.
-
-   ![](assets/coworker-side-panel.png){width="100%"}
-
-Las peticiones de datos sugeridas dependen de la página en la que se encuentre. Ver [Mensajes sugeridos](#suggested-prompts).
-
-### Abra la aplicación Coworker. {#access-coworker-app}
-
-1. Inicie sesión en Adobe CX Enterprise con su Adobe ID.
-
-1. En la sección **[!UICONTROL Acceso rápido]**, haga clic en **[!UICONTROL Compañero de trabajo]**.
-
-   ![](assets/coworker-quick-access.png){width="100%"}
-
-1. Seleccione uno de los indicadores sugeridos o ingrese su propia solicitud en el campo **[!UICONTROL Preguntar a su compañero]**.
-
-   ![](assets/coworker-app.png){width="100%"}
-
-### Comparar las dos opciones {#compare-access}
-
-| | Directamente en Campaign Web | En la aplicación Coworker |
-|---|---|---|
-| **Dónde se abre** | En un panel en el lado derecho de Campaign Web, con el icono **[!UICONTROL Preguntar al compañero]** | Como experiencia de página completa desde la sección **[!UICONTROL Acceso rápido]** de CX Enterprise |
-| **Punto de inicio** | La página web de Campaign en la que se encuentra | La página de inicio de Compañeros de trabajo, con las **[!UICONTROL preguntas sugeridas de Discover]** |
-| **Mensajes sugeridos** | Relacionado con la página web de Campaign en la que se encuentra | Mensajes sugeridos generales |
-| **Navegación** | Controles del panel para iniciar una nueva conversación, expanda el panel y ciérrelo | Carril de navegación con **[!UICONTROL Nuevo chat]**, **[!UICONTROL Inicio]**, **[!UICONTROL Chats]**, **[!UICONTROL Artefactos]** y **[!UICONTROL Personalizaciones]**, y tus conversaciones recientes |
-| **Aptitudes de campaña** | Mismas aptitudes | Mismas aptitudes |
-
-Para obtener más información sobre las opciones de acceso y su disponibilidad, consulte [Introducción al chat con compañeros](https://experienceleague.adobe.com/es/docs/coworker/content/chat/ui-guide){target="_blank"}.
-
-## Funcionamiento {#how-it-works}
-
-El servidor MCP de Campaign conecta los asistentes de IA, como el Compañero de trabajo, directamente con la instancia de Adobe Campaign.
-
-1. Hace una pregunta o describe una tarea en el lenguaje cotidiano.
-1. El compañero envía la solicitud al servidor MCP de Campaign, que la convierte en acciones de Campaign seguras.
-1. El servidor MCP de Campaign ejecuta estas acciones en la instancia de Campaign (flujos de trabajo, envíos, informes, modelo de datos) y devuelve el resultado a Coworker.
-
-Todo se ejecuta en su propia instancia. Cada acción se realiza con el inicio de sesión de Adobe y sus propios permisos de Campaign, por lo que solo puede ver y hacer lo que ya puede ver y hacer en Campaign.
-
-## Introducción {#get-started}
-
-1. **Conectar:** El compañero muestra las instancias de Campaign a las que puede acceder.
-1. **Explorar:** Comience con preguntas: ¿qué se está ejecutando, qué ha fallado, cómo funcionó?
-1. **Generar:** flujos de trabajo de borrador y envíos, y aprobar cada cambio.
-
-## Lo que puede hacer {#what-you-can-do}
-
 En Adobe Campaign, el colaborador ofrece habilidades en estas funciones:
 
-* **Descubrir:** Busque campañas, flujos de trabajo, envíos y plantillas, y obtenga detalles completos sobre un objeto.
-* **Generar flujos de trabajo:** describa un flujo de trabajo y obtenga un borrador validado para revisarlo.
-* **Ejecutar y supervisar:** Controle los flujos de trabajo y comprenda por qué las ejecuciones fallan.
-* **Envíos y contenido:** Cree y actualice envíos de correo electrónico, SMS, iOS push y Android.
-* **Assets:** Cargar, publicar y adjuntar imágenes y archivos.
-* **Informes de rendimiento:** Extraiga los 18 informes de envío integrados de Campaign como datos.
-* **Modelo de datos:** Explore esquemas y extienda el modelo de datos con tablas personalizadas.
+* **[Descubrir](#discover):** Busque campañas, flujos de trabajo, envíos y plantillas y obtenga información detallada sobre un objeto.
+* **[Generar flujos de trabajo](#build-workflows):** Describa un flujo de trabajo y obtenga un borrador validado para revisarlo.
+* **[Ejecutar y supervisar](#run-monitor):** Controle los flujos de trabajo y comprenda por qué las ejecuciones fallan.
+* **[Envíos y contenido](#deliveries):** Cree y actualice envíos de correo electrónico, SMS, iOS push y Android.
+* **[Assets](#assets):** Cargue, publique y adjunte imágenes y archivos.
+* **[Informes de rendimiento](#reporting):** Extraer los 18 informes de envío integrados de Campaign como datos.
+* **[Modelo de datos](#data-model):** Explore esquemas y extienda el modelo de datos con tablas personalizadas.
 
 A continuación se describe cada capacidad, con ejemplos de indicadores que puede utilizar.
 
-### Descubrir {#discover}
+## Descubrir {#discover}
 
 Busque con términos comerciales en lugar de crear consultas en la consola.
 
@@ -162,7 +77,7 @@ Busque con términos comerciales en lugar de crear consultas en la consola.
 
 +++
 
-### Generar flujos de trabajo {#build-workflows}
+## Generar flujos de trabajo {#build-workflows}
 
 Describa el flujo de trabajo que necesita y obtenga un borrador para revisarlo. No se escribe nada en Campaign hasta que apruebe el borrador.
 
@@ -182,7 +97,7 @@ También puede editar los flujos de trabajo existentes del mismo modo (se conser
 
 +++
 
-### Ejecución y monitorización de flujos de trabajo {#run-monitor}
+## Ejecución y monitorización de flujos de trabajo {#run-monitor}
 
 Mantenga los flujos de trabajo en funcionamiento y sepa por qué se detienen.
 
@@ -209,7 +124,7 @@ Mantenga los flujos de trabajo en funcionamiento y sepa por qué se detienen.
 
 +++
 
-### Envíos y contenido {#deliveries}
+## Envíos y contenido {#deliveries}
 
 Cree y ajuste envíos de correo electrónico, SMS, iOS push y Android desde sus plantillas.
 
@@ -231,7 +146,7 @@ Cree y ajuste envíos de correo electrónico, SMS, iOS push y Android desde sus 
 
 +++
 
-### Recursos {#assets}
+## Recursos {#assets}
 
 Incluya imágenes y archivos en sus mensajes.
 
@@ -246,7 +161,7 @@ Incluya imágenes y archivos en sus mensajes.
 
 +++
 
-### Informes de rendimiento {#reporting}
+## Informes de rendimiento {#reporting}
 
 Obtenga los 18 informes de envío integrados de Campaign como datos, para una entrega, una lista de envíos o una campaña completa. Las tarifas se vuelven a calcular a partir de los totales reales, por lo que los informes combinados siguen siendo precisos.
 
@@ -264,7 +179,7 @@ Obtenga los 18 informes de envío integrados de Campaign como datos, para una en
 
 +++
 
-### Modelo de datos {#data-model}
+## Modelo de datos {#data-model}
 
 Comprenda y amplíe su modelo de datos de.
 
@@ -290,7 +205,7 @@ Comprenda y amplíe su modelo de datos de.
 
 +++
 
-## Mensajes sugeridos {#suggested-prompts}
+## Indicaciones sugeridas {#suggested-prompts}
 
 Cuando abre Compañero de trabajo desde una página de la interfaz de Campaign, sugiere mensajes relacionados con esa página. Puede usarlas tal cual, o como punto de partida para sus propias preguntas.
 
@@ -367,57 +282,3 @@ En una sola conversación, puede pasar de una idea a un correo electrónico de o
 1. **Informe:** Después de realizar la entrega, extrae las aperturas, los clics y los rebotes.
 
 Usted aprueba cada paso que cambia algo y realiza la entrega desde Campaign.
-
-## Protecciones integradas {#guardrails}
-
-El compañero es poderoso, y tú mantienes el control.
-
-* **Usted aprueba cada cambio:** Cualquier cosa que escriba en Campaign le pedirá primero su aprobación.
-* **Vista previa primero:** Los borradores, las simulaciones y las vistas previas de la base de datos se muestran antes de que todo sea real.
-* **Se aplican sus permisos:** Su inicio de sesión en Adobe y sus derechos de Campaign deciden qué se permite.
-* **Objetos protegidos:** No se pueden editar las plantillas y flujos de trabajo integrados ni los flujos de trabajo en ejecución. Solo se pueden editar los borradores de entregas y los flujos de trabajo detenidos.
-* **No hay envíos accidentales:** El compañero puede preparar un envío, pero no puede enviarlo ni programarlo. El envío permanece en Campaign.
-* **Ediciones seguras:** Las copias de seguridad se conservan cuando se sobrescribe un objeto y las ediciones se rechazan si alguien más ha cambiado el objeto mientras tanto.
-* **Validación antes de escribir:** Los vínculos, las referencias, los canales y las definiciones de esquema se comprueban antes de guardarse.
-* **Minimización de datos:** Las muestras de registro están desactivadas de forma predeterminada, porque el texto de registro puede citar datos de clientes.
-
-## Ámbito actual {#scope}
-
-**Compatible hoy**
-
-* Envíos push de correo electrónico, SMS, iOS y Android.
-* Envíos y plantillas de marketing.
-* Cualquier instancia de Campaign a la que pueda acceder.
-
-**Aún no se admite o por diseño**
-
-* El envío y la programación permanecen en Campaign.
-* El correo postal y los canales sociales aún no son compatibles.
-* Los mensajes transaccionales (centro de mensajes) llegarán pronto.
-* Revise los borradores generados por IA: es posible que los filtros complejos necesiten un ajuste final en Campaign.
-
-## Preguntas frecuentes {#faq}
-
-+++**¿Qué versiones de Campaign admite Coworker?**
-
-Las habilidades de compañero funcionan con Adobe Campaign v8. Campaign Classic v7 y Campaign Standard no son compatibles.
-
-+++
-
-+++**¿Pueden los compañeros enviar una entrega?**
-
-No. Los compañeros pueden crear y preparar una entrega, que comprueba la segmentación y la personalización, pero el envío y la programación permanecen en Campaign.
-
-+++
-
-+++**¿Puedo cambiar mis datos sin mi aprobación?**
-
-No. Cualquier cosa que escriba en Campaign le pedirá primero su aprobación, y los permisos de Campaign se aplicarán a cada acción.
-
-+++
-
-+++**¿Dónde puedo encontrar la lista completa de habilidades y herramientas de Campaign?**
-
-Ver [Casos de uso de chat con compañeros: Campaign](https://experienceleague.adobe.com/es/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
-
-+++

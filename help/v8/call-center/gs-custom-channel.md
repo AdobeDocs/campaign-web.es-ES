@@ -14,7 +14,7 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '740'
 ht-degree: 3%
@@ -51,7 +51,7 @@ Los canales de API personalizados requieren una configuración adicional. [Más 
 
 Siga estos pasos para crear la entrega y configurar sus propiedades:
 
-1. Seleccione el menú **[!UICONTROL Envíos]** y haga clic en el botón **[!UICONTROL Crear envío]**.
+1. Select el menú **[!UICONTROL Envíos]** y haga clic en el botón **[!UICONTROL Crear envío]**.
 
 1. Elija el canal personalizado que desee, seleccione la plantilla asociada y haga clic en **[!UICONTROL Crear envío]** para confirmar.
 
@@ -67,7 +67,7 @@ Para obtener más información sobre la creación de envíos, consulte la [docum
 
 Ahora, debe definir la audiencia a la que desea dirigirse.
 
-1. En la sección **[!UICONTROL Audiencia]** del panel de envío, haga clic en **[!UICONTROL Seleccionar audiencia]**.
+1. En la sección **[!UICONTROL Audiencia]** del panel de envío, haga clic en **[!UICONTROL Audiencia de Select]**.
 
 1. Elija una audiencia existente o cree la suya propia.
 

@@ -32,7 +32,7 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '486'
 ht-degree: 36%
@@ -99,7 +99,7 @@ Todas los envíos están disponibles en estas listas, pero los envíos creados e
 
 Para eliminar un envío de un flujo de trabajo, siga estos pasos:
 
-1. Seleccione la actividad envío.
+1. Select activa la actividad envío.
 1. Haga clic en el icono **[!UICONTROL Eliminar]** en el panel derecho.
 1. Confirme la eliminación. Si la entrega tiene nodos secundarios, elija eliminarlos también o mantenerlos.
 

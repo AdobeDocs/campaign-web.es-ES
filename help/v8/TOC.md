@@ -6,9 +6,9 @@ title: Documentación de Adobe Campaign Web
 description: Documentación de Campaign Web
 breadcrumb-title: Interfaz de usuario web de Adobe Campaign
 nudge: true
-source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
+source-git-commit: df4469c72d42165c5edc7cfe60d59a556322f2f4
 workflow-type: tm+mt
-source-wordcount: '1085'
+source-wordcount: '1099'
 ht-degree: 97%
 ---
 
@@ -34,10 +34,14 @@ ht-degree: 97%
   + [Seleccionar atributos y añadirlos a favoritos](get-started/attributes.md)
   + [Permisos](get-started/permissions.md)
   + [Consola web y de cliente de Campaign](get-started/capability-matrix.md)
-  + [Trabajo con IA](get-started/ai-features.md)
   + [De Campaign Standard a v8](rn/acs-migration.md)
   + {hide-from-toc}[Ayuda contextual con tecnología de IA](get-started/using-ai.md)
   + [Preguntas frecuentes](get-started/faq.md)
++ Coworker {#coworker}
+  + [Compañero en la web de Campaign](get-started/coworker.md)
+  + [Acceso a Compañeros de trabajo y empezar](get-started/coworker-access.md)
+  + [Lo que puede hacer](get-started/coworker-what-you-can-do.md)
+  + [Protecciones y preguntas frecuentes](get-started/coworker-guardrails.md)
 + Mensajes {#msg}
   + [Introducción a los mensajes](msg/gs-messages.md)
   + [Acceso a los envíos](msg/gs-deliveries.md)
