@@ -88,4 +88,4 @@ Las peticiones de datos sugeridas dependen de la página en la que se encuentre.
 | **Navegación** | Controles del panel para iniciar una nueva conversación, expanda el panel y ciérrelo | Carril de navegación con **[!UICONTROL Nuevo chat]**, **[!UICONTROL Inicio]**, **[!UICONTROL Chats]**, **[!UICONTROL Artefactos]** y **[!UICONTROL Personalizaciones]**, y tus conversaciones recientes |
 | **Aptitudes de campaña** | Mismas aptitudes | Mismas aptitudes |
 
-Para obtener más información sobre las opciones de acceso y su disponibilidad, consulte [Introducción al chat con compañeros](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}.
+Para obtener más información sobre las opciones de acceso y su disponibilidad, consulte [Introducción al chat con compañeros](https://experienceleague.adobe.com/es/docs/coworker/content/chat/ui-guide){target="_blank"}.

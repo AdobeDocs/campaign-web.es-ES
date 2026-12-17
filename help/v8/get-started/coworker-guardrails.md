@@ -91,4 +91,4 @@ El compañero es poderoso, y tú mantienes el control.
 
 * **¿Dónde puedo encontrar la lista completa de habilidades y herramientas de Campaign?**
 
-  Ver [Casos de uso de chat con compañeros: Campaign](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
+  Ver [Casos de uso de chat con compañeros: Campaign](https://experienceleague.adobe.com/es/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
