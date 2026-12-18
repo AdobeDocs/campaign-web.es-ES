@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Customer journeys
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1317'
-ht-degree: 96%
+source-wordcount: '1346'
+ht-degree: 94%
 ---
 # Novedades {#new}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar la navegación de la interfaz de usuario web de Adobe Campaign conectada con [!DNL Adobe CX Enterprise], las capacidades de flujo de trabajo y contenido, y el modelador de consultas para definir audiencias y reglas de filtrado.
+
+>[!ENDSHADEBOX]
 
 Estamos encantados de presentar la nueva versión de **la interfaz de usuario web de Adobe Campaign**. Nuestra última versión incluye funciones intuitivas, concebidas para simplificar la creación de campañas personalizadas entre canales, obtener resultados excepcionales y ofrecer una ventaja competitiva en todos los canales. La interfaz de usuario (IU) web de Campaign ofrece un lienzo conectado con Adobe Experience Platform para una experiencia unificada.
 

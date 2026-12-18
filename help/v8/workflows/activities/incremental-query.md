@@ -14,9 +14,9 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '717'
+source-wordcount: '753'
 ht-degree: 13%
 ---
 # Consulta incremental {#incremental-query}
@@ -35,6 +35,12 @@ ht-degree: 13%
 >id="acw_orchestration_incrementalquery_processeddata"
 >title="Datos procesados de consulta incremental"
 >abstract="Datos procesados de consulta incremental"
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a segmentar solo los registros nuevos con ejecuciones de consulta incremental programadas que excluyan resultados anteriores, configure la actividad y siga un ejemplo de suscripción a un boletín semanal para evitar llegar a los mismos perfiles dos veces.
+
+>[!ENDSHADEBOX]
 
 La actividad **Incremental query** es una actividad **Segmentación** que le permite consultar la base de datos de forma programada. Cada vez que se ejecuta esta actividad, se excluyen los resultados de las ejecuciones anteriores. Esto permite dirigirse únicamente a los elementos nuevos.
 

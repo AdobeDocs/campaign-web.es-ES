@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '574'
-ht-degree: 38%
+source-wordcount: '610'
+ht-degree: 36%
 ---
 # Creación de una entrega de SMS {#create-sms}
 
@@ -34,6 +34,12 @@ ht-degree: 38%
 >title="Selección de plantilla de SMS"
 >abstract="Seleccione una plantilla predefinida para iniciar el envío del SMS. Las plantillas de envío permiten reutilizar fácilmente el contenido y la configuración personalizados en sus campañas y envíos."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/delivery-template.html?lang=es" text="Uso de plantillas de envíos"
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear un envío de SMS independiente eligiendo una plantilla, introduciendo sus propiedades y seleccionando una audiencia con un grupo de control opcional para que pueda medir el impacto de su envío.
+
+>[!ENDSHADEBOX]
 
 Puede crear una entrega de SMS independiente o crear un SMS en el contexto de un flujo de trabajo de la campaña. Los pasos siguientes explican el procedimiento para un envío de SMS independiente (único). Si está trabajando en el contexto de un flujo de trabajo de campaña, los pasos de creación se explican en [esta sección](../workflows/activities/channels.md#create-a-delivery-in-a-workflow).
 
@@ -61,7 +67,7 @@ Para crear un nuevo envío de SMS independiente, siga estos pasos:
 
    Además de la asignación de destino predeterminada **[!UICONTROL Destinatarios]**, los envíos SMS también pueden dirigirse a **[!UICONTROL Visitantes]** o **[!UICONTROL Suscripciones de visitantes]**. [Más información sobre las dimensiones de segmentación](../audience/targeting-dimensions.md#targeting).
 
-   ![Captura de pantalla que muestra el botón Seleccionar audiencia](assets/sms_create_2.png){zoomable="yes"}
+   ![Captura de pantalla que muestra el botón Audiencia de Select](assets/sms_create_2.png){zoomable="yes"}
 
    Aprenda a seleccionar una audiencia existente en [esta página](../audience/add-audience.md).
 

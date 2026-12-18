@@ -31,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2577'
-ht-degree: 99%
+source-wordcount: '2612'
+ht-degree: 97%
 ---
 # Notas de la versión 2024 {#2024-release}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar las actualizaciones de la interfaz de usuario web de Adobe Campaign de 2024, incluida la administración de cuentas externas y la mensajería transaccional, además de mejoras en las actividades de flujo de trabajo y enriquecimiento, para obtener más información de cada versión.
+
+>[!ENDSHADEBOX]
 
 Esta página enumera todos los cambios y mejoras disponibles con las **versiones de 2024**. Las notas de la versión más recientes están disponibles en [esta página](release-notes.md).
 

@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1450'
+source-wordcount: '1490'
 ht-degree: 2%
 ---
 # Generar texto {#generative-text}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar mensajes y configuraciones de texto para correos electrónicos y páginas de aterrizaje en Adobe Campaign Web, refinar las variaciones generadas y producir texto para notificaciones push y mensajes SMS que se ajuste a su marca y a sus objetivos de comunicación.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
@@ -45,7 +51,7 @@ Antes de empezar a generar contenido de texto con IA, debe configurar la entrega
    * **Correo electrónico**: Después de crear y configurar tu envío de correo electrónico, haz clic en **[!UICONTROL Editar contenido]**. [Más información](../email/create-email-content.md)
    * **Página de aterrizaje**: Después de crear y configurar la página de aterrizaje, haga clic en **[!UICONTROL Editar contenido]**. [Más información](../landing-pages/create-lp.md)
 
-1. Seleccione un **[!UICONTROL componente Texto]** para segmentar contenido específico y acceda al menú **[!UICONTROL Generar contenido]**.
+1. Select usa un **[!UICONTROL componente Texto]** para segmentar contenido específico y acceder al menú **[!UICONTROL Generar contenido]**.
 
    ![Captura de pantalla que muestra la selección de componentes de texto en Adobe Campaign Web](assets/text-genai-1.png){zoomable="yes"}
 
@@ -53,7 +59,7 @@ Antes de empezar a generar contenido de texto con IA, debe configurar la entrega
 
 Aprenda a crear mensajes claros, ajustar la configuración y generar texto adaptado mediante IA, lo que garantiza que la mensajería se ajuste a los objetivos de comunicación y de marca.
 
-1. Seleccione su **[!UICONTROL marca]** para asegurarse de que el contenido generado por IA se ajuste a las especificaciones de su marca. [Más información](brands.md) sobre marcas.
+1. Select su **[!UICONTROL marca]** para garantizar que el contenido generado por IA se ajuste a las especificaciones de su marca. [Más información](brands.md) sobre marcas.
 
 1. Ajuste el contenido describiendo lo que desea generar en el campo **[!UICONTROL Preguntar]**.
 
@@ -105,7 +111,7 @@ Aprenda a revisar el texto generado, realizar refinamientos y aplicar personaliz
 
 1. Abra la pestaña **[!UICONTROL Alineación de marca]** para ver cómo se ajusta su contenido a las [directrices de marca](../content/brands.md).
 
-1. Haz clic en **[!UICONTROL Seleccionar]** cuando encuentres el contenido apropiado.
+1. Haz clic en **[!UICONTROL Select]** cuando encuentres el contenido apropiado.
 
 1. Inserte campos de personalización para personalizar el contenido en función de los datos del perfil. A continuación, haga clic en el botón **[!UICONTROL Simular contenido]** para controlar la renderización y comprobar la configuración de personalización con perfiles de prueba. [Más información](../preview-test/preview-content.md)
 
@@ -137,7 +143,7 @@ Antes de empezar a generar texto con IA para canales móviles, debe configurar l
 
 Una vez que haya accedido a Generar contenido, puede configurar los ajustes de generación para crear contenido móvil que coincida con su marca y los objetivos de entrega. Personalice los parámetros de texto, añada recursos de marca y proporcione indicadores para guiar a la IA en la generación de variaciones relevantes.
 
-1. Seleccione su **[!UICONTROL marca]** para asegurarse de que el contenido generado por IA se ajuste a las especificaciones de su marca. [Más información](brands.md) sobre marcas.
+1. Select su **[!UICONTROL marca]** para garantizar que el contenido generado por IA se ajuste a las especificaciones de su marca. [Más información](brands.md) sobre marcas.
 
 1. Ajuste el contenido describiendo lo que desea generar en el campo **[!UICONTROL Preguntar]**.
 
@@ -152,7 +158,7 @@ Una vez que haya accedido a Generar contenido, puede configurar los ajustes de g
    * **[!UICONTROL Estrategia de comunicación]**: elige el estilo de comunicación más adecuado para el texto generado.
    * **[!UICONTROL Idiomas]**: elige el idioma del contenido generado.
    * **[!UICONTROL Tono]**: el tono debería interesar a su audiencia. Tanto si desea sonar informativa, lúdica o persuasiva, la IA puede adaptar el mensaje en consecuencia.
-   * **[!UICONTROL Longitud]**: seleccione la longitud del contenido mediante el regulador de intervalo.
+   * **[!UICONTROL Longitud]**: Select especifica la longitud del contenido mediante el regulador de intervalo.
 
      ![Panel de configuración de texto](assets/sms-genai-3.png){zoomable="yes"}
 
@@ -194,7 +200,7 @@ Después de generar variaciones de texto para los mensajes móviles, puede ajust
 
 1. Abra la pestaña **[!UICONTROL Alineación de marca]** para ver cómo se ajusta su contenido a las [directrices de marca](brands.md).
 
-1. Haga clic en **[!UICONTROL Seleccionar]** cuando encuentre el contenido apropiado.
+1. Haga clic en **[!UICONTROL Select]** cuando encuentre el contenido apropiado.
 
 1. Inserte campos de personalización para personalizar el contenido en función de los datos de perfiles. A continuación, haga clic en el botón **[!UICONTROL Simular contenido]** para controlar la renderización y compruebe la configuración de personalización con perfiles de prueba. [Más información](../personalization/personalize.md)
 

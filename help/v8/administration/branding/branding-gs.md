@@ -19,12 +19,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '448'
-ht-degree: 24%
+source-wordcount: '482'
+ht-degree: 22%
 ---
 # Introducción a la marca {#branding-gs}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a administrar las identidades de marca de forma centralizada en Adobe Campaign, configurar subdominios y plantillas de entrega, y revisar notas de compatibilidad para que pueda presentar una imagen de marca coherente en todos los mensajes.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

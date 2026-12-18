@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '330'
-ht-degree: 26%
+source-wordcount: '370'
+ht-degree: 23%
 ---
 # Importar el contenido de su correo electrónico {#existing-content}
 
@@ -22,6 +22,12 @@ ht-degree: 26%
 >id="acw_deliveries_email_import_content"
 >title="Usar contenido de correo electrónico existente"
 >abstract="El Diseñador de correo electrónico le permite importar contenido HTML existente. Este contenido puede ser un archivo HTML con una hoja de estilos incorporada o una carpeta .zip con el archivo HTML, la hoja de estilos (.css) y las imágenes."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a importar un archivo HTML o un paquete ZIP en el Designer de correo electrónico, a convertir el contenido para editarlo y a guardar el correo electrónico resultante como plantilla, de modo que pueda reutilizar el contenido de HTML que ya tenga.
+
+>[!ENDSHADEBOX]
 
 Puede importar contenido existente de HTML en Designer de correo electrónico. Este contenido puede ser el siguiente:
 

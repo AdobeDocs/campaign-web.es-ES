@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '541'
+source-wordcount: '575'
 ht-degree: 3%
 ---
 # Acuerdo de uso del sistema de informes dinámicos {#pii-agreement}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a establecer opciones de consentimiento de administrador para la recopilación de información personal, compare las diferencias de procesamiento regionales para los informes y Microsoft Dynamics 365 y cambie su elección mediante [!UICONTROL realtimeReporting_collectPII] siempre que lo necesite.
+
+>[!ENDSHADEBOX]
 
 El propósito del acuerdo de uso de creación de informes dinámicos es funcionar como un consentimiento emergente para el procesamiento de datos. De forma predeterminada, el acuerdo solo es visible y solo lo pueden aceptar o rechazar los usuarios con derechos de administración.
 

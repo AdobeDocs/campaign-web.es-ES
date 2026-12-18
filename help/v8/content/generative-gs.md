@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '930'
-ht-degree: 22%
+source-wordcount: '968'
+ht-degree: 21%
 ---
 # Trabajar con Generar contenido {#generative-gs}
 
@@ -36,6 +36,12 @@ ht-degree: 22%
 >title="Términos de la IA generativa de Adobe"
 >abstract="El acceso a esta función está sujeto a su acuerdo con las directrices de usuario de la IA generativa de Adobe Experience Cloud. Revise cualquier resultado de esta función para verificar su exactitud y asegúrese de que sea adecuado para su caso de uso."
 >additional-url="https://www.adobe.com/es/legal/licenses-terms/adobe-gen-ai-user-guidelines.html" text="Directrices del usuario de IA generativa de Adobe"
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar los permisos necesarios para acceder a Generar contenido en Adobe Campaign Web, aplicar sus protecciones y limitaciones y utilizar sus capacidades para que pueda producir contenido impactante rápidamente en varios idiomas.
+
+>[!ENDSHADEBOX]
 
 >[!INFO]
 >

@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1517'
-ht-degree: 30%
+source-wordcount: '1556'
+ht-degree: 29%
 ---
 # Usar componentes de contenido {#content-components}
 
@@ -40,6 +40,12 @@ ht-degree: 30%
 >id="ac_content_components_template"
 >title="Acerca del contenido"
 >abstract="Los componentes de contenido son marcadores de posición de contenido vacíos que se pueden utilizar para crear el diseño de una plantilla."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a agregar componentes de contenido a las estructuras de correo electrónico en el Designer de correo electrónico, aplique estilos independientes con contenedores y configure botones que dirijan a los destinatarios a otra página para que pueda adaptar cada elemento del correo electrónico.
+
+>[!ENDSHADEBOX]
 
 Al crear el contenido del correo electrónico, los componentes **[!UICONTROL Contenido]** le permiten personalizar el correo electrónico con componentes sin procesar y vacíos que puede utilizar una vez colocados en un correo electrónico.
 
@@ -175,7 +181,7 @@ Utilice el componente **[!UICONTROL Image]** para insertar una imagen en el corr
    >
    >Esta opción requiere una licencia activa de Adobe Experience Manager as a Cloud Service.
 
-   Desplácese por las carpetas para localizar el recurso específico que necesita o utilice la barra de búsqueda para encontrarlo de forma eficaz. Una vez encontrado el recurso, haga clic en **[!UICONTROL Seleccionar]**.
+   Desplácese por las carpetas para localizar el recurso específico que necesita o utilice la barra de búsqueda para encontrarlo de forma eficaz. Una vez encontrado el recurso, haga clic en **[!UICONTROL Select]**.
 
    ![Captura de pantalla que muestra el proceso de selección de recursos en el Designer de correo electrónico.](assets/email_designer_29.png){zoomable="yes"}
 
@@ -185,7 +191,7 @@ Utilice el componente **[!UICONTROL Image]** para insertar una imagen en el corr
 
    +++**[!UICONTROL Importar]**
 
-   Seleccione esta opción para cargar una nueva imagen desde el equipo. El archivo se carga como un recurso público en la instancia de Adobe Campaign.
+   Select utiliza esta opción para cargar una nueva imagen desde el equipo. El archivo se carga como un recurso público en la instancia de Adobe Campaign.
 
    +++
 
@@ -201,7 +207,7 @@ Utilice el componente **[!UICONTROL Image]** para insertar una imagen en el corr
    >
    >Las restricciones de seguridad son las mismas que en la consola del cliente: solo puede seleccionar recursos a los que tiene acceso en función de sus derechos de usuario.
 
-   Seleccione el recurso y haga clic en **[!UICONTROL Confirmar]**.
+   Select el recurso y luego haz clic en **[!UICONTROL Confirmar]**.
 
    +++
 

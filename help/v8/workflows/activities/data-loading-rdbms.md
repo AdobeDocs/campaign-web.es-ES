@@ -13,10 +13,10 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '772'
-ht-degree: 18%
+source-wordcount: '808'
+ht-degree: 17%
 ---
 # Carga de datos (RDBMS) {#data-loading-rdbms}
 
@@ -24,6 +24,12 @@ ht-degree: 18%
 >id="acw_orchestration_data_loading_rdbms"
 >title="Actividad de carga de datos (RDBMS)"
 >abstract="La actividad **Carga de datos (RDBMS)** es una actividad de **Administración de datos**. Utilice esta actividad para cargar datos directamente desde una base de datos relacional externa en el flujo de trabajo. Los datos extraídos están disponibles en todo el flujo de trabajo y se pueden utilizar para el direccionamiento, el enriquecimiento o el procesamiento posterior de datos."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a elegir dónde se almacenan los datos cargados externamente, configurar el acceso a la base de datos relacional de origen y seleccionar las columnas de tabla que desea recopilar para poder incluir datos externos en el flujo de trabajo.
+
+>[!ENDSHADEBOX]
 
 La actividad **Carga de datos (RDBMS)** es una actividad de **Administración de datos**. Utilice esta actividad para cargar datos directamente desde una base de datos relacional externa en el flujo de trabajo. Los datos extraídos están disponibles en todo el flujo de trabajo y se pueden utilizar para el direccionamiento, el enriquecimiento o el procesamiento posterior de datos.
 
@@ -65,7 +71,7 @@ Esta opción está seleccionada de forma predeterminada. Permite almacenar los d
 Esta opción permite almacenar los datos cargados en una cuenta externa.
 
 1. Haga clic en el botón situado en la parte derecha del campo **[!UICONTROL Fuente de datos]**.
-1. Seleccione la cuenta que desee utilizar.
+1. Select la cuenta que se va a utilizar.
 
    ![Actividad de carga de datos (RDBMS)](../assets/workflow-data-loading-rdbms2bis.png)
 
@@ -127,7 +133,7 @@ Una vez establecida la tabla, la sección **[!UICONTROL Información recopilada]
 In the **[!UICONTROL Select attribute]** dialog, scoped to the schema of the selected table, pick an attribute and confirm. [Learn how to select attributes and add them to favorites](../../get-started/attributes.md)
 -->
 
-1. Seleccione un atributo y confirme. El atributo se agrega como una fila con un campo **[!UICONTROL Column]** y un campo **[!UICONTROL Label]** editable. Utilice el icono Eliminar para eliminarlo.
+1. Select tiene un atributo y lo confirma. El atributo se agrega como una fila con un campo **[!UICONTROL Column]** y un campo **[!UICONTROL Label]** editable. Utilice el icono Eliminar para eliminarlo.
 
    ![Actividad de carga de datos (RDBMS)](../assets/workflow-data-loading-rdbms10.png)
 

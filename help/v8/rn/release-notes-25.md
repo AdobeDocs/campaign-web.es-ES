@@ -33,12 +33,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3118'
-ht-degree: 100%
+source-wordcount: '3154'
+ht-degree: 98%
 ---
 # Notas de la versión de 2025 {#2025-release}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar las actualizaciones de la interfaz de usuario web de Adobe Campaign de 2025, que cubren la mensajería multilingüe de disponibilidad limitada, el enriquecimiento del perfil transaccional, la integración de Adobe GenStudio y el modo oscuro de Email Designer, para beneficiarse de cada versión.
+
+>[!ENDSHADEBOX]
 
 Esta página enumera todos los cambios y mejoras disponibles con las **versiones de 2025**. Las notas de la versión más recientes están disponibles en [esta página](release-notes.md).
 

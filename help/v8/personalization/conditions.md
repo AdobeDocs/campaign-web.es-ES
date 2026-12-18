@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1072'
-ht-degree: 6%
+source-wordcount: '1115'
+ht-degree: 5%
 ---
 # Generación de contenido condicional {#add-conditions}
 
@@ -40,6 +40,12 @@ ht-degree: 6%
 >id="acw_conditional_content"
 >title="Añadir contenido condicional"
 >abstract="Configure campos de contenido condicional para crear una personalización dinámica avanzada basada en el perfil del destinatario. Los bloques de texto, los vínculos, la línea de asunto o las imágenes se sustituyen en el contenido del mensaje cuando se cumple una condición en concreto."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar datos de perfil para dirigir contenido condicional, crear condiciones basadas en idioma en el editor de expresiones y definir variantes de contenido de correo electrónico con el generador dedicado, de modo que cada destinatario vea automáticamente los bloques de texto y las imágenes relevantes para ellos.
+
+>[!ENDSHADEBOX]
 
 ## Introducción al contenido condicional {#gs}
 
@@ -116,7 +122,7 @@ En este ejemplo, se crea un mensaje de correo electrónico con varias variantes 
 
 1. Cree o abra una entrega por correo electrónico, edite su contenido y haga clic en el botón **[!UICONTROL Editar cuerpo del correo electrónico]** para abrir el área de trabajo de diseño del correo electrónico.
 
-1. Seleccione un componente de contenido y haga clic en el icono **[!UICONTROL Habilitar contenido condicional]**.
+1. Select un componente de contenido y haga clic en el icono **[!UICONTROL Habilitar contenido condicional]**.
 
    ![Captura de pantalla que muestra el icono Habilitar contenido condicional en el diseñador de correo electrónico.](assets/condition-email-enable.png){zoomable="yes"}{width="800" align="center"}
 

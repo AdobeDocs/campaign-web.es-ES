@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1281'
-ht-degree: 36%
+source-wordcount: '1319'
+ht-degree: 35%
 ---
 # Carga de archivo {#load-file}
 
@@ -37,6 +37,12 @@ ht-degree: 36%
 >id="acw_orchestration_loadfile_outboundtransition_reject"
 >title="Rechazar transición de salida de administración para rechazos"
 >abstract="Rechazar transición de salida de administración para rechazos"
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo configurar una importación de archivo externo cargando una muestra para definir su estructura, seleccionando el origen del archivo de destino y especificando cómo se administran los errores de carga para incorporar datos externos al flujo de trabajo.
+
+>[!ENDSHADEBOX]
 
 La actividad **Cargar archivo** es una actividad de **Administración de datos**. Utilice esta actividad para trabajar con perfiles y datos almacenados en un archivo externo. Los perfiles y los datos no se agregan a la base de datos, pero todos los campos del archivo de entrada están disponibles para [personalización](../../personalization/gs-personalization.md), para actualizar perfiles o cualquier otra tabla.
 
@@ -72,7 +78,7 @@ Siga estos pasos para configurar el archivo de muestra utilizado para definir la
 
 1. Agregue una actividad **Cargar archivo** a su flujo de trabajo.
 
-1. Seleccione el archivo de muestra que se utilizará para definir la estructura de archivos esperada. Para ello, haga clic en el botón **Seleccionar archivo** en la sección **[!UICONTROL Archivo de muestra]** y seleccione el archivo local que desea utilizar.
+1. Select el archivo de muestra que se utilizará para definir la estructura de archivos esperada. Para ello, haga clic en el botón **archivo Select** en la sección **[!UICONTROL Archivo de muestra]** y seleccione el archivo local que desea utilizar.
 
    >[!NOTE]
    >
@@ -132,7 +138,7 @@ Para definir el archivo de destino que se va a cargar, siga estos pasos:
 
 1. En la sección **[!UICONTROL Archivo de destino]**, especifique la acción que se debe realizar al recuperar el archivo que se va a cargar en el servidor.
 
-   * **[!UICONTROL Cargar archivo desde el equipo local]**: seleccione el archivo que desea cargar desde el equipo.
+   * **[!UICONTROL Cargar archivo desde el equipo local]**: Select el archivo que desea cargar desde el equipo.
 
    * **[!UICONTROL Especificado en la transición]**: cargue el archivo especificado en la transición entrante procedente de una actividad anterior, como **[!UICONTROL Transferir archivo]**.
 

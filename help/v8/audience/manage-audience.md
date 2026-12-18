@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '418'
-ht-degree: 26%
+source-wordcount: '453'
+ht-degree: 24%
 ---
 # Introducción a los públicos {#monitor-manage}
 
@@ -37,6 +37,12 @@ ht-degree: 26%
 >id="acw_audiences_workflow_error_data_execution"
 >title="Error de público"
 >abstract="Los datos de público no están disponibles. Espere al final de la ejecución del flujo de trabajo."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a examinar las audiencias disponibles y sus orígenes en la web de Campaign, a inspeccionar las propiedades de las audiencias y los recuentos de perfiles, y a personalizar la vista de datos para que pueda examinar quién pertenece a cada audiencia.
+
+>[!ENDSHADEBOX]
 
 La audiencia es el destinatario principal del envío: los perfiles que reciben los mensajes. Se puede acceder a la lista de audiencias disponibles para usar en Campaign Web desde el menú **[!UICONTROL Audiencias]**.
 

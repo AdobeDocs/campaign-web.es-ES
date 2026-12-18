@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '359'
+source-wordcount: '390'
 ht-degree: 0%
 ---
 # Administración de los suscriptores {#manage-subscribers}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a agregar perfiles a un servicio de suscripción existente y a enviar mensajes de confirmación; a continuación, elimine los suscriptores de forma manual o automática para que pueda mantener con exactitud sus listas de suscriptores.
+
+>[!ENDSHADEBOX]
 
 Una vez que [haya creado un servicio](manage-services.md#create-service), puede agregar suscriptores, cancelar la suscripción de destinatarios y enviar mensajes a los suscriptores de ese servicio.
 
@@ -29,13 +35,13 @@ La administración de suscriptores se detalla en esta página. Para aprender a e
 
 Para añadir suscriptores manualmente, siga los pasos a continuación.
 
-1. Seleccione un servicio existente de la lista **[!UICONTROL Servicios de suscripción]**.
+1. Select tiene un servicio existente de la lista **[!UICONTROL Servicios de suscripción]**.
 
 1. Vaya a la ficha **[!UICONTROL Suscriptores]** y haga clic en **[!UICONTROL Agregar suscriptores]**.
 
    ![Captura de pantalla que muestra la ficha Suscriptores en la interfaz de servicios de suscripción.](assets/service-subscribers-tab.png){zoomable="yes"}
 
-1. Seleccione los perfiles que desee agregar de la lista y haga clic en **[!UICONTROL Confirmar]**.
+1. Select los perfiles que deseas agregar de la lista y haz clic en **[!UICONTROL Confirmar]**.
 
    ![Captura de pantalla que muestra la interfaz de selección de perfiles para agregar suscriptores.](assets/service-subscribers-select-profiles.png){zoomable="yes"}
 
@@ -55,7 +61,7 @@ Los perfiles agregados se muestran en la ficha **[!UICONTROL Suscriptores]**. Ah
 
 Una vez que [agregaste suscriptores](#add-subscribers) a tu servicio, puedes cancelar manualmente la suscripción de cada uno de ellos. Siga los pasos a continuación.
 
-1. Seleccione un servicio existente de la lista **[!UICONTROL Servicios de suscripción]**.
+1. Select tiene un servicio existente de la lista **[!UICONTROL Servicios de suscripción]**.
 
 1. Haga clic en el icono de tres puntos junto al nombre del destinatario deseado y seleccione **[!UICONTROL Eliminar]**.
 

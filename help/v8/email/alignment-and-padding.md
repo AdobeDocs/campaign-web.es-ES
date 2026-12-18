@@ -11,20 +11,26 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '204'
-ht-degree: 35%
+source-wordcount: '244'
+ht-degree: 29%
 ---
 # Ajustar alineación vertical y relleno {#alignment-and-padding}
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a seleccionar columnas dentro de una estructura de correo electrónico en el Designer de correo electrónico, ajustar su alineación vertical y establecer el relleno superior, izquierdo y derecho desde la pestaña [!UICONTROL Estilos], para que pueda controlar cómo se coloca el contenido en cada columna.
+
+>[!ENDSHADEBOX]
+
 En este ejemplo, ajuste el relleno y la alineación vertical dentro de un componente de estructura compuesto por tres columnas.
 
-1. Seleccione el componente de estructura directamente en el correo electrónico o utilice el **[!UICONTROL árbol de navegación]** disponible en el panel izquierdo.
+1. Select el componente de estructura directamente en el correo electrónico o use el **[!UICONTROL árbol de navegación]** disponible en el panel izquierdo.
 
    ![Captura de pantalla que muestra la selección de componentes de estructura en el árbol de navegación](assets/alignment_1.png){zoomable="yes"}
 
-1. En la barra de herramientas contextual, haga clic en **[!UICONTROL Seleccionar una columna]** y elija la columna que desee editar. También puede seleccionarla en el árbol de estructura de la izquierda.
+1. En la barra de herramientas contextual, haga clic en **[!UICONTROL Select a column]** y elija la columna que desea editar. También puede seleccionarla en el árbol de estructura de la izquierda.
 
    ![Captura de pantalla que muestra la selección de columna de la barra de herramientas contextual](assets/alignment_2.png){zoomable="yes"}
 

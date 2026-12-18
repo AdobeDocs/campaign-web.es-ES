@@ -32,10 +32,10 @@ level_v2:
 topic_v2:
   - id: c7d04a2c-412a-4c9d-9d7a-4456eaa5adeb
     internal-label: Governance
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1244'
-ht-degree: 30%
+source-wordcount: '1280'
+ht-degree: 29%
 ---
 # Bloqueo del contenido en las plantillas de correo electrónico {#lock-content-email-templates}
 
@@ -63,6 +63,12 @@ ht-degree: 30%
 >id="ajo_email_locking_read_only"
 >title="Solo lectura"
 >abstract="Este contenido es de solo lectura y no se puede modificar."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a habilitar el bloqueo de contenido en el Designer de correo electrónico, a bloquear estructuras y componentes e identificar contenido bloqueado para que pueda evitar ediciones o eliminaciones no intencionadas en las plantillas mientras mantiene editables las áreas seleccionadas.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign permite bloquear el contenido en plantillas de correo electrónico, ya sea bloqueando toda la plantilla o estructuras y componentes específicos. Esto evita ediciones o eliminaciones involuntarias, lo que le proporciona un mayor control sobre la personalización de las plantillas y mejora la eficacia y fiabilidad de sus campañas de correo electrónico.
 <!--
@@ -136,7 +142,7 @@ Puede ajustar la configuración de **[!UICONTROL Governance]** en cualquier mome
 
 Para bloquear una estructura dentro de la plantilla:
 
-1. Seleccione la estructura que desee bloquear.
+1. Select la estructura que desea bloquear.
 
 1. En la lista desplegable **[!UICONTROL Bloquear tipo]**, elija **[!UICONTROL Bloqueado]**.
 
@@ -148,7 +154,7 @@ Para bloquear una estructura dentro de la plantilla:
 
 Después de bloquear una estructura, no se pueden duplicar ni agregar más componentes o fragmentos de contenido dentro de ella. Todos los componentes de una estructura bloqueada también están bloqueados de forma predeterminada. Para hacer que un componente se pueda editar dentro de una estructura bloqueada:
 
-1. Seleccione el componente que desea desbloquear.
+1. Select el componente que desea desbloquear.
 
 1. Active la opción **[!UICONTROL Usar bloqueo específico]**.
 
@@ -165,7 +171,7 @@ Después de bloquear una estructura, no se pueden duplicar ni agregar más compo
 
 Para bloquear un componente específico dentro de una estructura:
 
-1. Seleccione el componente y habilite la opción **[!UICONTROL Usar bloqueo específico]** en el panel derecho.
+1. Select el componente y habilite la opción **[!UICONTROL Usar bloqueo específico]** en el panel derecho.
 
 1. En la lista desplegable **[!UICONTROL Tipo de bloqueo]**, seleccione la opción de bloqueo que prefiera:
 

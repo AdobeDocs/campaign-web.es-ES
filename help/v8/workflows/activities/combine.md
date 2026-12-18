@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '950'
-ht-degree: 68%
+source-wordcount: '984'
+ht-degree: 66%
 ---
 # Combinar {#combine}
 
@@ -22,6 +22,12 @@ ht-degree: 68%
 >id="acw_orchestration_combine"
 >title="Actividad de combinación"
 >abstract="La actividad **Combinar** permite realizar la segmentación de la población entrante. Por lo tanto, puede combinar varias poblaciones, excluir parte de ellas o solo mantener datos comunes para varios destinatarios."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar la actividad Combinar para poblaciones entrantes, elija operaciones de Unión, Intersección o Exclusión y aplique ejemplos de combinación de grupos de destino para que pueda refinar a quién llega el flujo de trabajo.
+
+>[!ENDSHADEBOX]
 
 La actividad **Combinar** es una actividad **Segmentación**. Esta actividad le permite realizar la segmentación de la población entrante. Por lo tanto, puede combinar varias poblaciones, excluir parte de ellas o solo mantener datos comunes para varios destinatarios. Estos son los tipos de segmentación disponibles:
 
@@ -56,7 +62,7 @@ Siga estos pasos comunes para configurar la actividad **Combine**:
 
 1. Agregue varias actividades, como **Generar audiencia**, para formar al menos dos ramas de ejecución diferentes.
 1. Añada una actividad **Combinar** a cualquiera de las ramas anteriores.
-1. Seleccione el tipo de segmentación: [union](#union), [intersection](#intersection) o [exclusion](#exclusion).
+1. Select usa el tipo de segmentación: [union](#union), [intersection](#intersection) o [exclusion](#exclusion).
 1. Haga clic en **Continuar**.
 1. En la sección **Conjuntos para unirse**, compruebe todas las actividades anteriores a las que desee unirse.
 
@@ -70,7 +76,7 @@ Siga estos pasos comunes para configurar la actividad **Combine**:
 En la actividad **Combinar**, configure una **Unión** seleccionando el **tipo de reconciliación** para definir cómo se gestionan los duplicados:
 
 * **Solo claves**: Este es el modo predeterminado. La actividad mantiene solo un elemento cuando los elementos de las diferentes transiciones de entrada tienen la misma clave. Puede usar esta opción solo si las poblaciones entrantes son homogéneas.
-* **Una selección de columnas**: seleccione esta opción para definir la lista de columnas a las que desea aplicar la reconciliación de datos. En primer lugar, seleccione el conjunto principal (los datos de origen) y, a continuación, las columnas que se utilizarán para la unión.
+* **Una selección de columnas**: Select utiliza esta opción para definir la lista de columnas a las que se aplica la reconciliación de datos. En primer lugar, seleccione el conjunto principal (los datos de origen) y, a continuación, las columnas que se utilizarán para la unión.
 
 ## Intersección {#combine-intersection}
 

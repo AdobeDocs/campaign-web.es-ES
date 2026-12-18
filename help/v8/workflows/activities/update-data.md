@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '480'
-ht-degree: 22%
+source-wordcount: '516'
+ht-degree: 20%
 ---
 # Actualización de datos {#update-data}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a elegir un tipo de operación, identificar registros de destino, definir campos y condiciones y, a continuación, revisar las opciones avanzadas para administrar duplicados, de modo que pueda realizar actualizaciones masivas de los datos de la base de datos.
+
+>[!ENDSHADEBOX]
 
 La actividad **Actualizar datos** es una actividad **Administración de datos**. Permite realizar una actualización masiva de los campos de la base de datos. Varias opciones permiten personalizar la actualización de datos.
 

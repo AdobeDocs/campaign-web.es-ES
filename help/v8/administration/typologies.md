@@ -18,10 +18,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1500'
-ht-degree: 29%
+source-wordcount: '1533'
+ht-degree: 28%
 ---
 # Trabajo con reglas empresariales (tipologías) {#typologies}
 
@@ -34,6 +34,12 @@ ht-degree: 29%
 >id="acw_business_rules_typology_rules_type"
 >title="Filtrado"
 >abstract=" Hay dos tipos de reglas de tipología disponibles: las reglas de <br/><br/>**Control**, que garantizan la calidad y validez del mensaje antes del envío, como la visualización de caracteres, la longitud del SMS, el formato de la dirección o el acortamiento de la dirección URL. Las reglas de <br/><br/>**Filtrado**, que excluyen segmentos del público destinatario de acuerdo con criterios específicos, como la edad, la ubicación, el país o los números de teléfono."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar tipologías para agrupar reglas de negocio, crear tipologías y reglas de tipología y aplicarlas a mensajes, de modo que pueda controlar, filtrar y supervisar la entrega de envíos.
+
+>[!ENDSHADEBOX]
 
 ## Acerca de las tipologías
 
@@ -139,13 +145,13 @@ Estas son las propiedades principales que se deben definir al crear una nueva re
 
    +++Fases
 
-   Especifique en qué punto del ciclo de vida de la entrega se aplica la regla. Seleccione el valor en la lista desplegable **[!UICONTROL Fase]**:
+   Especifique en qué punto del ciclo de vida de la entrega se aplica la regla. Select el valor de la lista desplegable **[!UICONTROL Fase]**:
 
    * **[!UICONTROL Al principio del destino]**: Impida que el paso de personalización se ejecute en caso de errores.
 
-   * **[!UICONTROL Después del direccionamiento]**: seleccione esta fase si necesita conocer el volumen del destino para aplicar la regla de control. Por ejemplo, la regla de control **[!UICONTROL Comprobar tamaño de prueba]** se aplica después de cada fase de segmentación. Esta regla evita la personalización de los mensajes si hay demasiados destinatarios de prueba.
+   * **[!UICONTROL Después del direccionamiento]**: Select esta fase si necesita conocer el volumen del destino para aplicar la regla de control. Por ejemplo, la regla de control **[!UICONTROL Comprobar tamaño de prueba]** se aplica después de cada fase de segmentación. Esta regla evita la personalización de los mensajes si hay demasiados destinatarios de prueba.
 
-   * **[!UICONTROL Al comienzo de la personalización]**: seleccione esta fase si el control afecta a la aprobación de la personalización de mensajes. La personalización del mensaje se lleva a cabo durante la fase de análisis.
+   * **[!UICONTROL Al comienzo de la personalización]**: Select esta fase si el control afecta a la aprobación de la personalización de mensajes. La personalización del mensaje se lleva a cabo durante la fase de análisis.
 
    * **[!UICONTROL Al final del análisis]**: aplique comprobaciones que requieran una personalización completa del mensaje.
 
@@ -200,7 +206,7 @@ Ahora, vamos a definir los parámetros adicionales. En esta pantalla, aún puede
 
    De forma predeterminada, el orden de las reglas de tipología se establece en 50. Adapte este valor para administrar la secuencia en la que se ejecutarán las reglas de tipología cuando se ejecuten varias reglas del mismo tipo durante la misma fase de procesamiento de mensajes. Por ejemplo, una regla de filtrado con un orden de ejecución de 20 se ejecuta antes que una regla de filtrado con un orden de ejecución de 30.
 
-1. Seleccione un **[!UICONTROL canal]** para asociarlo a la regla.
+1. Select creó un **[!UICONTROL canal]** para asociarlo a la regla.
 
 La regla está lista para ser referenciada en una tipología para aplicarla a los mensajes.
 
@@ -210,11 +216,11 @@ Para hacer referencia a una o varias reglas en una tipología, siga estos pasos:
 
 1. Vaya a la pestaña **[!UICONTROL Tipología]** y abra la tipología en la que desee hacer referencia a las reglas.
 
-1. Seleccione la pestaña **[!UICONTROL Reglas de tipología]** y haga clic en el botón **[!UICONTROL Agregar reglas)]**.
+1. Select usa la pestaña **[!UICONTROL Reglas de tipología]** y haz clic en el botón **[!UICONTROL Agregar reglas)]**.
 
    ![Agregar interfaz de reglas de tipología](assets/business-rules-reference.png)
 
-1. Seleccione una o varias reglas de tipología para asociarlas a la tipología y confirmarlas.
+1. Select una o varias reglas de tipología para asociarlas a la tipología y confirmarlas.
 
    ![Guardar interfaz de reglas de tipología](assets/business-rules-typology-save.png)
 

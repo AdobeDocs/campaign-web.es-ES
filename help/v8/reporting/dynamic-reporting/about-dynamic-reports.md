@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '201'
-ht-degree: 33%
+source-wordcount: '234'
+ht-degree: 28%
 ---
 # Introducción a los informes dinámicos {#about-dynamic-reports}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a acceder a informes dinámicos desde campañas o envíos y a trabajar con plantillas o informes personalizados para poder explorar el rendimiento de la campaña mediante dimensiones de perfil y datos de participación por correo electrónico.
+
+>[!ENDSHADEBOX]
 
 El sistema de informes dinámico proporciona informes totalmente personalizables y en tiempo real. Este añade acceso a los datos de perfil, lo que permite el análisis demográfico por dimensiones de perfil como sexo, ciudad y edad, además de datos funcionales de campaña de correo electrónico como aperturas y clics. Con la interfaz de arrastrar y soltar, puede explorar datos, determinar el rendimiento de sus campañas de correo electrónico en relación con los segmentos de clientes más importantes y medir su impacto en los destinatarios.
 

@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2481'
-ht-degree: 39%
+source-wordcount: '2514'
+ht-degree: 38%
 ---
 # Informe de envío de correo electrónico {#email-report}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a leer resúmenes de envíos de correo electrónico, analizar el rendimiento de envíos en un intervalo de tiempo especificado e interpretar las estadísticas de difusión para que pueda comprender el rendimiento de cada mensaje en el panel de informes.
+
+>[!ENDSHADEBOX]
 
 El **informe de envío de correo electrónico** ofrece información y datos completos específicos del canal de correo electrónico. Proporciona información detallada sobre el rendimiento, la eficacia y los resultados de sus envíos individuales, lo que le proporciona una visión general completa.
 

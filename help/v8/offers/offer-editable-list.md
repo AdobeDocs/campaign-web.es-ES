@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '449'
-ht-degree: 5%
+source-wordcount: '485'
+ht-degree: 4%
 ---
 # Añadir una lista editable al esquema de ofertas {#offer-editable-list}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo agregar un campo de vínculo de colección al esquema [!DNL nms:offer], configurar su lista editable y utilizarlo en una oferta para que pueda administrar los registros relacionados directamente desde la pantalla de detalles de la oferta.
+
+>[!ENDSHADEBOX]
 
 Al [ampliar el  [!DNL nms:offer] esquema](../administration/schemas.md) con un vínculo de colección personalizado, como un conjunto de segmentos vinculados a una oferta, puede exponerlo como una lista editable directamente en la sección **[!UICONTROL Opciones personalizadas]** de la oferta. En lugar de administrar los registros relacionados a través de una pantalla independiente, la colección se procesa como una lista en el detalle de la oferta y puede crear nuevos registros relacionados en línea a través de un cuadro de diálogo dedicado.
 
@@ -35,7 +41,7 @@ Al [ampliar el  [!DNL nms:offer] esquema](../administration/schemas.md) con un v
 
    ![Captura de pantalla que muestra el botón de definición de pantalla.](assets/offers-editable-list.png){zoomable="yes"}
 
-1. En la sección **[!UICONTROL Configuración de pantalla detallada]**, haga clic en el icono de puntos suspensivos sobre la tabla **[!UICONTROL Lista de campos personalizados]** y elija **[!UICONTROL Seleccionar atributos]**. [Más información](../administration/schemas-custom-fields.md).
+1. En la sección **[!UICONTROL Configuración de pantalla detallada]**, haga clic en el icono de puntos suspensivos sobre la tabla **[!UICONTROL Lista de campos personalizados]** y elija **[!UICONTROL atributos de Select]**. [Más información](../administration/schemas-custom-fields.md).
 
    ![Captura de pantalla que muestra el botón de definición de pantalla.](assets/offers-editable-list-0.png){zoomable="yes"}
 
@@ -61,7 +67,7 @@ Al [ampliar el  [!DNL nms:offer] esquema](../administration/schemas.md) con un v
 
    ![Captura de pantalla que muestra la pantalla de edición.](assets/offers-editable-list-4.png){zoomable="yes"}
 
-1. En la ficha **[!UICONTROL Configuración de pantalla]**, haga clic en **[!UICONTROL Seleccionar atributos]** y seleccione los atributos que desea utilizar al agregar un nuevo elemento a la lista; por ejemplo, un nombre de segmento y un campo personalizado.
+1. En la ficha **[!UICONTROL Configuración de pantalla]**, haga clic en **[!UICONTROL Atributos de Select]** y seleccione los atributos que desea utilizar al agregar un nuevo elemento a la lista, por ejemplo, un nombre de segmento y un campo personalizado.
 
    ![Captura de pantalla que muestra la pestaña de configuración de pantalla del cuadro de diálogo de configuración de vínculos de colección.](assets/offers-editable-list-5.png){zoomable="yes"}
 

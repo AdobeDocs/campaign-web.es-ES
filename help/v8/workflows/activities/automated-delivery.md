@@ -10,9 +10,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '593'
+source-wordcount: '629'
 ht-degree: 13%
 ---
 # Envío automatizado {#automated-delivery}
@@ -21,6 +21,12 @@ ht-degree: 13%
 >id="acw_orchestration_automated-delivery"
 >title="Actividad de envío automatizado"
 >abstract="La actividad **Envío automatizado** se usa para la automatización: cree o reutilice un envío en el flujo de trabajo y, a continuación, elija la acción que desea realizar (preparar, preparar e iniciar, enviar prueba, etc.). Puede seleccionar una entrega explícita existente creada fuera del flujo de trabajo o crear una nueva entrega a partir de una plantilla cada vez que se ejecute la actividad."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a elegir el origen de envío para una actividad de envío automatizado, seleccione la acción que desea ejecutar y configure las transiciones salientes, con un script opcional para adaptar la actividad a su propia lógica.
+
+>[!ENDSHADEBOX]
 
 La actividad **Envío automatizado** le permite crear, configurar y ejecutar acciones de envío directamente en el flujo de trabajo. Utilícelo cuando desee ejecutar una entrega predefinido en una programación o como parte de un flujo automatizado, o cuando desee generar una nueva entrega a partir de una plantilla cada vez que se ejecute la actividad.
 

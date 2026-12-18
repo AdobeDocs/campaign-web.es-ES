@@ -10,12 +10,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '470'
+source-wordcount: '506'
 ht-degree: 11%
 ---
 # Enriquecimiento de los mensajes transaccionales con datos de perfil{#profile-enrichment}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear un mensaje transaccional, definir el tipo de evento, configurar opciones de enriquecimiento y definir el contenido para que pueda personalizar los mensajes con los datos de la base de datos de Adobe Campaign antes de validarlos y enviarlos.
+
+>[!ENDSHADEBOX]
 
 Esta capacidad le permite personalizar mensajes transaccionales vinculando campos de base de datos de Adobe Campaign al contenido del mensaje. Puede seleccionar asignaciones de destinatario, columnas de enriquecimiento y una clave de reconciliación para garantizar una personalización precisa y en tiempo real mientras mantiene los umbrales de rendimiento.
 
@@ -50,7 +56,7 @@ En primer lugar, debe crear un nuevo mensaje transaccional.
 
 A continuación, debe definir el evento como basado en perfiles para dirigirse a los datos contenidos en la base de datos de Adobe Campaign.
 
-1. En la sección **Tipo de evento**, seleccione **Seleccionar tipo de evento** y, a continuación, elija si desea usar un tipo de evento existente o crear el suyo propio.
+1. En la sección **Tipo de evento**, seleccione **Tipo de evento de Select** y, a continuación, elija si desea utilizar un tipo de evento existente o crear el suyo propio.
 
    >[!NOTE]
    >

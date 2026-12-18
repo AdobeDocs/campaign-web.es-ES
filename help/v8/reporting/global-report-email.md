@@ -21,12 +21,18 @@ topic_v2:
     internal-label: Security
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1689'
-ht-degree: 27%
+source-wordcount: '1723'
+ht-degree: 26%
 ---
 # Informes globales del canal de correo electrónico {#global-report-direct}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a analizar los resúmenes de envíos de correo electrónico en el nivel de canal, revisar el rendimiento de los envíos e investigar los no entregables por tipo de error y dominio, de modo que pueda evaluar los resultados en las campañas y envíos.
+
+>[!ENDSHADEBOX]
 
 Los informes globales proporcionan a los usuarios una visión general completa de las métricas de tráfico y participación a nivel de canal.
 

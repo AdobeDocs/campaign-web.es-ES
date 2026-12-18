@@ -22,12 +22,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 2%
+source-wordcount: '358'
+ht-degree: 1%
 ---
 # Introducción a las alertas de envío {#gs-delivery-alerting}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a leer el contenido de las notificaciones por correo electrónico de las alertas de envío y a configurar alertas de envío para que grupos de usuarios puedan supervisar las ejecuciones de envío y reaccionar rápidamente a los problemas.
+
+>[!ENDSHADEBOX]
 
 Las alertas de envío son un sistema de administración de alertas que permite a grupos de usuarios recibir automáticamente notificaciones por correo electrónico con información sobre sus ejecuciones de envío. Los destinatarios monitorizan los envíos en curso procesados por Adobe Campaign y toman las medidas adecuadas si surgen problemas.
 

@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '429'
+source-wordcount: '469'
 ht-degree: 4%
 ---
 # Usar un grupo de reventado {#trap-group}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a trabajar con grupos de reventado que agregan destinatarios fuera de sus criterios de segmentación, interpretan su comportamiento de generación de informes e incluyen perfiles de prueba en una entrega por selección o condición, para verificar la distribución y proteger su lista de correo.
+
+>[!ENDSHADEBOX]
 
 Se usa un **[!UICONTROL grupo de reventado]** (también conocido como **[!UICONTROL lista semilla]**) para incluir direcciones específicas en las entregas a fin de supervisar y verificar el proceso de distribución mediante perfiles de destino que no coinciden con los criterios de destino definidos. De este modo, los destinatarios que estén fuera del ámbito de la entrega pueden recibirlo, como cualquier otro destinatario objetivo.
 
@@ -54,15 +60,15 @@ Para configurar un **[!UICONTROL grupo de reventado]**, ve a la configuración d
 
 ### Seleccionar perfiles de prueba {#select-test-profiles}
 
-Cuando elija **Seleccionar perfiles de prueba**, use el botón **Agregar perfiles de prueba** como se muestra a continuación:
+Cuando elija **perfiles de prueba de Select**, use el botón **Agregar perfiles de prueba** como se muestra a continuación:
 
 [Captura de pantalla del botón Añadir perfil de prueba](assets/trap-no-test-profile.png){zoomable="yes"}
 
-Al hacer clic en el botón, puede acceder a los perfiles de prueba para agregarlos a su **[!UICONTROL grupo de captura]**. Seleccione los que desee utilizar.
+Al hacer clic en el botón, puede acceder a los perfiles de prueba para agregarlos a su **[!UICONTROL grupo de captura]**. Select los que desea utilizar.
 
 También puede crear nuevos perfiles de prueba. [Más información](#create-seed)
 
-[Captura de pantalla de interfaz Seleccionar perfiles de prueba](assets/trap-select-test-profiles.png){zoomable="yes"}
+[Captura de pantalla de interfaz de perfiles de prueba Select](assets/trap-select-test-profiles.png){zoomable="yes"}
 
 Después de confirmar los perfiles de prueba, compruebe que aparece el número correcto en **[!UICONTROL Grupo de reventado]**.
 

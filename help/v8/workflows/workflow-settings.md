@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1087'
-ht-degree: 28%
+source-wordcount: '1122'
+ht-degree: 27%
 ---
 # Configuración del flujo de trabajo {#workflow-settings}
 
@@ -22,6 +22,12 @@ ht-degree: 28%
 >id="acw_workflow_creation_properties"
 >title="Propiedades del flujo de trabajo"
 >abstract="En esta pantalla, elija la plantilla que desea utilizar para crear el flujo de trabajo y especifique una etiqueta. Expanda la sección **Opciones adicionales** para configurar más opciones, como el nombre interno del flujo de trabajo, su carpeta, zona horaria y grupo de supervisores. Se recomienda muy especialmente seleccionar un grupo de supervisores para que los operadores sean advertidos si se produce un error."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo configurar las propiedades del flujo de trabajo, establecer la configuración de segmentación y ejecución, definir el comportamiento de la administración de errores y, a continuación, usar un script de inicialización para establecer variables o modificar las propiedades de actividad para el flujo de trabajo específico.
+
+>[!ENDSHADEBOX]
 
 Al crear un flujo de trabajo u organizar actividades de flujo de trabajo en el lienzo, acceda a la configuración avanzada relacionada con el flujo de trabajo. Por ejemplo, defina una zona horaria específica para el flujo de trabajo, administre cómo debe comportarse el flujo de trabajo en caso de error o administre el retraso después del cual se depura el historial del flujo de trabajo.
 
@@ -63,7 +69,7 @@ Cuando el flujo de trabajo está [asociado con una campaña](create-workflow.md)
 >title="Configuración de segmentación"
 >abstract="En esta sección, puede seleccionar la dimensión de segmentación para segmentar los perfiles en el flujo de trabajo y elegir mantener los resultados del flujo de trabajo entre dos ejecuciones. Esta opción solo debe utilizarse con fines de prueba y nunca debe habilitarse en un flujo de trabajo de producción."
 
-* **[!UICONTROL Dimensión de segmentación]**: Seleccione la dimensión de segmentación que se utilizará para segmentar perfiles, como destinatarios, beneficiarios de contratos, operadores, suscriptores y otros. [Más información sobre las dimensiones de segmentación](../audience/targeting-dimensions.md).
+* **[!UICONTROL Dimensión de segmentación]**: Select usa la dimensión de segmentación para segmentar perfiles, como destinatarios, beneficiarios de contratos, operadores, suscriptores y otros. [Más información sobre las dimensiones de segmentación](../audience/targeting-dimensions.md).
 
 * **[!UICONTROL Mantener el resultado de poblaciones provisionales entre dos ejecuciones]**: De forma predeterminada, solo se conservan las tablas de trabajo de la última ejecución del flujo de trabajo. Las tablas de trabajo de ejecuciones anteriores se depuran mediante un flujo de trabajo técnico, que se ejecuta diariamente.
 

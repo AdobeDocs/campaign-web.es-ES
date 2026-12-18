@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '427'
-ht-degree: 29%
+source-wordcount: '463'
+ht-degree: 27%
 ---
 # Unirse {#join}
 
@@ -26,6 +26,12 @@ ht-degree: 29%
 >id="acw_orchestration_join"
 >title="Actividad de unión"
 >abstract="La actividad **Unión** le permite combinar varias transiciones de entrada. Elija si desea continuar cuando se completen todas las transiciones entrantes (AND) o cuando se complete cualquier transición entrante (OR)."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo sincronizar ramas de flujo de trabajo con Unirse, elegir si AND u OR evalúa las transiciones entrantes y seguir un ejemplo de entrega que controla cuándo se envían las notificaciones push, de modo que las ramas convergen según lo previsto.
+
+>[!ENDSHADEBOX]
 
 La actividad **Join** es una actividad **Flow control**. Sincroniza varias ramas de ejecución de un flujo de trabajo.
 Puede elegir cómo se evalúan las transiciones entrantes:

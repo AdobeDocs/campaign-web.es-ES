@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e6ff21d3-dec6-4298-8590-7c749fffaf78
     internal-label: Content and assets
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '542'
+source-wordcount: '577'
 ht-degree: 2%
 ---
 # Creación y administración de sus marcas {#brands}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar los perfiles de producto necesarios para acceder a las marcas en [!DNL Adobe Campaign Web], crear directrices manualmente o a partir de un documento y designar una marca predeterminada con la que se evaluará automáticamente el contenido.
+
+>[!ENDSHADEBOX]
 
 Las directrices de marca son un conjunto completo de reglas y estándares que definen la identidad visual y verbal de una marca. Sirven como referencia para garantizar una representación de marca coherente en todos los canales de marketing y comunicación.
 
@@ -38,7 +44,7 @@ Para acceder al menú **[!UICONTROL Marcas]** en [!DNL Adobe Campaign Web], los 
 
    ![Página de inicio de Admin Console con acceso al producto de Campaign](assets/brands_admin_1.png)
 
-1. Seleccione **[!DNL Product profile]** según el nivel de permisos que desee otorgar al usuario.
+1. Select el **[!DNL Product profile]** en función del nivel de permisos que desee conceder al usuario.
 
    ![Selección de perfil de producto en Admin Console](assets/brands_admin_2.png)
 

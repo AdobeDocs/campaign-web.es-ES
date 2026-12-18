@@ -15,12 +15,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '517'
-ht-degree: 3%
+source-wordcount: '554'
+ht-degree: 2%
 ---
 # Creación de una dimensión de perfil{#creating-a-custom-profile-dimension}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a ampliar los esquemas de registro de envíos y destinatarios con un campo personalizado, a vincular ese campo a una dimensión de informes y a utilizar la dimensión para desglosar informes dinámicos según sus propios datos de perfil.
+
+>[!ENDSHADEBOX]
 
 Los informes también se pueden crear y administrar en función de los datos de perfil creados durante la extensión del esquema de destinatario.
 
@@ -80,7 +86,7 @@ Antes de ampliar el registro con nuestro campo de perfil, asegúrese de que se a
 
 1. Haga clic en **[!UICONTROL Nuevo]** para crear su dimensión de informes dinámicos correspondiente.
 
-1. Seleccione **[!UICONTROL Editar expresión]** y examine el esquema Destinatario para encontrar el campo de perfil creado anteriormente.
+1. Select **[!UICONTROL Editar expresión]** y examinar el esquema Destinatario para encontrar el campo de perfil creado anteriormente.
 
    ![](assets/custom_field_6.png)
 

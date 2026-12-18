@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '966'
-ht-degree: 32%
+source-wordcount: '1003'
+ht-degree: 31%
 ---
 # Código JavaScript {#javascript-code}
 
@@ -45,6 +45,12 @@ ht-degree: 32%
 >id="acw_orchestration_javascript_processerrors"
 >title="Errores de proceso"
 >abstract="Active la opción **[!UICONTROL Procesar errores]** para mantener los errores que se producen durante la ejecución del script en una transición de salida adicional."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo ejecutar JavaScript en un flujo de trabajo, configurar actividades de código avanzado y seguir ejemplos que inicialicen variables basadas en población o activen transiciones basadas en valores de variable para agregar lógica personalizada al flujo de trabajo.
+
+>[!ENDSHADEBOX]
 
 La actividad **JavaScript code** es una actividad de **administración de datos**. Utilice esta actividad para ejecutar un script de JavaScript en el contexto de un flujo de trabajo. Esto permite recopilar información de la base de datos o realizar otras operaciones complejas.
 
@@ -82,7 +88,7 @@ Las actividades avanzadas de JavaScript le permiten realizar operaciones complej
 
 Para configurar una actividad de Advanced JavaScript code, siga estos pasos:
 
-1. Seleccione el tipo **Advanced** y, a continuación, configure los fragmentos de código para ejecutar:
+1. Select el tipo **Advanced** y, a continuación, configure los fragmentos de código para que se ejecuten:
 
    * Haga clic en **[!UICONTROL Editar el código de la primera llamada]** para definir el script que se ejecutará durante la primera llamada.
    * Haga clic en **[!UICONTROL Editar código de llamada siguiente]** para definir el script que se ejecutará durante las llamadas subsiguientes del flujo de trabajo. (opcional)

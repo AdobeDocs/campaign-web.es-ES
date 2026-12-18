@@ -10,12 +10,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '205'
-ht-degree: 42%
+source-wordcount: '240'
+ht-degree: 36%
 ---
 # Crear y administrar una carpeta
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear una carpeta en el árbol de navegación de Adobe Campaign, revise el tipo de carpeta heredado de su carpeta principal y seleccione un tipo diferente para poder organizar el contenido.
+
+>[!ENDSHADEBOX]
 
 En Adobe Campaign, puede crear nuevas carpetas para administrar el árbol de navegación. En **[!UICONTROL Explorer]**, vaya a la carpeta en la que desea crear una nueva.
 

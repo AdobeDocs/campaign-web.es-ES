@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '405'
-ht-degree: 12%
+source-wordcount: '439'
+ht-degree: 11%
 ---
 # Previsualización y envío de un envío de SMS {#send-sms-delivery}
 
@@ -25,6 +25,12 @@ ht-degree: 12%
 >id="acw_deliveries_metrics_newquarantines"
 >title="Nueva métrica de cuarentenas"
 >abstract="Número total de direcciones en cuarentena después de un envío fallido (usuario desconocido, dominio no válido) en relación con el número de mensajes que se van a enviar."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo obtener una vista previa del SMS con perfiles de prueba, probar el mensaje y realizar la entrega para poder confirmar que el contenido personalizado aparece correctamente antes de que llegue a la audiencia principal.
+
+>[!ENDSHADEBOX]
 
 ## Previsualización del envío de SMS {#preview-sms}
 

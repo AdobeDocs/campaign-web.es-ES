@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '377'
-ht-degree: 24%
+source-wordcount: '410'
+ht-degree: 22%
 ---
 # Introducción a los informes de campaña {#campaign-reports}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a abrir paneles de campañas desde [!UICONTROL Campañas] y a explorar los datos de informes por canal. Luego, filtre los resultados por entregas seleccionadas, intervalos de tiempo, carpetas o reglas de consulta para enfocar su análisis.
+
+>[!ENDSHADEBOX]
 
 Los **informes de campaña** ofrecen una descripción general completa de la **campaña**, que incluye toda la información pertinente sobre los distintos envíos incluidos. Estos informes ofrecen un análisis detallado del rendimiento de cada envío por canal, incluidas las tasas de éxito, la participación de la audiencia y otras métricas clave. Le ayudan a evaluar la eficacia y el impacto generales de su campaña.
 

@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1012'
-ht-degree: 18%
+source-wordcount: '1051'
+ht-degree: 17%
 ---
 # Importación de un público de correo electrónico desde un archivo {#audience-from-file}
 
@@ -41,6 +41,12 @@ ht-degree: 18%
 >title="Vista previa del archivo"
 >abstract="Compruebe la previsualización de las columnas del archivo externo. Esta pantalla solo muestra hasta 30 registros."
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a cumplir los requisitos para cargar perfiles de un archivo, seleccione y configure un archivo de entrada TXT o CSV, y previsualice y pruebe el correo electrónico para poder enviarlo a perfiles externos con confianza.
+
+>[!ENDSHADEBOX]
+
 La interfaz de usuario web de Adobe Campaign permite segmentar perfiles almacenados en un archivo externo. Una vez cargados los perfiles, todos los campos del archivo de entrada están disponibles para su uso para personalizar la entrega [Aprenda a personalizar el contenido](../personalization/personalize.md).
 
 Puede elegir cargar únicamente perfiles para este envío de correo electrónico independiente específico, sin añadirlos a la base de datos, o importarlos y reconciliarlos en la base de datos. [Más información](#upload).
@@ -55,22 +61,22 @@ Puede elegir cargar únicamente perfiles para este envío de correo electrónico
 * Los formatos de archivo admitidos son: texto (TXT) y valor separado por comas (CSV).
 * No puede utilizar [grupos de control](control-group.md) al cargar la población de público destinatario desde un archivo externo.
 
-## Selección y configuración del archivo de entrada {#upload}
+## Select y configuración del archivo de entrada {#upload}
 
 Para segmentar perfiles a partir de un archivo en los correos electrónicos, siga estos pasos:
 
 1. Abra una entrega de correo electrónico existente o [cree una nueva entrega de correo electrónico](../email/create-email.md).
-1. En la sección **Audiencia**, haga clic en el botón **Seleccionar audiencia** y, a continuación, elija **Seleccionar del archivo**.
+1. En la sección **Audiencia**, haga clic en el botón **Audiencia de Select** y, a continuación, elija **Select en el archivo**.
 
-   ![Captura de pantalla que muestra la opción Seleccionar del archivo en la sección Audiencia](assets/select-from-file.png){zoomable="yes"}
+   ![Captura de pantalla que muestra la opción Select desde archivo en la sección Audiencia](assets/select-from-file.png){zoomable="yes"}
 
-1. Seleccione el archivo local que desea cargar. El formato de archivo debe alinearse con el [archivo de muestra](#sample-file).
+1. Select carga el archivo local. El formato de archivo debe alinearse con el [archivo de muestra](#sample-file).
 1. Obtenga una vista previa y compruebe cómo se asignan los datos en la sección central de la pantalla.
 
    ![Captura de pantalla que muestra la vista previa de asignación de datos en la sección central](assets/select-from-file-map.png)
 
 1. Especifique la columna que contiene la dirección de correo electrónico de la lista desplegable **Campo de dirección**. También puede seleccionar la columna de lista de bloqueados de la si dispone de dicha información en el archivo de entrada.
-1. En la sección **[!UICONTROL Columnas]**, expanda una columna para ajustar su configuración y definir cómo dar formato a los datos mediante las opciones disponibles. Para cada columna que desee usar para la reconciliación, use **[!UICONTROL Seleccionar campo de destino]** para asignarlo a un atributo de esquema de destinatario.
+1. En la sección **[!UICONTROL Columnas]**, expanda una columna para ajustar su configuración y definir cómo dar formato a los datos mediante las opciones disponibles. Para cada columna que desee usar para la reconciliación, use **[!UICONTROL campo de destino de Select]** para asignarlo a un atributo de esquema de destinatario.
 
 1. Use el modificador **[!UICONTROL Do not import the recipients into the database]** para controlar si los perfiles del archivo se importan y se reconcilian en la base de datos. Si decide importarlos, aparecerá la sección **[!UICONTROL Asignación de campos y reconciliación]**. Configure los siguientes parámetros:
 
@@ -158,7 +164,7 @@ La web de Campaign le permite obtener una vista previa y enviar pruebas cuando s
 
 1. Haga clic en el botón **[!UICONTROL Simular contenido]** de la pantalla de edición de contenido de envío y luego haga clic en el botón **[!UICONTROL Agregar perfiles de prueba]**.
 
-1. Se muestran los perfiles contenidos en el archivo cargado. Seleccione los perfiles que desee usar para obtener una vista previa del contenido y haga clic en **[!UICONTROL Seleccionar]**.
+1. Se muestran los perfiles contenidos en el archivo cargado. Select usa los perfiles que deseas usar para obtener una vista previa del contenido y haz clic en **[!UICONTROL Select]**.
 
 1. En el panel derecho de la pantalla aparece una vista previa del contenido de la entrega. Los elementos personalizados se sustituyen por los datos del perfil seleccionado en el panel izquierdo. [Más información sobre la vista previa del contenido de envío](../preview-test/preview-content.md)
 

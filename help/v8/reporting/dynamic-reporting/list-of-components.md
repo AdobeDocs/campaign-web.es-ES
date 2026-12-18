@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '764'
-ht-degree: 2%
+source-wordcount: '802'
+ht-degree: 1%
 ---
 # Lista de componentes {#list-of-components}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar las dimensiones de informes y sus definiciones, aplique métricas de correo electrónico para la entrega y la participación y seleccione segmentos basados en la edad, de modo que pueda elegir los componentes adecuados para filtrar los datos de los destinatarios en los informes dinámicos.
+
+>[!ENDSHADEBOX]
 
 Tenga en cuenta que si dos componentes no son compatibles, la celda mostrará el valor **None**.
 

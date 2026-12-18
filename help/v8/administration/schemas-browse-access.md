@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '531'
+source-wordcount: '564'
 ht-degree: 3%
 ---
 # Acceso y configuración de esquemas {#access}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a examinar esquemas en Adobe Campaign, inspeccionar sus registros de información general y de base de datos y abrir la definición de pantalla para que pueda personalizar el modo en que aparecen los datos de esquema en la interfaz.
+
+>[!ENDSHADEBOX]
 
 Se puede acceder a los esquemas desde el menú **[!UICONTROL Administración]** > **[!UICONTROL Esquemas]**.
 
@@ -54,7 +60,7 @@ Para acceder a la definición de pantalla:
 
    ![Pantalla de lista de esquemas que muestra los esquemas y filtros disponibles](assets/schemas-list2.png)
 
-1. Seleccione el nombre del esquema en la lista para abrirlo y haga clic en el botón **[!UICONTROL Screen edition]** de la vista de detalles del esquema para acceder a la definición de pantalla.
+1. Select el nombre del esquema en la lista para abrirlo y haga clic en el botón **[!UICONTROL Edición de pantalla]** de la vista de detalles del esquema para acceder a la definición de pantalla.
 
    ![Pantalla de lista de esquemas que muestra los esquemas y filtros disponibles](assets/schemas-list3.png)
 
@@ -70,4 +76,4 @@ Desde la definición de pantalla, puede:
 * [Agregar listas de colección](schemas-collection-lists.md) - Agregar listas de colección para mostrar datos relacionados en pantallas de perfil.
 * [Acciones de control en los datos](schemas-action-data.md): restringe las acciones de creación, edición y eliminación para esquemas personalizados.
 
-Para esquemas que alimentan una o más entradas en la navegación izquierda, como **nms:delivery** o **xtk:workflow**, la definición de pantalla también muestra una sección **[!UICONTROL Acceso de navegación lateral]**. Seleccione la casilla de verificación **[!UICONTROL Quitar el acceso al menú de]** correspondiente a una entrada de menú para ocultarla de la navegación izquierda para todos los usuarios de la instancia, independientemente de sus derechos de acceso individuales. Algunos esquemas activan varias entradas de menú: por ejemplo, **nms:delivery** se comparte mediante las entradas **[!UICONTROL Envíos]** y **[!UICONTROL Mensajes transaccionales]**, por lo que se muestra una casilla de verificación para cada una de ellas.
+Para esquemas que alimentan una o más entradas en la navegación izquierda, como **nms:delivery** o **xtk:workflow**, la definición de pantalla también muestra una sección **[!UICONTROL Acceso de navegación lateral]**. Select cambió la casilla de verificación **[!UICONTROL Quitar acceso al menú de]** correspondiente a una entrada de menú para ocultarla de la navegación izquierda, para todos los usuarios de la instancia, independientemente de sus derechos de acceso individuales. Algunos esquemas activan varias entradas de menú: por ejemplo, **nms:delivery** se comparte mediante las entradas **[!UICONTROL Envíos]** y **[!UICONTROL Mensajes transaccionales]**, por lo que se muestra una casilla de verificación para cada una de ellas.

@@ -13,12 +13,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '94'
-ht-degree: 5%
+source-wordcount: '130'
+ht-degree: 3%
 ---
 # Cuenta externa de Hadoop {#external-hadoop}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo configurar una cuenta externa de Hadoop especificando la dirección URL del servidor de almacenamiento de Hadoop y el nombre de la cuenta para poder conectar la instancia de Campaign a una base de datos externa de Hadoop.
+
+>[!ENDSHADEBOX]
 
 La cuenta externa Hadoop permite conectar la instancia de Campaign a la base de datos externa Hadoop. Puede obtener más información sobre Hadoop en [Documentación de la consola de Campaign V7](https://experienceleague.adobe.com/es/docs/campaign-classic/using/installing-campaign-classic/accessing-external-database/configure-fda/config-databases/configure-fda-hadoop){target=_blank}.
 

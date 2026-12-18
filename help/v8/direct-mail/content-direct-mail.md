@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '648'
-ht-degree: 18%
+source-wordcount: '681'
+ht-degree: 17%
 ---
 # Diseño del archivo de extracción {#design-direct-mail}
 
@@ -35,6 +35,12 @@ ht-degree: 18%
 >id="acw_directmail_properties_content"
 >title="Contenido"
 >abstract="En esta sección, especifique las columnas que desea mostrar en el archivo de extracción. Cuando haya terminado, podrá, puede obtener una vista previa del archivo de extracción mediante el botón **Simular contenido**."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo configurar las propiedades del archivo de extracción, incluido un nombre de archivo personalizado con atributos de base de datos y sus columnas, de modo que el archivo contenga los datos que necesita su proveedor de correo postal.
+
+>[!ENDSHADEBOX]
 
 Para diseñar el contenido del archivo de extracción generado por su envío de correo postal, haga clic en el botón **[!UICONTROL Editar contenido]** de su página de envío y, a continuación, configure las propiedades y el contenido del archivo.
 

@@ -15,10 +15,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '535'
-ht-degree: 13%
+source-wordcount: '570'
+ht-degree: 12%
 ---
 # Trabajo con códigos JavaScript {#javascript-codes}
 
@@ -31,6 +31,12 @@ ht-degree: 13%
 >id="acw_javascript_codes_create"
 >title="Crear código JavaScript"
 >abstract="Defina un espacio de nombres, un nombre y una etiqueta para su código JavaScript y, a continuación, escriba su contenido utilizando las funciones predefinidas disponibles para las condiciones y el formato de fecha. Una vez creados, el espacio de nombres y el nombre no se pueden modificar."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar códigos JavaScript como funciones reutilizables, a crear un código con su área de nombres y contenido, y a cargar bibliotecas y funciones de referencia en flujos de trabajo para que pueda reutilizar la lógica en todos los flujos de trabajo.
+
+>[!ENDSHADEBOX]
 
 ## Acerca de los códigos JavaScript {#about}
 

@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '293'
+source-wordcount: '328'
 ht-degree: 1%
 ---
 # Validación de mensajes transaccionales
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a simular el contenido de un mensaje transaccional con una muestra de contexto y a enviar una prueba para que pueda verificar la personalización y experimentar el mensaje a través del canal seleccionado antes de que se ponga en marcha.
+
+>[!ENDSHADEBOX]
 
 Durante o después de crear el mensaje transaccional, es posible que desee validar el contenido mediante una muestra de datos.
 

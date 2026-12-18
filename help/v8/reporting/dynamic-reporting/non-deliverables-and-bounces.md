@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '128'
-ht-degree: 6%
+source-wordcount: '163'
+ht-degree: 4%
 ---
 # Rechazos y correos que no se pueden entregar{#non-deliverables-and-bounces}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a leer los errores de entrega de la tabla [!UICONTROL Información general], a distinguir las devoluciones temporales y permanentes y a analizar cómo se distribuyen las devoluciones entre los dominios de los destinatarios para que pueda encontrar dónde fallan las entregas.
+
+>[!ENDSHADEBOX]
 
 El informe **[!UICONTROL No entregables y devoluciones]** proporciona detalles sobre todos los errores encontrados durante una entrega.
 

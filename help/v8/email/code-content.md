@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 12%
+source-wordcount: '209'
+ht-degree: 10%
 ---
 # Codifique su propio contenido de correo electrónico {#code-content}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a escribir HTML sin procesar usando [!UICONTROL Codifique su propio código] en el Designer de correo electrónico, agregue personalización desde el panel izquierdo y previsualice el resultado con perfiles de prueba para poder generar contenido de correo electrónico directamente en el código.
+
+>[!ENDSHADEBOX]
 
 Use el modo **[!UICONTROL Codifique su propio]** para importar HTML sin procesar y codifique el contenido de su correo electrónico.
 

@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1057'
+source-wordcount: '1094'
 ht-degree: 3%
 ---
 # Crear y publicar una oferta {#create-offer}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo acceder al catálogo de ofertas, crear una oferta con su idoneidad y contenido, previsualizarla, aprobarla e implementarla, y utilizarla en una entrega para que pueda presentar propuestas relevantes a los destinatarios.
+
+>[!ENDSHADEBOX]
 
 Una **oferta** es una propuesta individual con su propio período de elegibilidad, filtro de destinatario, peso y contenido. Las ofertas se organizan en el catálogo de ofertas a través de **categorías** y se presentan a los destinatarios a través de **espacio de ofertas**.
 
@@ -41,7 +47,7 @@ Para crear una oferta nueva:
 
 1. En la lista de ofertas, haga clic en **[!UICONTROL Crear oferta]**.
 
-1. Seleccione la **[!UICONTROL plantilla]** desde la que crear la oferta (por ejemplo, una oferta en blanco o una plantilla de oferta anónima).
+1. Select cambió la **[!UICONTROL Plantilla]** desde la que se creará la oferta (por ejemplo, una oferta en blanco o una plantilla de oferta anónima).
 
    ![Captura de pantalla que muestra la creación de la oferta.](assets/offers-offer-1.png){zoomable="yes"}
 
@@ -97,7 +103,7 @@ Puede obtener una vista previa de la oferta antes de enviarla.
 
    ![Captura de pantalla que muestra la vista previa de la oferta.](assets/offers-offer-3.png){zoomable="yes"}
 
-1. Seleccione un perfil de destino y, si procede, el espacio de oferta en el que se debe ejecutar la vista previa.
+1. Select proporciona un perfil de destino y, si corresponde, el espacio de oferta en el que se debe ejecutar la vista previa.
 
    La función de renderización definida en el espacio de oferta se aplica al contenido de la oferta y se muestra la representación resultante.
 

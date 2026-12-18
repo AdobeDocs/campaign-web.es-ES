@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '378'
-ht-degree: 1%
+source-wordcount: '409'
+ht-degree: 0%
 ---
 # Adición de paneles{#adding-panels}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a agregar paneles en blanco y tablas improvisadas con componentes y segmentos, luego ajuste la configuración de columna para organizar los datos del informe antes de crear visualizaciones a partir de filas seleccionadas.
+
+>[!ENDSHADEBOX]
 
 ## Añadir un panel en blanco {#adding-a-blank-panel}
 
@@ -73,7 +79,7 @@ Es posible cambiar el tamaño de cada tabla y visualización, y estas se pueden 
    * **[!UICONTROL Fondo]**: permite mostrar u ocultar la barra de progreso horizontal en las celdas.
    * **[!UICONTROL Incluir reintentos]**: permite incluir reintentos en el resultado. Esto solo está disponible para **[!UICONTROL Enviados]** y **[!UICONTROL Devoluciones + Errores]**.
 
-1. Seleccione una o varias filas y haga clic en el icono **[!UICONTROL Visualizar]**. Se agrega una visualización para reflejar las filas seleccionadas.
+1. Select una o varias filas y haga clic en el icono **[!UICONTROL Visualizar]**. Se agrega una visualización para reflejar las filas seleccionadas.
 
    ![](assets/dynamic_report_freeform_5.png)
 

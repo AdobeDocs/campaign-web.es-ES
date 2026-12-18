@@ -25,13 +25,19 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '594'
+source-wordcount: '629'
 ht-degree: 3%
 ---
 
 # Envío de un mensaje de LINE {#send-line}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear un envío de LINE, seleccionar una audiencia, definir contenido de texto, imagen o vídeo, y programarlo y enviarlo para que pueda llegar a sus suscriptores de LINE con el mensaje correcto.
+
+>[!ENDSHADEBOX]
 
 Puede crear y enviar mensajes de LINE a sus suscriptores mediante contenido de texto, imagen o vídeo. Los envíos de LINE se pueden crear como envíos independientes o añadir a un flujo de trabajo.
 
@@ -57,7 +63,7 @@ Esta página muestra cómo crear una entrega de LINE independiente, pero se apli
 
 ## Selección del público {#audience}
 
-1. Haga clic en **[!UICONTROL Seleccionar audiencia]** para segmentar una audiencia existente o generar una. El objetivo de los envíos de LINE se basa en **[!UICONTROL suscripciones de visitantes]**. [Más información sobre las audiencias](../audience/about-recipients.md).
+1. Haga clic en **[!UICONTROL Audiencia de Select]** para segmentar una audiencia existente o crear una. El objetivo de los envíos de LINE se basa en **[!UICONTROL suscripciones de visitantes]**. [Más información sobre las audiencias](../audience/about-recipients.md).
 
 1. Active la opción **[!UICONTROL Habilitar grupo de control]** para establecer un grupo de control y medir el impacto de su envío. Los mensajes no se envían a ese grupo de control, por lo que puede comparar el comportamiento de la población que recibió el mensaje con el comportamiento de los contactos que no lo recibieron. [Más información](../audience/control-group.md)
 

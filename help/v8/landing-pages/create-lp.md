@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1660'
-ht-degree: 26%
+source-wordcount: '1699'
+ht-degree: 25%
 ---
 # Creación y publicación de páginas de destino {#create-lp}
 
@@ -33,6 +33,12 @@ ht-degree: 26%
 >id="acw_landingpages_menu"
 >title="Creación y administración de páginas de destino"
 >abstract="Adobe Campaign le permite crear, diseñar y compartir páginas de destino para dirigir a los usuarios a las páginas web en línea en las que puede administrar la adquisición, suscripción o baja e incluir en la lista de bloqueados los casos de uso, en función de las plantillas integradas."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo tener acceso al inventario de páginas de aterrizaje, crear una página a partir de una plantilla disponible en [!DNL Adobe Campaign], configurar la protección de captcha y, a continuación, probarla y publicarla para poder insertar un vínculo al formulario en una entrega.
+
+>[!ENDSHADEBOX]
 
 La interfaz de usuario web de Campaign permite crear, diseñar y publicar páginas de destino. Después de la publicación, puede insertar un vínculo al formulario en una entrega. Cuando los destinatarios hacen clic en ese vínculo, se les dirige a la página de aterrizaje correspondiente.
 
@@ -102,7 +108,7 @@ Para crear una página de aterrizaje, siga estos pasos:
 
    ![Captura de pantalla que muestra el botón Crear página de aterrizaje.](assets/lp-create-button.png){zoomable="yes"}
 
-1. Seleccione una plantilla:
+1. Select una plantilla:
    * **[!UICONTROL Adquisición]**: Esta es la plantilla predeterminada para páginas de aterrizaje, que le permite capturar y actualizar datos de perfil.
    * **[!UICONTROL Suscripción]**: use esta plantilla para permitir que los usuarios se suscriban a un [servicio](../audience/manage-services.md) específico.
    * **[!UICONTROL Baja]**: esta plantilla se puede usar en una entrega enviada a los suscriptores de un servicio para permitirles cancelar su suscripción a este [servicio](../audience/manage-services.md).
@@ -150,7 +156,7 @@ Para crear una página de aterrizaje, siga estos pasos:
 
    ![Captura de pantalla que muestra la sección de datos adicionales.](assets/lp-additional-data.png){zoomable="yes"}
 
-1. Puede definir una fecha de inicio y una fecha de finalización para la página de destino. Seleccione **[!UICONTROL Habilitar la programación]** y establezca las fechas.
+1. Puede definir una fecha de inicio y una fecha de finalización para la página de destino. Select **[!UICONTROL Habilite la programación]** y establezca las fechas.
 
    ![Captura de pantalla que muestra las opciones de programación de la página de aterrizaje.](assets/lp-schedule.png){zoomable="yes"}
 
@@ -218,7 +224,7 @@ Para probar la página de aterrizaje, siga estos pasos:
 
 1. Al probar una página de aterrizaje dinámica (con la opción **[!UICONTROL Servicio de la URL]** seleccionada - [más información](../landing-pages/create-lp.md#define-actions-on-form-submission)
 
-1. Seleccione **[!UICONTROL Abrir vista previa]** para probar la página de aterrizaje.
+1. Select **[!UICONTROL Abrir vista previa]** para probar la página de aterrizaje.
 
    ![Captura de pantalla del botón Abrir vista previa](assets/lp-open-preview.png){zoomable="yes"}
 
@@ -228,7 +234,7 @@ Para probar la página de aterrizaje, siga estos pasos:
 
    ![Ejemplo de envío](assets/lp-preview.png){zoomable="yes"}
 
-1. Seleccione otros perfiles de prueba para previsualizar el procesamiento de cada variante de la página de aterrizaje.
+1. Select utiliza otros perfiles de prueba para previsualizar el procesamiento de cada variante de la página de aterrizaje.
 
 <!--Can you preview Confirmation/Error/Expiration pages?-->
 

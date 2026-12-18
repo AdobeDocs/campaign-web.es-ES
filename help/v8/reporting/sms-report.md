@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '620'
-ht-degree: 31%
+source-wordcount: '652'
+ht-degree: 30%
 ---
 # Informes de envío de SMS {#sms-report}
 
@@ -27,6 +27,12 @@ ht-degree: 31%
 >id="acw_delivery_reporting_sending_sms"
 >title="Envío de creación de informes"
 >abstract="La pestaña **Envío** dentro del informe proporciona una perspectiva detallada de las interacciones de los visitantes con los envíos y cualquier posible error que hayan encontrado."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a leer las métricas de información general de entrega de SMS, analizar la población objetivo e interpretar las estadísticas generales para seguir los mensajes enviados, las entregas correctas, los errores y las cuarentenas de una entrega individual.
+
+>[!ENDSHADEBOX]
 
 La **descripción general de la entrega de SMS** proporciona un resumen detallado de su entrega de SMS, con información exhaustiva y datos específicos. Incluye información completa sobre el rendimiento, la eficacia y los resultados de su envío.
 

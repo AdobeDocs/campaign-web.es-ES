@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2205'
-ht-degree: 68%
+source-wordcount: '2246'
+ht-degree: 67%
 ---
 # Editar expresiones {#expression}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a abrir el editor de expresiones desde condiciones de consulta personalizadas, a crear expresiones usando atributos y valores de base de datos y a usar funciones de ayuda para cálculos y manipulación de datos, de modo que pueda escribir reglas avanzadas para llevar a cabo consultas específicas.
+
+>[!ENDSHADEBOX]
 
 La edición de una expresión implica la introducción manual de condiciones para formar una regla. Este modo permite utilizar funciones avanzadas, que permiten manipular los valores utilizados para llevar a cabo consultas específicas, como la manipulación de fechas, cadenas, campos numéricos y ordenación.
 
@@ -261,7 +267,7 @@ Las funciones de fecha manipulan los valores de fecha y hora.
 <td>MonthsOld(&lt;date&gt;)</td>
 </tr>
 <tr>
-<td><strong>Oldest</strong></td>
+<td><strong>Más antiguo</strong></td>
 <td>Devuelve la fecha más antigua de un intervalo</td>
 <td>Oldest(&lt;fecha, fecha&gt;)</td>
 </tr>

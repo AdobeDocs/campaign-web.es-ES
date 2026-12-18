@@ -36,10 +36,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1109'
-ht-degree: 19%
+source-wordcount: '1144'
+ht-degree: 18%
 ---
 # Uso de plantillas de envíos {#work-with-delivery-templates}
 
@@ -47,6 +47,12 @@ ht-degree: 19%
 >id="acw_delivery_template_for_campaign"
 >title="Plantillas de envíos"
 >abstract="Para acelerar y mejorar el proceso de diseño, cree plantillas de envío para reutilizar el contenido y la configuración personalizados en las campañas. Esta funcionalidad estandariza la apariencia creativa, lo que permite una ejecución y un lanzamiento más rápidos de las campañas."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a acceder y administrar plantillas de envío, créelas duplicando una plantilla, convirtiendo un envío o iniciando nuevos envíos, y pruébelas para que pueda reutilizar el contenido y la configuración en todas las campañas.
+
+>[!ENDSHADEBOX]
 
 Para acelerar y mejorar el proceso de diseño, cree plantillas de envío para reutilizar el contenido y la configuración personalizados en las campañas. Esta funcionalidad estandariza la apariencia creativa, lo que permite una ejecución y un lanzamiento más rápidos de las campañas.
 
@@ -172,7 +178,7 @@ Para configurar una plantilla de envíos desde cero, siga estos pasos:
 
    ![Botón Crear plantilla](assets/templates-create-button.png){zoomable="yes"}
 
-1. Seleccione el canal que desee utilizar para la plantilla.
+1. Select el canal que desea utilizar para la plantilla.
 1. La plantilla de envío integrada de ese canal se utiliza de forma predeterminada para ayudarle a crear su propia plantilla. Utilice el botón dedicado a la derecha del canal seleccionado para seleccionar otra plantilla si es necesario.
 
    ![Selección de canal para una nueva plantilla](assets/templates-channel-browse.png){zoomable="yes"}
@@ -208,7 +214,7 @@ Puede probar la renderización de cualquier plantilla de envío, ya se cree desd
 
    ![Botón Simular contenido](assets/templates-simulate-button.png){zoomable="yes"}
 
-1. Seleccione uno o varios perfiles de prueba para comprobar el procesamiento del correo electrónico. También puede seleccionar perfiles reales de la base de datos. [Más información sobre los perfiles de prueba](../audience/test-profiles.md)
+1. Select tiene uno o más perfiles de prueba para comprobar el procesamiento del correo electrónico. También puede seleccionar perfiles reales de la base de datos. [Más información sobre los perfiles de prueba](../audience/test-profiles.md)
 
 1. Alterne entre los distintos perfiles para obtener una representación personalizada del mensaje según el perfil seleccionado. También puede ajustar el nivel de zoom y elegir la vista de escritorio o la vista móvil.
 

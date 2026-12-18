@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1255'
+source-wordcount: '1294'
 ht-degree: 2%
 ---
 # Generación de imágenes {#generative-image}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar la generación de imágenes de IA para correos electrónicos y páginas de aterrizaje en Adobe Campaign Web, revise las variaciones y la alineación de marca, y genere imágenes para notificaciones push, lo que producirá imágenes de marca que resuenen con su audiencia.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
@@ -50,7 +56,7 @@ Para empezar a generar imágenes con IA, primero configure la entrega y abra el 
    * **Correo electrónico**: Después de crear y configurar tu envío de correo electrónico, haz clic en **[!UICONTROL Editar contenido]**. [Más información](../email/create-email-content.md)
    * **Página de aterrizaje**: Después de crear y configurar la página de aterrizaje, haga clic en **[!UICONTROL Editar contenido]**. [Más información](../landing-pages/create-lp.md)
 
-1. Seleccione el recurso que desee cambiar y acceda al menú **[!UICONTROL Generar contenido]**.
+1. Select el recurso que deseas cambiar y accede al menú **[!UICONTROL Generar contenido]**.
 
    ![Captura de pantalla que muestra la selección de componentes de texto en Adobe Campaign Web](assets/image-genai-1.png){zoomable="yes"}
 
@@ -60,7 +66,7 @@ Aprenda a crear indicadores efectivos y configurar ajustes de imagen para genera
 
 1. Habilite la opción **[!UICONTROL Estilo de referencia]** para usar IA a fin de personalizar el nuevo contenido en función del contenido seleccionado.
 
-1. Seleccione su **[!UICONTROL marca]** para asegurarse de que el contenido generado por IA se ajuste a las especificaciones de su marca. [Más información](brands.md) sobre marcas.
+1. Select su **[!UICONTROL marca]** para garantizar que el contenido generado por IA se ajuste a las especificaciones de su marca. [Más información](brands.md) sobre marcas.
 
 1. Ajuste el contenido describiendo lo que desea generar en el campo **[!UICONTROL Preguntar]**.
 
@@ -70,7 +76,7 @@ Aprenda a crear indicadores efectivos y configurar ajustes de imagen para genera
 
 1. Adapte el mensaje utilizando la opción **[!UICONTROL Configuración de imagen]**:
 
-   * **[!UICONTROL Modelo generador]**: Seleccione entre **[!UICONTROL modelo Adobe]**, **[!UICONTROL modelo de socio]** para obtener funciones especializadas o **[!UICONTROL modelos personalizados]** entrenados en los recursos de su marca. [Más información](generative-models.md)
+   * **[!UICONTROL Modelo generador]**: Select del **[!UICONTROL modelo Adobe]** listo para usar, el **[!UICONTROL modelo de socio]** para funciones especializadas o **[!UICONTROL modelos personalizados]** entrenados en los recursos de su marca. [Más información](generative-models.md)
    * **[!UICONTROL Proporción de aspecto]**: determine la anchura y la altura del recurso. Elija entre proporciones comunes, como 16:9, 4:3, 3:2 o 1:1, o introduzca un tamaño personalizado.
    * **[!UICONTROL Tipo de contenido]**: Categorice la naturaleza del elemento visual y distinga entre distintas formas de representación visual, como fotografías, gráficos o arte.
    * **[!UICONTROL Intensidad visual]**: controla el impacto de la imagen ajustando su intensidad. Un ajuste más bajo (2) crea un aspecto más suave, mientras que un ajuste más alto (10) hace que la imagen sea más vibrante.
@@ -104,7 +110,7 @@ Después de generar variaciones de imagen, puede revisar los resultados, comprob
 
 1. Abra la pestaña **[!UICONTROL Alineación de marca]** para ver cómo se ajusta su contenido a las [directrices de marca](../content/brands.md).
 
-1. Haz clic en **[!UICONTROL Seleccionar]** cuando encuentres el contenido apropiado.
+1. Haz clic en **[!UICONTROL Select]** cuando encuentres el contenido apropiado.
 
 1. Después de definir el contenido del mensaje, haga clic en el botón **[!UICONTROL Simular contenido]** para controlar la representación y comprobar la configuración de personalización con perfiles de prueba. [Más información](../preview-test/preview-content.md)
 
@@ -130,7 +136,7 @@ Para empezar a generar imágenes para notificaciones push con IA, primero config
 
 Después de acceder a Generar contenido, puede ajustar la configuración de generación para crear imágenes que se alineen con su marca y admitan los objetivos de las notificaciones push. Configure los parámetros de solicitud e imagen para generar imágenes optimizadas para pantallas móviles.
 
-1. Seleccione su **[!UICONTROL marca]** para asegurarse de que el contenido generado por IA se ajuste a las especificaciones de su marca. [Más información](brands.md) sobre marcas.
+1. Select su **[!UICONTROL marca]** para garantizar que el contenido generado por IA se ajuste a las especificaciones de su marca. [Más información](brands.md) sobre marcas.
 
 1. Ajuste el contenido describiendo lo que desea generar en el campo **[!UICONTROL Preguntar]**.
 
@@ -138,11 +144,11 @@ Después de acceder a Generar contenido, puede ajustar la configuración de gene
 
    ![Generar contenido con campo de solicitud y opciones](assets/push-img-2.png){zoomable="yes"}
 
-1. Seleccione **[!UICONTROL Image]** para generar solamente recursos.
+1. Select **[!UICONTROL Image]** para generar recursos solamente.
 
 1. Elija su **[!UICONTROL configuración de imagen]**:
 
-   * **[!UICONTROL Modelo generador]**: Seleccione entre **[!UICONTROL modelo Adobe]**, **[!UICONTROL modelo de socio]** para obtener funciones especializadas o **[!UICONTROL modelos personalizados]** entrenados en los recursos de su marca. [Más información](generative-models.md)
+   * **[!UICONTROL Modelo generador]**: Select del **[!UICONTROL modelo Adobe]** listo para usar, el **[!UICONTROL modelo de socio]** para funciones especializadas o **[!UICONTROL modelos personalizados]** entrenados en los recursos de su marca. [Más información](generative-models.md)
    * **[!UICONTROL Tipo de contenido]**: Categorice la naturaleza del elemento visual y distinga entre distintas formas de representación visual, como fotografías, gráficos o arte.
    * **[!UICONTROL Intensidad visual]**: controla el impacto de la imagen ajustando su intensidad. Un ajuste más bajo (2) crea un aspecto más suave y restringido, mientras que un ajuste más alto (10) hace que la imagen sea más vibrante y visualmente potente.
    * **[!UICONTROL Iluminación]**: ajusta la iluminación de la imagen para dar forma a su atmósfera y resaltar elementos específicos.
@@ -172,6 +178,6 @@ Después de generar variaciones de imagen para los mensajes móviles, puede ajus
 
 1. Abra la pestaña **[!UICONTROL Alineación de marca]** para ver cómo se ajusta su contenido a las [directrices de marca](brands.md).
 
-1. Haga clic en **[!UICONTROL Seleccionar]** cuando encuentre el contenido apropiado.
+1. Haga clic en **[!UICONTROL Select]** cuando encuentre el contenido apropiado.
 
 Una vez definido el contenido, la audiencia y la programación, prepare la entrega push. [Más información](../monitor/prepare-send.md)

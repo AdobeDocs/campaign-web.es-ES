@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '734'
-ht-degree: 33%
+source-wordcount: '777'
+ht-degree: 32%
 ---
 # Configurar el contenido de correo electrónico {#edit-content}
 
@@ -41,6 +41,12 @@ ht-degree: 33%
 >title="Editar seguimiento"
 >abstract="De forma predeterminada, el seguimiento está habilitado para el envío, lo que significa que se realiza el seguimiento de todos los vínculos incluidos en el contenido del mensaje. Puede desactivar esta opción desde aquí."
 >additional-url="https://experienceleague.adobe.com/es/docs/campaign-web/v8/content/email-design/design-content/message-tracking" text="Adición de vínculos y seguimiento de mensajes"
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar los detalles del remitente y la línea de asunto desde el panel de envío de correo electrónico y, a continuación, abra la Designer de correo electrónico para estructurar y diseñar el cuerpo del correo electrónico, de modo que pueda configurar y editar el contenido del correo electrónico desde un solo lugar.
+
+>[!ENDSHADEBOX]
 
 La pantalla del correo electrónico **[!UICONTROL Editar contenido]** le permite:
 

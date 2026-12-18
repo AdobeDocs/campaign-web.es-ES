@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '307'
-ht-degree: 21%
+source-wordcount: '342'
+ht-degree: 19%
 ---
 # Acerca de los esquemas {#schemas}
 
@@ -30,6 +30,12 @@ ht-degree: 21%
 >id="acw_schema"
 >title="Esquemas"
 >abstract="Adobe Campaign utiliza esquemas basados en XML para definir la estructura física y lógica de los datos dentro de la aplicación. Desde esta pantalla, puede ver todos los esquemas existentes, acceder a los detalles del esquema, configurar formularios personalizados y crear o ampliar esquemas directamente desde la interfaz de usuario web."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a leer e interpretar [!DNL Adobe Campaign] esquemas, que definen estructuras de tablas SQL y estructuras de datos XML, y describen relaciones entre objetos de datos, para que pueda ver cómo se almacenan los datos de la aplicación.
+
+>[!ENDSHADEBOX]
 
 **[!DNL Adobe Campaign]** utiliza esquemas basados en XML para definir la estructura física y lógica de los datos dentro de la aplicación. Un esquema es un documento XML vinculado a una tabla de base de datos que define lo siguiente:
 

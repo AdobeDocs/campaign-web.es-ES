@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '510'
-ht-degree: 23%
+source-wordcount: '547'
+ht-degree: 22%
 ---
 # Planificador {#scheduler}
 
@@ -22,6 +22,12 @@ ht-degree: 23%
 >id="acw_orchestration_scheduler"
 >title="Actividad planificador"
 >abstract="La actividad **Planificador** permite programar cuándo se inicia el flujo de trabajo. Esta actividad debe considerarse como un inicio programado. Solo se puede utilizar como primera actividad del flujo de trabajo."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a seguir las prácticas recomendadas de programación, configurar la actividad del Planificador como la primera actividad de flujo de trabajo y definir la frecuencia de ejecución con un ejemplo diario recurrente, de modo que el flujo de trabajo se inicie automáticamente cuando lo necesite.
+
+>[!ENDSHADEBOX]
 
 La actividad **Scheduler** es una actividad **Flow control**. Permite programar cuándo se inicia el flujo de trabajo. Esta actividad debe considerarse como un inicio programado. Solo se puede utilizar como primera actividad del flujo de trabajo.
 
@@ -55,7 +61,7 @@ Siga estos pasos para configurar la actividad **Planificador**:
    * **Diario**: el flujo de trabajo se ejecuta a una hora específica una vez al día.
    * **Varias veces al día**: el flujo de trabajo se ejecuta regularmente varias veces al día. Configure las ejecuciones en momentos específicos o de forma periódica.
    * **Semanal**: el flujo de trabajo se ejecuta en un momento determinado una o varias veces a la semana.
-   * **Mensual**: el flujo de trabajo se ejecuta en un momento determinado una o varias veces al mes. Seleccione los meses en los que debe ejecutarse el flujo de trabajo. También puede configurar ejecuciones en días de semana del mes específicos, como el segundo martes de cada mes.
+   * **Mensual**: el flujo de trabajo se ejecuta en un momento determinado una o varias veces al mes. Select pospone meses en los que se debe ejecutar el flujo de trabajo. También puede configurar ejecuciones en días de semana del mes específicos, como el segundo martes de cada mes.
 
 1. Defina los detalles de ejecución según la frecuencia seleccionada. Los campos de detalle pueden variar según la frecuencia utilizada (tiempo, frecuencia de repetición, días especificados y opciones similares).
 

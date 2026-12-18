@@ -19,12 +19,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '630'
+source-wordcount: '666'
 ht-degree: 5%
 ---
 # Planes y programas {#plan-and-programs}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear y configurar planes, agregar programas con su propia configuración y vincular campañas nuevas o existentes a un programa para que pueda organizar su trabajo de marketing en una jerarquía clara.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign permite configurar la jerarquía de carpetas para planes y programas de marketing.
 
@@ -81,7 +87,7 @@ Para crear un programa dentro de uno existente, siga los pasos a continuación:
    ![Captura de pantalla que muestra la pantalla Crear programa](assets/program_create.png){zoomable="yes"}
 
    * Escriba una **[!UICONTROL etiqueta]**.
-   * Seleccione el programa existente que se usará como **[!UICONTROL carpeta principal]**.
+   * Select el programa existente para utilizarlo como **[!UICONTROL carpeta principal]**.
    * De manera opcional, establezca un **[!UICONTROL Intervalo de fechas]** en la sección **[!UICONTROL Programar]**.
 
    >[!TIP]
@@ -116,7 +122,7 @@ En sus **[!UICONTROL propiedades]**, haga clic en el icono **[!UICONTROL Carpeta
 
 ![Captura de pantalla que muestra la selección de carpetas para vincular una campaña a un programa](assets/campaign_folder.png){zoomable="yes"}
 
-Seleccione la carpeta **[!UICONTROL Programa]**, haga clic en el botón **[!UICONTROL Confirmar]** y, a continuación, haga clic en el botón **[!UICONTROL Guardar y cerrar]**.
+Select tu carpeta **[!UICONTROL Programa]**, haz clic en el botón **[!UICONTROL Confirmar]** y luego haz clic en el botón **[!UICONTROL Guardar y cerrar]**.
 
 ![Captura de pantalla que muestra una campaña vinculada a un programa](assets/campaign_linked.png){zoomable="yes"}
 

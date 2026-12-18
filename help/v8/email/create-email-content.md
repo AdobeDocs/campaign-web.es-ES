@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '676'
-ht-degree: 49%
+source-wordcount: '718'
+ht-degree: 46%
 ---
 # Inicie el contenido del correo electrónico desde cero {#create-email-content}
 
@@ -61,6 +61,12 @@ ht-degree: 49%
 >title="Definición de columnas de plantilla"
 >abstract="El diseñador de correo electrónico permite definir fácilmente el diseño de la plantilla mediante la definición de la estructura de columnas."
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear un diseño de correo electrónico con estructuras de arrastrar y soltar en el Designer de correo electrónico, personalizar sus componentes de contenido y agregar campos de personalización para que pueda diseñar el cuerpo del correo electrónico desde cero y obtener una vista previa del resultado.
+
+>[!ENDSHADEBOX]
+
 El Diseñador de correo electrónico le permite definir fácilmente la estructura del correo electrónico. Al añadir y mover elementos estructurales con sencillas acciones de arrastrar y soltar, diseña el cuerpo del correo electrónico en cuestión de segundos.
 
 ➡️ [Descubra esta función en vídeo](#video)
@@ -81,7 +87,7 @@ Para empezar a crear el contenido del correo electrónico, siga los pasos a cont
 
    ![Captura de pantalla que muestra el panel de componentes de estructura en el Designer de correo electrónico.](assets/email_designer_structure_components.png){zoomable="yes"}
 
-1. Seleccione el componente **[!UICONTROL n:n column]** para definir el número de columnas que desee (entre 3 y 10). Defina el ancho de cada columna moviendo las flechas en la parte inferior de cada columna.
+1. Use el componente **[!UICONTROL n:n column]** para definir el número de columnas que desee (entre 3 y 10). Defina el ancho de cada columna moviendo las flechas en la parte inferior de cada columna.
 
    >[!NOTE]
    >

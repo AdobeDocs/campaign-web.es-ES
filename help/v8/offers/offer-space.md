@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '921'
+source-wordcount: '958'
 ht-degree: 1%
 ---
 # Crear y administrar espacios de ofertas {#offer-space}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear o modificar un espacio de oferta, definir sus campos de contenido y funciones de representación, luego implementarlo y previsualizarlo para que pueda controlar dónde y cómo se exponen las ofertas a un contacto.
+
+>[!ENDSHADEBOX]
 
 Un **espacio de ofertas** define dónde y cómo se expone una oferta a un contacto: qué canal utiliza (correo electrónico, correo directo, SMS, web entrante, etc.), qué campos de contenido puede utilizar la oferta y cómo se crea la representación final. Un solo entorno puede contener varios espacios de oferta, uno para cada punto de exposición.
 
@@ -42,8 +48,8 @@ Desde allí, puede abrir un espacio de ofertas existente o crear uno nuevo hacie
 Esta sección le permite:
 
 * Escriba una **[!UICONTROL Etiqueta]** para el espacio de ofertas.
-* Seleccione el **[!UICONTROL canal]** que coincida con el punto de exposición (correo electrónico, correo directo, SMS, web, etc.).
-* Seleccione **[!UICONTROL Habilitar modo unitario]** si este espacio de oferta también debe admitir llamadas unitarias (en tiempo real, de una sola oferta) al motor de oferta, además de llamadas de entrega en masa.
+* Select usa el **[!UICONTROL canal]** que coincide con el punto de exposición (correo electrónico, correo directo, SMS, web, etc.).
+* Select **[!UICONTROL Habilite el modo unitario]** si este espacio de oferta también debe admitir llamadas unitarias (en tiempo real, de una sola oferta) al motor de oferta, además de llamadas de entrega masiva.
 
 ### Definición de los campos de contenido {#content-fields}
 
@@ -61,7 +67,7 @@ Haga clic en **[!UICONTROL Agregar campo de contenido]** y, a continuación, sel
 
 Las funciones de renderización crean la representación de oferta final a partir de los campos de contenido. Puede elegir entre la renderización predeterminada (que simplemente genera el contenido tal cual) o una función personalizada que combine los campos con HTML, XML o texto.
 
-Seleccione la pestaña **[!UICONTROL HTML rendering]**, **[!UICONTROL XML rendering]** o **[!UICONTROL Text rendering]** y habilite **[!UICONTROL Overload the rendering function]** para activarla.
+Select cambió la ficha **[!UICONTROL Renderización de HTML]**, **[!UICONTROL Renderización XML]** o **[!UICONTROL Renderización de texto]** y habilitó **[!UICONTROL Sobrecargar la función de renderización]** para activarla.
 
 Utilice el editor de expresiones para escribir la función de renderización. Puede hacer referencia a los campos de contenido definidos en el espacio, los atributos de oferta y cualquier función desde el [editor de expresiones](../query/expression-editor.md).
 
@@ -107,7 +113,7 @@ La previsualización permite simular cómo se selecciona y procesa una oferta pa
 
    ![Captura de pantalla que muestra la vista previa de la oferta.](assets/offers-space-3.png){zoomable="yes"}
 
-1. Seleccione un perfil de destino y ejecute la previsualización. Las ofertas coincidentes se devuelven con la representación producida por la función de renderización.
+1. Select crea un perfil de destino y ejecuta la previsualización. Las ofertas coincidentes se devuelven con la representación producida por la función de renderización.
 
 >[!NOTE]
 >

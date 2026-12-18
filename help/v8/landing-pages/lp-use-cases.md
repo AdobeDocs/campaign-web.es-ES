@@ -30,9 +30,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1445'
+source-wordcount: '1481'
 ht-degree: 10%
 ---
 # Cómo utilizar una página de destino {#lp-use-cases}
@@ -48,6 +48,12 @@ ht-degree: 10%
 >abstract="Al crear una página de destino, cuatro plantillas predeterminadas le permiten implementar diferentes casos de uso: añadir o actualizar un perfil en la base de datos de Campaign, suscribir a los clientes a un servicio, cancelar su suscripción a un servicio o excluir usuarios."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html?lang=es#create-landing-page" text="Creación de una página de destino"
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar las plantillas de página de aterrizaje en la interfaz de [!DNL Adobe Campaign Web] para adquirir o actualizar perfiles, invitar a clientes a suscribirse a servicios y administrar bajas, siguiendo los mismos pasos principales para cada caso de uso.
+
+>[!ENDSHADEBOX]
+
 Para utilizar correctamente la página de aterrizaje, haga referencia a ella como vínculo en un mensaje con la opción dedicada. No puede copiar y pegar el vínculo mostrado en el panel de envío publicado directamente en las entregas o en una página web. En su lugar, use la capacidad **Simular contenido** para probarlo.
 
 En la interfaz [!DNL Adobe Campaign Web], cuatro plantillas predeterminadas le permiten implementar diferentes casos de uso. Sin embargo, los pasos principales siguen siendo los mismos y se detallan a continuación.
@@ -60,7 +66,7 @@ En la interfaz [!DNL Adobe Campaign Web], cuatro plantillas predeterminadas le p
 
 1. Según el caso, seleccione la página **[!UICONTROL Adquisición]**, **[!UICONTROL Suscripción]**, **[!UICONTROL Baja]** o **[!UICONTROL Lista de bloqueados de la suscripción]**.
 
-1. Se muestra el contenido de la página. Seleccione la parte correspondiente al formulario de página de aterrizaje.
+1. Se muestra el contenido de la página. Select muestra la parte correspondiente al formulario de la página de aterrizaje.
 
    ![Captura de pantalla que muestra la interfaz de formulario de la página de aterrizaje.](assets/lp-uc-form.png){zoomable="yes"}
 
@@ -81,7 +87,7 @@ En la interfaz [!DNL Adobe Campaign Web], cuatro plantillas predeterminadas le p
 
 1. Cree un envío de [correo electrónico](../email/create-email.md) para dirigir el tráfico a la página de aterrizaje.
 
-1. [Inserte un vínculo](../email/message-tracking.md#insert-links) en el contenido del mensaje. Seleccione **[!UICONTROL Página de aterrizaje]** como **[!UICONTROL Tipo de vínculo]** y elija la página de aterrizaje que ha creado.
+1. [Inserte un vínculo](../email/message-tracking.md#insert-links) en el contenido del mensaje. Select **[!UICONTROL Página de aterrizaje]** como **[!UICONTROL tipo de vínculo]** y elija la página de aterrizaje que ha creado.
 
    ![Captura de pantalla que muestra la interfaz de inserción de vínculos de correo electrónico.](assets/lp-uc-email-link.png){zoomable="yes"}
 
@@ -104,7 +110,7 @@ La primera plantilla permite agregar o actualizar un perfil a la base de datos d
 
 1. En las propiedades de la página de aterrizaje, seleccione la opción **[!UICONTROL Rellenar previamente con los datos a los que se hace referencia en el formulario]** para cargar previamente cualquier información existente del perfil y evitar la creación de duplicados.
 
-1. Seleccione la página **[!UICONTROL Adquisición]** para editar su contenido.
+1. Select cambió la página **[!UICONTROL Adquisición]** para editar su contenido.
 
 1. Edite los campos de texto según sea necesario según la información que desee recopilar en los perfiles.
 
@@ -143,15 +149,15 @@ Uno de los casos de uso más comunes consiste en invitar a tus clientes a [suscr
 
 1. Cree un servicio de suscripción, que almacenará a los usuarios registrados para su evento. [Aprenda a crear un servicio](../audience/manage-services.md)
 
-1. Seleccione la plantilla que creó como correo electrónico de confirmación que los usuarios recibirán tras la suscripción.
+1. Select utiliza la plantilla que creó como correo electrónico de confirmación que los usuarios recibirán tras la suscripción.
 
    ![Captura de pantalla que muestra la interfaz del servicio de suscripción.](assets/lp-uc-subscription-service.png){zoomable="yes"}
 
-1. [Crea una página de aterrizaje](create-lp.md#create-landing-page) para permitir que tus destinatarios se registren en tu evento. Seleccione la plantilla **[!UICONTROL Subscription]**.
+1. [Crea una página de aterrizaje](create-lp.md#create-landing-page) para permitir que tus destinatarios se registren en tu evento. Select cambió la plantilla **[!UICONTROL Subscription]**.
 
-1. Seleccione la página **[!UICONTROL Suscripción]** para editar su contenido.
+1. Select la página **[!UICONTROL Suscripción]** para editar su contenido.
 
-1. Se muestra el contenido de la página. Seleccione la parte correspondiente al formulario de la página de aterrizaje y expanda la sección **[!UICONTROL Casilla de verificación 1]**.
+1. Se muestra el contenido de la página. Select la parte correspondiente al formulario de la página de aterrizaje y expanda la sección **[!UICONTROL Casilla de verificación 1]**.
 
 1. En el campo **[!UICONTROL Suscripciones y servicios]**, seleccione el servicio que creó para su evento. Deje activada la opción **[!UICONTROL Suscribirse si está marcada]**.
 
@@ -178,17 +184,17 @@ Puede permitir a sus clientes cancelar la suscripción a un servicio mediante un
 
 1. En su [servicio de suscripción](../audience/manage-services.md), seleccione la plantilla que creó como el correo electrónico de confirmación que los usuarios recibirán al cancelar la suscripción.
 
-1. [Crear una página de aterrizaje](create-lp.md#create-landing-page). Seleccione la plantilla **[!UICONTROL Baja]**.
+1. [Crear una página de aterrizaje](create-lp.md#create-landing-page). Select cambió la plantilla **[!UICONTROL Baja]**.
 
-1. Seleccione la página **[!UICONTROL Baja]** para editar su contenido.
+1. Select cambió la página **[!UICONTROL Baja]** para editar su contenido.
 
-1. Se muestra el contenido de la página. Seleccione la parte correspondiente al formulario de página de aterrizaje.
+1. Se muestra el contenido de la página. Select muestra la parte correspondiente al formulario de la página de aterrizaje.
 
 1. Agregue una sección **[!UICONTROL Casilla de verificación]**, seleccione el servicio y la opción **[!UICONTROL Cancelar la suscripción si está marcada]**.
 
    ![Captura de pantalla que muestra la interfaz de casilla de verificación para darse de baja.](assets/lp-uc-unsubscription-checkbox-1.png){zoomable="yes"}
 
-1. Expanda la sección **[!UICONTROL Call to action]** y seleccione la opción **[!UICONTROL Actualizaciones adicionales]**. Seleccione el servicio y marque la opción **[!UICONTROL Opt out]**.
+1. Expanda la sección **[!UICONTROL Call to action]** y seleccione la opción **[!UICONTROL Actualizaciones adicionales]**. Select el servicio y verifique la opción **[!UICONTROL Exclusión]**.
 
    ![Captura de pantalla que muestra la interfaz de call-to-action para darse de baja.](assets/lp-uc-unsubscription-call-to-action.png){zoomable="yes"}
 
@@ -208,7 +214,7 @@ Puede configurar una página de aterrizaje de **[!UICONTROL Lista de bloqueados]
 
 1. Cuando [cree su página de aterrizaje](create-lp.md#create-landing-page), seleccione la plantilla **[!UICONTROL Incluir en la lista de bloqueados]** de la.
 
-1. Seleccione la página **&#x200B;**&#x200B;para editar su contenido.
+1. Select cambió la página de **[!UICONTROL Lista de bloqueados]** para editar su contenido.
 
 1. Expanda la sección **[!UICONTROL Call to action]** y seleccione la opción **[!UICONTROL Actualizaciones adicionales]**.
 

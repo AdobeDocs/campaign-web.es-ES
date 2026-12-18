@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '710'
-ht-degree: 19%
+source-wordcount: '743'
+ht-degree: 18%
 ---
 # Informe del envío externo {#direct-mail-report}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a leer las métricas de información general de envíos de correo directo, analizar la población de destinatarios inicial e interpretar las estadísticas de envíos para que pueda comprender los mensajes y errores correctos de su envío externo.
+
+>[!ENDSHADEBOX]
 
 El **informe de envío externo** proporciona información y datos completos específicos de su envío externo. Incluye información detallada sobre el rendimiento, la eficacia y los resultados de los envíos individuales, y ofrece una visión general completa.
 

@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '229'
-ht-degree: 24%
+source-wordcount: '264'
+ht-degree: 21%
 ---
 # Acerca de la previsualización y la prueba {#about-preview-test}
 
@@ -27,6 +27,12 @@ ht-degree: 24%
 >abstract="Una vez definido el contenido, puede utilizar perfiles y perfiles de prueba para previsualizarlo y probarlo."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/preview-test/preview-test.html?lang=es" text="Envío de pruebas"
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html?lang=es#test-landing-page" text="Páginas de destino de prueba"
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo obtener una vista previa del contenido y la personalización de mensajes en [!DNL Adobe Campaign Web user interface], enviar pruebas a destinatarios seleccionados y comprobar el procesamiento de los correos electrónicos entre clientes populares para garantizar su precisión y eliminar errores antes de enviarlos.
+
+>[!ENDSHADEBOX]
 
 Una vez definido el contenido de la entrega, puede utilizar perfiles y perfiles de prueba para previsualizarlo y probarlo antes de enviar el mensaje. Este paso garantiza la precisión y elimina los errores tanto en la configuración de contenido como de personalización.
 

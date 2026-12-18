@@ -20,12 +20,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '397'
-ht-degree: 19%
+source-wordcount: '440'
+ht-degree: 17%
 ---
 # Página espejo {#mirror-page}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a agregar una versión en línea de su correo electrónico insertando el bloque personalizado Vínculo a página espejo y cómo Adobe Campaign controla la generación de páginas espejo para que los destinatarios puedan seguir viendo el mensaje cuando se produzcan problemas de procesamiento.
+
+>[!ENDSHADEBOX]
 
 La página espejo es una versión en línea de su correo electrónico. Añadir un vínculo a la página espejo es una buena práctica para el marketing por correo electrónico. Los usuarios pueden acceder a la página espejo de un correo electrónico, por ejemplo, si experimentan problemas de procesamiento o imágenes rotas al verlo en su bandeja de entrada. También se recomienda proporcionar una versión en línea por motivos de accesibilidad o para fomentar el uso compartido en medios sociales.
 
@@ -39,7 +45,7 @@ En Adobe Campaign, inserte un vínculo a la página espejo en el contenido del c
 
 Para añadir un vínculo a una página espejo en el correo electrónico, siga estos pasos:
 
-1. Seleccione un elemento (texto o imagen) y haga clic en **[!UICONTROL Insertar vínculo]** en la barra de herramientas contextual.
+1. Select un elemento (texto o imagen) y haga clic en **[!UICONTROL Insertar vínculo]** desde la barra de herramientas contextual.
 
    ![Barra de herramientas contextual que muestra la opción Insertar vínculo](assets/message-tracking-mirror-page.png){zoomable="yes"}
 

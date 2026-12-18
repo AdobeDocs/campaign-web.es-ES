@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '779'
-ht-degree: 32%
+source-wordcount: '815'
+ht-degree: 30%
 ---
 # Creación de un envío de notificación push {#create-push}
 
@@ -28,6 +28,12 @@ ht-degree: 32%
 >id="acw_deliveries_push_properties"
 >title="Propiedades del envío push"
 >abstract="Definición de las propiedades de los envíos push. Introduzca la etiqueta de la notificación push y utilice las **Opciones adicionales** para configurar el nombre interno, la carpeta de envío y el código. También puede escribir una descripción personalizada."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear un envío push independiente, configurar su configuración, seleccionar la audiencia, definir el contenido y programar el envío para que pueda notificar a los usuarios de su aplicación móvil en el momento adecuado.
+
+>[!ENDSHADEBOX]
 
 Puede crear una entrega de notificaciones push independiente o crear una notificación push en el contexto de un flujo de trabajo de la campaña. Los pasos siguientes detallan el procedimiento para una entrega push independiente (de una sola toma). Si está trabajando en el contexto de un flujo de trabajo de campaña, los pasos de creación se detallan en [esta sección](../workflows/activities/channels.md#create-a-delivery-in-a-campaign-workflow).
 
@@ -75,7 +81,7 @@ Primero debe seleccionar la aplicación y, a continuación, puede refinar la aud
 
    ![Captura de pantalla que muestra la selección de audiencias para la entrega push](assets/push_create_2.png){zoomable="yes"}
 
-1. Seleccione una audiencia existente o cree su propia audiencia con el fin de restringir la población objetivo para la entrega push. Para las notificaciones push, la [dimensión de destino](../audience/about-recipients.md#targeting-dimensions) predeterminada es **Aplicación de suscriptor** (nms:appSubscriptionRcp), que está vinculada a la tabla de destinatarios.
+1. Select añade una audiencia existente, o crea tu propia audiencia, para refinar la población objetivo para tu envío push. Para las notificaciones push, la [dimensión de destino](../audience/about-recipients.md#targeting-dimensions) predeterminada es **Aplicación de suscriptor** (nms:appSubscriptionRcp), que está vinculada a la tabla de destinatarios.
 
    Aprenda a seleccionar una audiencia existente en [esta página](../audience/add-audience.md).
 

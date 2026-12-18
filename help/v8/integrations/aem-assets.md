@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: d5ef99fa-df0c-4153-bf94-105ad0724167
     internal-label: Integrations
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '490'
+source-wordcount: '518'
 ht-degree: 3%
 ---
 # Administrar recursos con [!DNL Adobe Experience Manager Assets as a Cloud Service]{#aem-assets}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a centralizar la administración de recursos con [!DNL Adobe Experience Manager Assets as a Cloud Service], cargar archivos en carpetas e insertar recursos seleccionados en el contenido del correo electrónico para optimizar el flujo de trabajo creativo.
+
+>[!ENDSHADEBOX]
 
 ## Introducción a [!DNL Adobe Experience Manager Assets as a Cloud Service] {#get-started-assets-essentials}
 
@@ -49,7 +55,7 @@ Para obtener más información sobre cómo cargar recursos, consulte [Documentac
 
 1. En el menú **[!UICONTROL Cargar archivos]**, haga clic en **[!UICONTROL Examinar]** y elija si **[!UICONTROL Examinar archivos]** o **[!UICONTROL Examinar carpetas]**.
 
-1. Seleccione el archivo que desee cargar. Cuando termine, haga clic en **[!UICONTROL Cargar]**.
+1. Select el archivo que desea cargar. Cuando termine, haga clic en **[!UICONTROL Cargar]**.
 
    ![Captura de pantalla que muestra el proceso de carga de archivos en Adobe Experience Manager Assets](assets/assets_3.png){zoomable="yes"}
 
@@ -65,7 +71,7 @@ Para obtener más información sobre cómo cargar recursos, consulte [Documentac
 
    ![Captura de pantalla que muestra el menú Selector de recursos en Adobe Campaign](assets/assets_6.png){zoomable="yes"}
 
-1. Seleccione la carpeta **[!UICONTROL Assets]** creada anteriormente. También puede buscar su recurso o carpeta en la barra de búsqueda.
+1. Select creó la carpeta **[!UICONTROL Assets]** anteriormente. También puede buscar su recurso o carpeta en la barra de búsqueda.
 
    Si es necesario, haz clic en **[!UICONTROL Administrar recursos]** para acceder directamente a tu área de trabajo [!DNL Adobe Experience Manager Assets].
 

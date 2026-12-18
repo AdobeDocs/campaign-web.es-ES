@@ -17,9 +17,9 @@ feature_v2:
 subfeature_v2:
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1170'
+source-wordcount: '1211'
 ht-degree: 11%
 ---
 # Definición del contenido específico de la página de destino {#lp-content}
@@ -33,6 +33,12 @@ ht-degree: 11%
 >id="acw_landingpages_primarypage"
 >title="Definición de la configuración de la página principal"
 >abstract="La página principal se muestra inmediatamente a los usuarios después de hacer clic en el vínculo a la página de destino, por ejemplo, desde un correo electrónico o un sitio web."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar el componente [!UICONTROL Formulario] en una página de aterrizaje, definir las acciones de envío y los mensajes de confirmación, y personalizar los elementos de formulario con la configuración de estilo para que pueda diseñar el contenido de cada página de aterrizaje según sus necesidades.
+
+>[!ENDSHADEBOX]
 
 Puede editar el contenido de cualquier página de la página de aterrizaje.
 
@@ -68,7 +74,7 @@ Para definir contenido específico que permita a los usuarios seleccionar y envi
    >
    >El componente **[!UICONTROL Form]** solo se puede usar una vez en la misma página.
 
-1. Selecciónelo. La pestaña **[!UICONTROL Contenido del formulario]** se muestra en la paleta derecha para permitirle editar los diferentes campos del formulario.
+1. Select it. La pestaña **[!UICONTROL Contenido del formulario]** se muestra en la paleta derecha para permitirle editar los diferentes campos del formulario.
 
    ![Componente de formulario mostrado en el lienzo](assets/lp-form-component.png){zoomable="yes"}
 
@@ -86,7 +92,7 @@ Para definir contenido específico que permita a los usuarios seleccionar y envi
    >
    >Si no se rellena un campo obligatorio, aparece un mensaje de error cuando el usuario envía la página.
 
-1. Expanda la casilla de verificación si existe o agregue una con el botón **[!UICONTROL Agregar]**. Seleccione si esa casilla de verificación debe actualizar un servicio o un campo de la base de datos.
+1. Expanda la casilla de verificación si existe o agregue una con el botón **[!UICONTROL Agregar]**. Select si esa casilla de verificación debe actualizar un servicio o un campo de la base de datos.
 
    ![Configuración de casilla de verificación en el componente del formulario](assets/lp-form-checkbox.png){zoomable="yes"}
 
@@ -116,7 +122,7 @@ Para definir contenido específico que permita a los usuarios seleccionar y envi
 
    * **[!UICONTROL URL de redireccionamiento]**: escriba la dirección URL de la página a la que se redirigirá a los usuarios.
 
-   * **[!UICONTROL Página de aterrizaje]**: seleccione otra página de aterrizaje a la que redirigir a los usuarios. Asegúrese de configurar la página de aterrizaje seleccionada en consecuencia.
+   * **[!UICONTROL Página de aterrizaje]**: Select abre otra página de aterrizaje a la que se redirigirá a los usuarios. Asegúrese de configurar la página de aterrizaje seleccionada en consecuencia.
 
 1. Para realizar actualizaciones adicionales al enviar el formulario, seleccione **[!UICONTROL Actualizaciones adicionales]** y seleccione el elemento que desee actualizar:
    * Un [servicio](../audience/manage-services.md) de suscripción: defina si desea aceptar o rechazar usuarios al enviar el formulario. Al diseñar un correo electrónico, si define un vínculo de tipo **[!UICONTROL Página de aterrizaje]** a esta página de aterrizaje, el servicio seleccionado se utiliza automáticamente. [Más información sobre cómo insertar vínculos](../email/message-tracking.md)
@@ -131,7 +137,7 @@ Para definir contenido específico que permita a los usuarios seleccionar y envi
 
    ![Configuración de actualizaciones adicionales en el componente de formulario](assets/lp-form-additionnal-updates.png){zoomable="yes"}
 
-1. Seleccione la opción **[!UICONTROL Servicio de la URL]** para permitir que la página de aterrizaje se use en varios servicios, por lo que es dinámica. Defina si desea incluir o excluir usuarios al enviar el formulario.
+1. Select cambió la opción **[!UICONTROL Servicio de la URL]** para permitir que la página de aterrizaje se use en varios servicios, por lo que es dinámica. Defina si desea incluir o excluir usuarios al enviar el formulario.
 
    ![Servicio de la configuración de URL en el componente de formulario](assets/lp-form-service-from-url.png){zoomable="yes"}
 

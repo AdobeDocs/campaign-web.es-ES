@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '624'
-ht-degree: 22%
+source-wordcount: '658'
+ht-degree: 21%
 ---
 # Informes globales del canal push {#campaign-reports-push}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a leer las métricas de resumen de envíos push en todo el canal, analizar los datos de audiencias objetivo e interpretar las estadísticas de envío para que pueda seguir las notificaciones, los errores y las cuarentenas correctos de la instancia.
+
+>[!ENDSHADEBOX]
 
 Los informes globales proporcionan a los usuarios una visión general completa de las métricas de tráfico y participación a nivel de canal.
 

@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '295'
-ht-degree: 10%
+source-wordcount: '335'
+ht-degree: 13%
 ---
 # Acerca de los flujos de trabajo solo de lectura {#readonly-workflows}
 
@@ -25,6 +25,12 @@ ht-degree: 10%
 >id="acw_wf_read_only_canvas"
 >title="Este flujo de trabajo es de solo lectura"
 >abstract="No puede editar este flujo de trabajo debido a sus derechos o al tipo de flujo de trabajo."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a trabajar con flujos de trabajo de campañas de solo lectura y flujos de trabajo técnicos integrados, encuentre sus limitaciones de acceso e identifique qué acciones de pausa y detención siguen estando disponibles, para que sepa qué puede hacer con cada tipo.
+
+>[!ENDSHADEBOX]
 
 Algunos flujos de trabajo son de solo lectura. Los flujos de trabajo técnicos integrados siempre son de solo lectura, pero esta restricción también se puede aplicar a otros tipos de flujos de trabajo.
 

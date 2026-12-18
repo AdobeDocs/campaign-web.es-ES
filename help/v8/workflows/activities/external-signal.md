@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: b12f6872-9271-4369-85e5-86969a0b99a2
     internal-label: APIs
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '408'
-ht-degree: 10%
+source-wordcount: '445'
+ht-degree: 9%
 ---
 # Señal externa {#external-signal}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar una actividad de señal externa que espera un déclencheur y, a continuación, utilice la función de JavaScript PostEvent para iniciar el flujo de trabajo y pasar valores de variables desde otro flujo de trabajo o una llamada de API.
+
+>[!ENDSHADEBOX]
 
 <!--External Signal End-->
 

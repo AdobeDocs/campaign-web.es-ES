@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '301'
-ht-degree: 15%
+source-wordcount: '333'
+ht-degree: 14%
 ---
 # Monitorización de mensajes transaccionales
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a acceder a los registros de mensajes transaccionales, el historial de mensajes y el historial de eventos para que pueda comprobar la ejecución y el estado de los mensajes publicados y los eventos que los activaron.
+
+>[!ENDSHADEBOX]
 
 Después de publicar y enviar el mensaje transaccional, puede acceder a los informes y registros relacionados con él.
 

@@ -10,12 +10,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '23'
+source-wordcount: '63'
 ht-degree: 0%
 ---
 # Casos de uso del experimento de contenido {#content-experiment-use-cases}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a aplicar ejemplos de pruebas A/B a las líneas de asunto promocionales, los botones de call-to-action y las configuraciones de remitente en Adobe Campaign Web para que pueda elegir la configuración de experimento adecuada para cada objetivo y planificar los experimentos correctos.
+
+>[!ENDSHADEBOX]
 
 <!--
 This page provides practical examples and use cases for implementing content experiments with A/B testing in Adobe Campaign Web.

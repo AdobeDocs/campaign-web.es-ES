@@ -27,9 +27,9 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '562'
+source-wordcount: '596'
 ht-degree: 7%
 ---
 # Trabajo con GenStudio for Performance Marketing {#genstudio}
@@ -38,6 +38,12 @@ ht-degree: 7%
 >id="ac_genstudio_button"
 >title="Uso de una plantilla creada con GenStudio"
 >abstract="Gracias a la integración perfecta con Adobe GenStudio for Performance Marketing, puede importar fácilmente una plantilla de GenStudio mejorada con la tecnología de IA de Adobe."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar la integración con [!DNL GenStudio for Performance Marketing], exportar una plantilla de HTML de [!DNL Adobe Campaign] e importar las variaciones de correo electrónico generadas en una entrega para que los especialistas en marketing técnico y de rendimiento puedan colaborar en los correos electrónicos de marca.
+
+>[!ENDSHADEBOX]
 
 ## Introducción a GenStudio {#gs-genstudio}
 
@@ -99,11 +105,11 @@ Para aprovechar las [!DNL GenStudio] variaciones de correo electrónico que acab
 
    <!--![](assets/genstudio-filter-experiences.png){zoomable="yes"}-->
 
-1. Seleccione una experiencia y haga clic en **[!UICONTROL Usar]**.
+1. Select una experiencia y haz clic en **[!UICONTROL Usar]**.
 
    ![](assets/genstudio-use-experience.png){zoomable="yes"}
 
-1. Seleccione la carpeta donde desea importar la experiencia de GenStudio.
+1. Select la carpeta donde desea importar la experiencia de GenStudio.
 
    ![](assets/genstudio-choose-destination.png){zoomable="yes"}
 

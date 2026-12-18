@@ -19,12 +19,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '576'
-ht-degree: 19%
+source-wordcount: '609'
+ht-degree: 18%
 ---
 # Informes de campaña para canales de envío externos {#campaign-reports-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a analizar el rendimiento de las campañas de correo postal a través de las métricas de información general de entrega, las estadísticas de audiencia inicial y los resultados de ejecución, y a reutilizar el mismo informe para el centro de llamadas y los canales externos personalizados.
+
+>[!ENDSHADEBOX]
 
 Cada informe de campaña se divide en diferentes widgets que detallan el éxito y los errores de la campaña. A continuación se describen los informes y las métricas de los canales de envío externos. Obtenga información sobre cómo acceder a sus informes de campaña en [esta página](campaign-reports.md).
 

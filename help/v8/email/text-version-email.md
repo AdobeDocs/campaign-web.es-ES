@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Metadata
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '198'
-ht-degree: 43%
+source-wordcount: '235'
+ht-degree: 36%
 ---
 # Creación de la versión de texto de un correo electrónico {#text-version-email}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a usar la sincronización de correo electrónico Designer de [!UICONTROL texto sin formato] con contenido de HTML y, a continuación, deshabilite [!UICONTROL Sincronizar con HTML] para editar la versión de texto de forma independiente, que se usa cuando el contenido de HTML no se puede mostrar.
+
+>[!ENDSHADEBOX]
 
 Se recomienda crear una versión de texto del cuerpo del correo electrónico, que se utiliza cuando no se puede mostrar el contenido HTML.
 

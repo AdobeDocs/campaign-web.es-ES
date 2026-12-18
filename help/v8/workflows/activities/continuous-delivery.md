@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '242'
-ht-degree: 24%
+source-wordcount: '277'
+ht-degree: 21%
 ---
 # Envío continuo {#continuous-delivery}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a agregar destinatarios a un único envío existente con Envío continuo y seleccione una plantilla de envío, de modo que el envío y los registros de seguimiento permanecen asociados a una instancia de envío para la creación de informes más sencilla.
+
+>[!ENDSHADEBOX]
 
 La actividad **Envío continuo** le permite agregar nuevos destinatarios a un envío existente. Este tipo de envío evita tener que crear uno nuevo cada vez, lo que resulta más eficaz para las alertas de bajo volumen o las notificaciones enviadas cuando es necesario.
 

@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '249'
-ht-degree: 7%
+source-wordcount: '290'
+ht-degree: 6%
 ---
 # Exploración de los detalles de los perfiles {#profile-view}
 
@@ -21,6 +21,12 @@ ht-degree: 7%
 >id="acw_recipients_subscription_list"
 >title="Lista de suscripciones"
 >abstract="Esta pestaña enumera todos los servicios a los que está suscrito el perfil."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a abrir un perfil, inspeccionar y editar sus atributos integrados o personalizados, y a revisar sus suscripciones a servicios y los datos relacionados en las fichas personalizadas, para que pueda ver todo lo que se sabe sobre un perfil en un solo lugar.
+
+>[!ENDSHADEBOX]
 
 Para acceder a los detalles de un perfil, vaya a **[!UICONTROL Administración de clientes]** > **[!UICONTROL Perfiles]** y, a continuación, haga clic en el perfil al que desee acceder.
 

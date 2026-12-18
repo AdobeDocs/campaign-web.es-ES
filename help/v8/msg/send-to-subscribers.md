@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '296'
+source-wordcount: '330'
 ht-degree: 0%
 ---
 # Envío de mensajes a los suscriptores de un servicio {#send-to-subscribers}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear una audiencia que identifique a los suscriptores del servicio y a crear una entrega mediante la asignación de destino de suscripciones (nms:subscriptions), de modo que pueda enviar mensajes a los suscriptores de un servicio.
+
+>[!ENDSHADEBOX]
 
 Puede crear servicios de suscripción en Adobe Campaign y enviar mensajes a sus suscriptores. Aprenda a crear servicios de suscripción en [esta página](../audience//manage-services.md#create-service).
 
@@ -34,7 +40,7 @@ Para enviar mensajes a los suscriptores, cree una audiencia específica para ide
 
    ![Captura de pantalla que muestra el flujo de creación de audiencias con condiciones personalizadas para suscripciones en Adobe Campaign.](assets/service-audience-subscribers.png){zoomable="yes"}
 
-1. Seleccione **[!UICONTROL Confirmar]** y haga clic en **[!UICONTROL Iniciar]** para ejecutar el flujo de trabajo.
+1. Select **[!UICONTROL Confirm]** y haga clic en **[!UICONTROL Start]** para ejecutar el flujo de trabajo.
 
 1. Cree una entrega. Los pasos para crear una entrega se detallan en [esta página](../msg/gs-messages.md#create-delivery).
 

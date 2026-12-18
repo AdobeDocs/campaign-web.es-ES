@@ -13,12 +13,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3911'
+source-wordcount: '3945'
 ht-degree: 1%
 ---
 # Cuentas de base de datos externas {#external-accounts}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo configurar cuentas externas para bases de datos como Amazon Redshift, Azure Synapse Analytics y Databricks, mediante la configuración específica del proveedor, para poder conectar Adobe Campaign a bases de datos de terceros.
+
+>[!ENDSHADEBOX]
 
 Utilice una cuenta externa de tipo Base de datos externa para conectar Adobe Campaign a una base de datos de terceros.
 
@@ -50,7 +56,7 @@ En la interfaz de usuario web de Adobe Campaign, configure la cuenta externa Ama
 
    * **[!UICONTROL Opciones]**: agregue cualquier opción de configuración avanzada que su entorno pueda requerir.
 
-   * **[!UICONTROL Zona horaria]**: seleccione o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
+   * **[!UICONTROL Zona horaria]**: Select o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
 
    ![Captura de pantalla que muestra los campos de configuración de cuenta externa de Amazon Redshift.](assets/ext-account-amazon.png)
 
@@ -84,7 +90,7 @@ En la interfaz de usuario web de Adobe Campaign, configure su cuenta externa Ama
 
    * **[!UICONTROL Esquema de trabajo]**: escriba el nombre del esquema donde funcionará Adobe Campaign.
 
-   * **[!UICONTROL Zona horaria]**: seleccione o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
+   * **[!UICONTROL Zona horaria]**: Select o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
 
    ![Captura de pantalla que muestra los campos de configuración de cuenta externa Amazon Redshift (heredada).](assets/ext-account-amazon-legacy.png)
 
@@ -116,7 +122,7 @@ En la interfaz de usuario web de Adobe Campaign, configure la cuenta externa de 
 
    * **[!UICONTROL Opciones]**: agregue cualquier opción de configuración avanzada que su entorno pueda requerir.
 
-   * **[!UICONTROL Zona horaria]**: seleccione o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
+   * **[!UICONTROL Zona horaria]**: Select o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
 
    ![Captura de pantalla que muestra los campos de configuración de cuenta externa de Azure Synapse Analytics.](assets/ext-account-azure.png)
 
@@ -231,7 +237,7 @@ En la interfaz de usuario web de Adobe Campaign, configure la cuenta externa de 
 
    * **[!UICONTROL Prefijo de tablas y funciones]**: De forma predeterminada, se establece en el nombre de cuenta. Puede ajustarlo si prefiere utilizar un prefijo diferente para identificar objetos relacionados con Campaign.
 
-   * **[!UICONTROL Zona horaria]**: seleccione o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
+   * **[!UICONTROL Zona horaria]**: Select o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
 
    ![Captura de pantalla que muestra los campos de configuración de cuenta externa de Microsoft SQL Server.](assets/ext-account-microsoft-sql.png)
 
@@ -262,7 +268,7 @@ En la interfaz de usuario web de Adobe Campaign, configure la cuenta externa MyS
 
    * **[!UICONTROL Base de datos]**: especifique el nombre de la base de datos si aún no está definido en el DSN. Deje este campo vacío si el DSN incluye la base de datos.
 
-   * **[!UICONTROL Zona horaria]**: seleccione o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
+   * **[!UICONTROL Zona horaria]**: Select o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
 
    ![Captura de pantalla que muestra los campos de configuración de cuenta externa de MySQL.](assets/ext-account-mysql.png)
 
@@ -294,7 +300,7 @@ En la interfaz de usuario web de Adobe Campaign, configure la cuenta externa de 
 
    * **[!UICONTROL Base de datos]**: especifique el nombre de la base de datos si aún no está definido en el DSN. Deje este campo vacío si el DSN incluye la base de datos.
 
-   * **[!UICONTROL Zona horaria]**: seleccione o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
+   * **[!UICONTROL Zona horaria]**: Select o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
 
    ![Captura de pantalla que muestra los campos de configuración de cuenta externa de Netezza.](assets/ext-account-netezza.png)
 
@@ -329,7 +335,7 @@ En la interfaz de usuario web de Adobe Campaign, configure la cuenta externa ODB
 
    * **[!UICONTROL Herramienta de inserción masiva]**: especifique la ruta completa al ejecutable de la herramienta de inserción masiva.
 
-   * **[!UICONTROL Zona horaria]**: seleccione o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
+   * **[!UICONTROL Zona horaria]**: Select o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
 
    ![Captura de pantalla que muestra los campos de configuración de cuenta externa ODBC.](assets/ext-account-odbc.png)
 
@@ -390,7 +396,7 @@ En la interfaz de usuario web de Adobe Campaign, configure la cuenta externa de 
 
    * **[!UICONTROL Contraseña]**: escriba la contraseña asociada a la cuenta de usuario.
 
-   * **[!UICONTROL Zona horaria]**: seleccione o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
+   * **[!UICONTROL Zona horaria]**: Select o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
 
    ![Captura de pantalla que muestra los campos de configuración de cuenta externa de Oracle.](assets/ext-account-oracle.png)
 
@@ -423,7 +429,7 @@ En la interfaz de usuario web de Adobe Campaign, configure la cuenta externa Pos
 
    * **[!UICONTROL Esquema de trabajo]**: escriba el nombre del esquema donde Adobe Campaign creará y administrará sus objetos de trabajo.
 
-   * **[!UICONTROL Zona horaria]**: seleccione o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
+   * **[!UICONTROL Zona horaria]**: Select o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
 
    ![Captura de pantalla que muestra los campos de configuración de cuenta externa de PostgreSQL.](assets/ext-account-postgresql.png)
 
@@ -457,7 +463,7 @@ En la interfaz de usuario web de Adobe Campaign, configure la cuenta externa de 
 
    * **[!UICONTROL Esquema de trabajo]**: escriba el nombre del esquema donde Adobe Campaign creará y administrará sus objetos de trabajo.
 
-   * **[!UICONTROL Zona horaria]**: seleccione o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
+   * **[!UICONTROL Zona horaria]**: Select o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
 
    ![Captura de pantalla que muestra los campos de configuración de cuenta externa de SAP HANA.](assets/ext-account-saphana.png)
 
@@ -493,7 +499,7 @@ En la interfaz de usuario web de Adobe Campaign, configure la cuenta externa de 
 
    * **[!UICONTROL Opciones]**: agregue cualquier opción de configuración avanzada que su entorno pueda requerir.
 
-   * **[!UICONTROL Zona horaria]**: seleccione o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
+   * **[!UICONTROL Zona horaria]**: Select o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
 
    ![Captura de pantalla que muestra los campos de configuración de cuenta externa de Snowflake.](assets/ext-account-snowflake.png)
 
@@ -529,7 +535,7 @@ En la interfaz de usuario web de Adobe Campaign, configure la cuenta externa de 
 
    * **[!UICONTROL Opciones]**: agregue cualquier opción de configuración avanzada que su entorno pueda requerir.
 
-   * **[!UICONTROL Zona horaria]**: seleccione o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
+   * **[!UICONTROL Zona horaria]**: Select o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
 
    ![Captura de pantalla que muestra los campos de configuración de cuenta externa de Teradata.](assets/ext-account-teradata.png)
 
@@ -565,7 +571,7 @@ En la interfaz de usuario web de Adobe Campaign, configure la cuenta externa de 
 
    * **[!UICONTROL Opciones]**: agregue cualquier opción de configuración avanzada que su entorno pueda requerir.
 
-   * **[!UICONTROL Zona horaria]**: seleccione o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
+   * **[!UICONTROL Zona horaria]**: Select o introduzca la zona horaria del servidor para garantizar operaciones precisas basadas en la hora.
 
    ![Captura de pantalla que muestra los campos de configuración de cuenta externa de Vertica Analytics.](assets/ext-account-vertica.png)
 

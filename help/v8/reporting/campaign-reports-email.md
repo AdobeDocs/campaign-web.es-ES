@@ -19,12 +19,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1707'
-ht-degree: 25%
+source-wordcount: '1740'
+ht-degree: 24%
 ---
 # Informes de campaña para el canal de correo electrónico {#campaign-reports-email-channel}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a analizar los resultados de las entregas de las campañas por correo electrónico, investigar los envíos no entregables por tipo de error y dominio y revisar los indicadores de seguimiento para que pueda comprender cómo se relacionan los destinatarios con sus mensajes.
+
+>[!ENDSHADEBOX]
 
 Cada informe de campaña se divide en diferentes widgets que detallan el éxito y los errores de la campaña. A continuación se describen los informes y las métricas del canal de correo electrónico. Obtenga información sobre cómo acceder a sus informes de campaña en [esta página](campaign-reports.md).
 

@@ -9,9 +9,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '723'
+source-wordcount: '759'
 ht-degree: 8%
 ---
 # Aprobación {#approval}
@@ -20,6 +20,12 @@ ht-degree: 8%
 >id="acw_orchestration_approval"
 >title="Actividad de aprobación"
 >abstract="Una actividad de **Aprobación** implica la participación de un operador. Asigne la tarea a un grupo o a un operador individual, personalice el título y el mensaje de la notificación, y defina las posibles respuestas como ramas de salida."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a seguir el proceso de aprobación, asignar un operador o grupo, personalizar el mensaje de notificación y, a continuación, definir ramas de respuesta y una caducidad opcional para que el flujo de trabajo pueda reaccionar a cada respuesta.
+
+>[!ENDSHADEBOX]
 
 La actividad del flujo de trabajo **Approval** le permite asignar una tarea a un grupo o a un operador individual, personalizar el título y el mensaje del correo electrónico de notificación y definir las posibles respuestas (por ejemplo, Sí/No) como ramas de salida.
 

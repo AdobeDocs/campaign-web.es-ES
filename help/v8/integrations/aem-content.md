@@ -19,12 +19,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '615'
+source-wordcount: '649'
 ht-degree: 6%
 ---
 # Administrar plantillas con [!DNL Adobe Experience Manager as a Cloud Service]{#aem-assets}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar la integración web de Adobe Campaign con [!DNL Adobe Experience Manager as a Cloud Service], a crear una plantilla y a importarla en una entrega de correo electrónico para que pueda administrar el contenido del correo electrónico directamente en Adobe Experience Manager.
+
+>[!ENDSHADEBOX]
 
 ## Introducción a [!DNL Adobe Experience Manager as a Cloud Service]{#create-aem}
 
@@ -42,7 +48,7 @@ La integración de la interfaz web de Adobe Campaign con Adobe Experience Manage
 
    ![Captura de pantalla que muestra el botón &quot;Crear&quot; y la opción &quot;Página&quot; en el menú desplegable.](assets/aem_1.png)
 
-1. Seleccione la plantilla **[!UICONTROL Adobe Campaign Email]** y asigne un nombre al boletín informativo.
+1. Select usa la plantilla **[!UICONTROL Correo electrónico de Adobe Campaign]** y asigne un nombre al boletín informativo.
 
    ![[Captura de pantalla que muestra el campo de nombre y selección de la plantilla &quot;Correo electrónico de Adobe Campaign&quot;.]](assets/aem_2.png)
 
@@ -84,9 +90,9 @@ Una vez que la plantilla de Experience Manager esté disponible en Adobe Campaig
 
 1. Haga clic en **[!UICONTROL Editar contenido]**.
 
-1. En el menú **[!UICONTROL Editar contenido]**, haga clic en **[!UICONTROL Seleccionar contenido de AEM]**.
+1. En el menú **[!UICONTROL Editar contenido]**, haga clic en **[!UICONTROL Contenido de Select AEM]**.
 
-   ![Captura de pantalla que muestra la opción &quot;Seleccionar contenido de AEM&quot; en el menú &quot;Editar contenido&quot;.](assets/aem_6.png)
+   ![Captura de pantalla que muestra la opción &quot;Contenido de AEM de Select&quot; en el menú &quot;Editar contenido&quot;.](assets/aem_6.png)
 
 1. Examine la plantilla de AEM y seleccione la que desea importar a Campaign Web.
 

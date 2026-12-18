@@ -27,9 +27,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1096'
+source-wordcount: '1133'
 ht-degree: 14%
 ---
 # Trabajo con plantillas de contenido {#content-templates}
@@ -38,6 +38,12 @@ ht-degree: 14%
 >id="acw_contenttemplate_menu"
 >title="Plantillas de contenido"
 >abstract="Para lograr un proceso de diseño acelerado y mejorado, puede crear plantillas de envío independientes con el fin de reutilizar fácilmente el contenido personalizado en Adobe Campaign. Estas plantillas de contenido se pueden diseñar desde cero, en función de las plantillas integradas o personalizadas, crear a partir de un contenido existente o importar al editor de plantillas de contenido."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a acceder a las plantillas de contenido, crearlas desde cero o a partir del contenido de correo electrónico existente y modificarlas, eliminarlas o duplicarlas para que los usuarios de marketing puedan reutilizar y adaptar sus diseños dentro de sus propios correos electrónicos.
+
+>[!ENDSHADEBOX]
 
 Para un proceso de diseño acelerado y mejorado, puede crear plantillas independientes para reutilizar fácilmente el contenido personalizado en [!DNL Adobe Campaign]. Estas plantillas de contenido se pueden diseñar desde cero, en función de plantillas integradas o personalizadas, a partir de contenido existente o importadas en el editor de plantillas de contenido.
 
@@ -109,7 +115,7 @@ Para crear una nueva plantilla de contenido desde el panel de plantillas de cont
 
 1. Vaya a la lista de plantillas de contenido desde el carril izquierdo de **[!UICONTROL Administración de contenido]** > **[!UICONTROL Plantillas de contenido]**.
 
-1. Seleccione **[!UICONTROL Crear plantilla]**.
+1. Select **[!UICONTROL Crear plantilla]**.
 
    ![Botón Crear plantilla de contenido en el panel](assets/content-template-create.png){zoomable="yes"}
 
@@ -148,7 +154,7 @@ Para guardar un contenido de correo electrónico como plantilla, siga los pasos 
 
 1. En el diseñador de correo electrónico, haga clic en el botón **[!UICONTROL Más]** en la parte superior derecha de la pantalla.
 
-1. Seleccione **[!UICONTROL Guardar como plantilla de contenido]** en el menú desplegable.
+1. Select **[!UICONTROL Guardar como plantilla de contenido]** del menú desplegable.
 
    ![Guardar como opción de plantilla de contenido en el diseñador de correo electrónico](assets/email_designer-save-template.png){zoomable="yes"}
 

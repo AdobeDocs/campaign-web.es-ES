@@ -16,9 +16,9 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '592'
+source-wordcount: '623'
 ht-degree: 1%
 ---
 # Configurar opciones de [!DNL Campaign] {#options}
@@ -32,6 +32,12 @@ ht-degree: 1%
 >id="acw_options_create"
 >title="Opción Crear"
 >abstract="Opción Crear"
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a acceder y filtrar [!DNL Campaign] opciones técnicas, crear opciones personalizadas y restringir la dirección de correo electrónico del remitente para las entregas, de modo que pueda adaptar la aplicación a sus necesidades.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Web incluye opciones técnicas que permiten configurar la aplicación de forma más específica. Algunas de estas opciones están integradas, mientras que otras se pueden añadir manualmente según sea necesario.
 

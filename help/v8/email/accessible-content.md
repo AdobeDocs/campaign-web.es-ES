@@ -36,12 +36,18 @@ level_v2:
 topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1690'
-ht-degree: 1%
+source-wordcount: '1728'
+ht-degree: 0%
 ---
 # Diseño de contenido accesible {#accessible-content}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a mejorar la legibilidad del texto, aplique prácticas de accesibilidad visuales y escriba texto alternativo que explique el propósito de las imágenes para que las personas con discapacidades puedan leer, comprender e interactuar con sus correos electrónicos y páginas de aterrizaje.
+
+>[!ENDSHADEBOX]
 
 La [Ley Europea de Accesibilidad](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32019L0882){target="_blank"} es una directiva diseñada para mejorar el mercado interno de productos y servicios accesibles al eliminar las barreras causadas por las diferentes reglas nacionales en los Estados Miembros.
 

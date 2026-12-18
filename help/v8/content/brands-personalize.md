@@ -24,12 +24,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '997'
+source-wordcount: '1032'
 ht-degree: 1%
 ---
 # Personalice su marca {#brands-personalize}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a definir la identidad de su marca en [!UICONTROL Acerca de la marca], establezca estándares de idioma en [!UICONTROL Estilo de escritura] y especifique directrices visuales para imágenes y colores, de modo que su contenido se mantenga coherente en todos los canales.
+
+>[!ENDSHADEBOX]
 
 Para crear un kit de marca completo que garantice la coherencia en todo el contenido y los canales, configure las cuatro pestañas siguientes, cada una centrada en un aspecto diferente de la identidad de su marca:
 
@@ -110,7 +116,7 @@ La sección **[!UICONTROL Estilo de escritura]** describe los estándares para e
       <td>No prometa excesivamente las capacidades del producto.</td>
     </tr>
     <tr>
-      <td>Uso de lema</td>
+      <td>Uso del lema de la marca</td>
       <td>Coloque el lema debajo del logotipo en todos los recursos de marketing digital.</td>
       <td>No modifique ni traduzca el lema.</td>
     </tr>
@@ -256,13 +262,13 @@ Para personalizar tu **[!UICONTROL contenido visual]**:
 
 1. Una vez configurada la guía, excepción o exclusión, haga clic en **[!UICONTROL Agregar]**.
 
-1. Para agregar una imagen que muestre el uso correcto, seleccione **[!UICONTROL Ejemplo]** y haga clic en **[!UICONTROL Seleccionar imagen]**. También puede añadir una imagen que muestre un uso incorrecto como ejemplo de exclusión.
+1. Para agregar una imagen que muestre el uso correcto, seleccione **[!UICONTROL Ejemplo]** y haga clic en **[!UICONTROL Imagen de Select]**. También puede añadir una imagen que muestre un uso incorrecto como ejemplo de exclusión.
 
    ![Agregar una imagen como ejemplo](assets/brands-13.png)
 
-1. Seleccione una de las directrices o exclusiones para actualizar o eliminar.
+1. Select es una de las directrices o exclusiones que se van a actualizar o eliminar.
 
-1. Seleccione una de las directrices o exclusiones para actualizarla. Haga clic en el icono ![Dive image alt text](assets/do-not-localize/Smock_Delete_18_N.svg "Delete")para eliminarlo.
+1. Select utiliza una guía o exclusión para actualizarla. Haga clic en el icono ![Dive image alt text](assets/do-not-localize/Smock_Delete_18_N.svg "Delete")para eliminarlo.
 
    ![Eliminar exclusión o directriz](assets/brands-14.png)
 

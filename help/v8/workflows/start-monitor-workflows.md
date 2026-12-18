@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '583'
+source-wordcount: '618'
 ht-degree: 5%
 ---
 # Iniciar y monitorizar sus flujos de trabajo {#start-monitor}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a iniciar un flujo de trabajo desde su lienzo, inspeccionar los datos que llevan las transiciones y supervisar los indicadores de ejecución de actividades. Después, examine los registros, las tareas y los comandos de ejecución para seguir la ejecución del flujo de trabajo.
+
+>[!ENDSHADEBOX]
 
 Una vez creado el flujo de trabajo y diseñado las tareas que se realizan en el lienzo, puede iniciarlo y monitorizar cómo se ejecuta.
 

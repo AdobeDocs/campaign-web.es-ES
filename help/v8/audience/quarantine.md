@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '431'
+source-wordcount: '469'
 ht-degree: 2%
 ---
 # Administración de cuarentena {#quarantines}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar la cuarentena, que excluye las direcciones no válidas de los destinos de entrega, descubra por qué se envían las direcciones a la cuarentena y busque direcciones de correo electrónico, números de teléfono y tokens de dispositivo en cuarentena para proteger su reputación de remitente.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign administra las direcciones en cuarentena de los canales de correo electrónico, push y SMS.
 

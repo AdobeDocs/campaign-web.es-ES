@@ -19,12 +19,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '667'
-ht-degree: 14%
+source-wordcount: '701'
+ht-degree: 13%
 ---
 # Asignar su marca {#branding-assign}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a vincular una marca a una plantilla de envíos, asignar una marca a un envío individual y comprobar la marca de los mensajes transaccionales de modo que los mensajes utilicen los datos de marca configurados.
+
+>[!ENDSHADEBOX]
 
 ## Vinculación de una marca a una plantilla {#linking-a-brand-to-a-template}
 
@@ -64,7 +70,7 @@ Una vez creada la plantilla, puede vincularla a una marca. Para ello:
 
 1. Vaya a **[!UICONTROL Recursos]** `>` **[!UICONTROL Plantillas]** `>` **[!UICONTROL Plantillas de envío]** en el explorador de Adobe Campaign.
 
-1. Seleccione una plantilla de envío o duplique una existente.
+1. Select crea una plantilla de envíos o duplica una existente.
 
    ![](assets/branding_assign_V8_1.png)
 
@@ -94,7 +100,7 @@ Para crear un nuevo envío independiente, siga los pasos a continuación.
 
    ![](assets/branding_assign_web_4.png)
 
-1. Seleccione Notificación por correo electrónico o push como canal y elija una plantilla de envío en la lista.
+1. Las notificaciones push o de correo electrónico de Select como canal y elija una plantilla de envío en la lista.
 
 1. Haga clic en el botón **[!UICONTROL Crear envío]** para confirmar.
 
@@ -106,7 +112,7 @@ Para crear un nuevo envío independiente, siga los pasos a continuación.
 
    ![](assets/branding_assign_web_6.png)
 
-1. Seleccione la marca que desea vincular a la plantilla.
+1. Select especifica la marca que desea vincular a la plantilla.
 
    ![](assets/branding_assign_web_7.png)
 
@@ -122,7 +128,7 @@ Para crear un nuevo envío independiente, siga los pasos a continuación.
 
    ![](assets/branding_assign_V8_4.png)
 
-1. Seleccione una plantilla de envíos.
+1. Select es una plantilla de envíos.
 
 1. Acceda a las **[!UICONTROL propiedades]** de la plantilla de envíos seleccionada.
 

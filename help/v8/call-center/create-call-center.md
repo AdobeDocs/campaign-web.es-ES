@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '759'
+source-wordcount: '795'
 ht-degree: 4%
 ---
 # Creación y envío de un envío al centro de llamadas {#create-call-center}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear un envío independiente del centro de llamadas, definir su audiencia, editar el contenido y, a continuación, previsualizarlo, probarlo y enviarlo para que pueda generar el archivo de extracción para su centro de contacto.
+
+>[!ENDSHADEBOX]
 
 Puede crear una entrega independiente del centro de llamadas o crear una en el contexto de un flujo de trabajo de la campaña. Los pasos siguientes detallan el procedimiento para un envío independiente (de una sola toma). Si está trabajando en el contexto de un flujo de trabajo de campaña, los pasos de creación se detallan en [esta sección](../workflows/activities/channels.md#create-a-delivery-in-a-campaign-workflow).
 
@@ -31,7 +37,7 @@ Para crear y enviar una nueva entrega independiente del centro de llamadas, siga
 
 Siga estos pasos para crear la entrega y configurar sus propiedades:
 
-1. Seleccione el menú **[!UICONTROL Envíos]** y haga clic en el botón **[!UICONTROL Crear envío]**.
+1. Select el menú **[!UICONTROL Envíos]** y haga clic en el botón **[!UICONTROL Crear envío]**.
 
 1. Elija **[!UICONTROL Centro de llamadas]** como canal y haga clic en **[!UICONTROL Crear envío]** para confirmar.
 
@@ -53,7 +59,7 @@ Siga estos pasos para crear la entrega y configurar sus propiedades:
 
 Ahora, debe definir la audiencia a la que se dirige el archivo de extracción.
 
-1. En la sección **[!UICONTROL Audiencia]** de la página de entrega, haga clic en **[!UICONTROL Seleccionar audiencia]**.
+1. En la sección **[!UICONTROL Audience]** de la página de entrega, haga clic en **[!UICONTROL Audiencia de Select]**.
 
    ![Captura de pantalla que muestra la selección de audiencias para una entrega del centro de llamadas](assets/cc-audience.png){zoomable="yes"}
 
@@ -80,7 +86,7 @@ Ahora, vamos a editar el contenido del archivo de extracción que generará el e
 
 1. Especifique **[!UICONTROL nombre de archivo]**. Para aprender a personalizar el nombre de archivo, consulte esta [página](../personalization/personalize.md).
 
-1. Seleccione un **[!UICONTROL formato de archivo]**: **Texto**, **Texto con columnas de ancho fijo**, **CSV (Excel)** o **XML**.
+1. Select tiene **[!UICONTROL formato de archivo]**: **Texto**, **Texto con columnas de ancho fijo**, **CSV (Excel)** o **XML**.
 
    ![Captura de pantalla que muestra la edición de contenido de un envío del centro de llamadas](assets/cc-content.png){zoomable="yes"}
 
@@ -112,7 +118,7 @@ Los pasos principales para obtener una vista previa y enviar el archivo de extra
 
    ![Captura de pantalla que muestra la opción de simular contenido en la página de contenido de envío](assets/cc-simulate0.png){zoomable="yes"}
 
-1. Seleccione uno o varios perfiles de prueba para previsualizar el contenido personalizado. También puede enviar pruebas. [Más información](../direct-mail/send-direct-mail.md#preview-dm)
+1. Select utiliza uno o varios perfiles de prueba para previsualizar el contenido personalizado. También puede enviar pruebas. [Más información](../direct-mail/send-direct-mail.md#preview-dm)
 
    ![Captura de pantalla que muestra la opción de simular contenido en la página de contenido de envío](assets/cc-simulate.png){zoomable="yes"}
 

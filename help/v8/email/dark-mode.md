@@ -32,10 +32,10 @@ level_v2:
 topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1519'
-ht-degree: 10%
+source-wordcount: '1557'
+ht-degree: 9%
 ---
 # Administrar contenido en modo oscuro {#dark-mode}
 
@@ -48,6 +48,12 @@ ht-degree: 10%
 >id="ac_edition_darkmode_preview"
 >title="Cambiar a modo oscuro"
 >abstract="Cambie al modo oscuro, donde puede obtener una vista previa de cómo se puede representar en los clientes de correo electrónico compatibles. <br>El renderizado final depende del cliente de correo electrónico del destinatario. Tenga en cuenta que no todos los clientes de correo electrónico admiten el modo oscuro."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a controlar el comportamiento del modo oscuro y las limitaciones del cliente de correo electrónico, obtenga una vista previa del procesamiento predeterminado en [!DNL Adobe Campaign] Email Designer y defina estilos personalizados para los clientes de soporte, de modo que los correos electrónicos puedan leerse cuando el modo oscuro esté activado.
+
+>[!ENDSHADEBOX]
 
 Al diseñar los mensajes de correo electrónico, [!DNL Adobe Campaign] [Email Designer](get-started-email-designer.md) le permite cambiar a la vista **[!UICONTROL Modo oscuro]**.
 
@@ -202,7 +208,7 @@ Para definir la configuración personalizada del modo oscuro, siga los pasos a c
 
    ![](assets/dark-mode-simulate.png)
 
-1. Seleccione **[!UICONTROL Procesar correo electrónico]** y conéctese a su cuenta de Litmus. Puede ver el procesamiento final del modo oscuro para varios clientes de correo electrónico. Más información sobre [Procesamiento de correo electrónico](../preview-test/email-rendering.md).
+1. Select **[!UICONTROL Procesar correo electrónico]** y conectarse a su cuenta de Litmus. Puede ver el procesamiento final del modo oscuro para varios clientes de correo electrónico. Más información sobre [Procesamiento de correo electrónico](../preview-test/email-rendering.md).
 
    >[!WARNING]
    >

@@ -30,9 +30,9 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2032'
+source-wordcount: '2073'
 ht-degree: 2%
 ---
 # Aplicar temáticas al contenido del correo electrónico {#apply-email-themes}
@@ -41,6 +41,12 @@ ht-degree: 2%
 >id="acw_email_apply_theme"
 >title="Aplique una temática al correo electrónico"
 >abstract="Seleccione una temática para su correo electrónico para aplicar rápidamente un estilo específico que se ajuste a su marca y diseño."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a trabajar dentro de las limitaciones de los temas, cree un tema de estilo reutilizable a partir de una plantilla de contenido y aplique temas predeterminados o personalizados a correos electrónicos y plantillas para que pueda ofrecer diseños coherentes con la marca de forma más rápida y con menos esfuerzo.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

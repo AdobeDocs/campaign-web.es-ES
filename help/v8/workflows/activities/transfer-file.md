@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1266'
-ht-degree: 30%
+source-wordcount: '1301'
+ht-degree: 29%
 ---
 # Transferencia de archivo {#transfer-file}
 
@@ -48,6 +48,12 @@ ht-degree: 30%
 >title="Transferir origen de archivo"
 >abstract="Introduzca el nombre de archivo deseado."
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo elegir un protocolo y una operación de transferencia de archivos, definir el destino del servidor remoto, configurar el historial de archivos y, a continuación, revisar las opciones avanzadas y la administración de errores para recibir o enviar archivos de forma fiable.
+
+>[!ENDSHADEBOX]
+
 La actividad **Transferir archivo** es una actividad **Administración de datos**. Permite recibir o enviar archivos, probar la presencia de archivos o mostrar archivos en un servidor. El protocolo que se utiliza puede ser un protocolo de servidor a servidor o el protocolo HTTP.
 
 >[!NOTE]
@@ -63,7 +69,7 @@ Siga los pasos detallados a continuación para configurar la actividad **Transfe
    * Para el protocolo HTTP, seleccione **[!UICONTROL Descarga web]**. Esto le permite realizar una operación de GET o POST para descargar un archivo en una dirección URL explícita, una cuenta externa o una instancia de Adobe Campaign.
    * Para otros protocolos de servidor a servidor y acciones relacionadas, seleccione **[!UICONTROL Transferencia de archivos]**.
 
-1. Seleccione la acción que se realizará con la actividad. Las acciones disponibles dependen del tipo de transferencia seleccionado. Expanda las secciones siguientes para obtener más información.
+1. Select define la acción que se realizará con la actividad. Las acciones disponibles dependen del tipo de transferencia seleccionado. Expanda las secciones siguientes para obtener más información.
 
    +++Acciones disponibles con las actividades de tipo **Transferencia de archivos**
 

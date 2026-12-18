@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '537'
+source-wordcount: '573'
 ht-degree: 1%
 ---
 # Creación y publicación de esquemas {#create-publish}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear o ampliar esquemas, definir la edición de pantalla y publicar cambios de esquema con una entrada de navegación, de modo que los datos personalizados se sincronicen con la base de datos y sean accesibles en Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 ## Creación y administración de esquemas {#create-schemas}
 
@@ -60,8 +66,8 @@ En nuestro ejemplo, simplemente agregamos dos campos personalizados:
 
 1. Haga clic en el botón **[!UICONTROL Edición de pantalla]** de la vista de detalles del esquema para acceder a la definición de pantalla.
 
-1. Haga clic en el icono de puntos suspensivos sobre la tabla **[!UICONTROL Lista de campos personalizados]** y elija **[!UICONTROL Seleccionar atributos]**.
-1. Seleccione los campos personalizados que desee añadir y confirmar.
+1. Haga clic en el icono de puntos suspensivos sobre la tabla **[!UICONTROL Lista de campos personalizados]** y elija **[!UICONTROL atributos de Select]**.
+1. Select muestra los campos personalizados que desea añadir y confirmar.
 
    ![Cuadro de diálogo de creación de esquemas](assets/schemas-create4.png)
 
@@ -82,7 +88,7 @@ Para publicar los cambios de esquema:
 
    ![Cuadro de diálogo de publicación de esquema que muestra los cambios que se aplicarán](assets/schemas-publish1.png)
 
-1. Seleccione, en la lista, el esquema que desee sincronizar.
+1. Select, en la lista, el esquema que desea sincronizar.
 
    ![Cuadro de diálogo de publicación de esquema que muestra los cambios que se aplicarán](assets/schemas-publish2.png)
 
