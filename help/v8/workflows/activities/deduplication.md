@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '835'
-ht-degree: 36%
+source-wordcount: '869'
+ht-degree: 35%
 ---
 # Deduplicación {#deduplication}
 
@@ -42,6 +42,12 @@ ht-degree: 36%
 >id="acw_orchestration_deduplication_settings"
 >title="Configuración de la deduplicación"
 >abstract="Para eliminar duplicados en los datos entrantes, defina el método de deduplicación en los campos siguientes. De forma predeterminada, solo se guarda un registro. Seleccione el modo de deduplicación en función de una expresión o un atributo. De forma predeterminada, el registro que se va a excluir de los duplicados se selecciona de forma aleatoria."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a quitar registros duplicados de las poblaciones entrantes con Deduplication, a configurar cómo se identifican y retienen los duplicados y a mantener los perfiles excluidos en una audiencia reutilizable, como se muestra en un ejemplo.
+
+>[!ENDSHADEBOX]
 
 La actividad **Deduplication** es una actividad de **segmentación**. Esta actividad elimina los duplicados en los resultados de las actividades entrantes, como los perfiles duplicados en la lista de destinatarios. La actividad **Deduplication** se utiliza generalmente después de las actividades de segmentación y antes de las actividades que utilizan datos de objetivo.
 
@@ -71,7 +77,7 @@ Siga estos pasos para configurar la actividad **Deduplication**:
    * Si el valor del campo es 0: se guardan todos los registros.
    * Si el valor del campo es 2: se conservan los registros C y Z, y se conservan dos registros de A, B e Y, al azar o en función del método de deduplicación seleccionado.
 
-1. Seleccione el **método de deduplicación** que se va a utilizar:
+1. Select usa el **método de deduplicación**:
 
    * **[!UICONTROL Selección aleatoria]**: Selecciona aleatoriamente el registro que se va a excluir de los duplicados.
    * **[!UICONTROL Usar una expresión]**: conserva los registros para los que la expresión especificada tiene el valor más pequeño o más grande. Escriba la **[!UICONTROL Expresión]** y, a continuación, elija el orden **[!UICONTROL Ordenar]**: **[!UICONTROL Ascendente (primero los valores más pequeños)]** o **[!UICONTROL Descendente (primero los valores más altos)]**.

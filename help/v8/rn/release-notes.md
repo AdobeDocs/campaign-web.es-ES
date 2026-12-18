@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '337'
-ht-degree: 38%
+source-wordcount: '373'
+ht-degree: 35%
 ---
 # Notas de la versión {#latest-release}
 
@@ -33,6 +33,12 @@ ht-degree: 38%
 >id="acw_homepage_learning_card2"
 >title="Notas de la versión"
 >abstract="Las versiones de la interfaz de usuario web de Adobe Campaign funcionan con un modelo de envío continuo que permite un enfoque más escalable y gradual de la implementación de funcionalidades. Por lo tanto, las notas de la versión de Campaign se actualizan varias veces al mes, con las últimas funciones, mejoras y correcciones. Le recomendamos que las revise regularmente."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar la versión de la interfaz de usuario web de Adobe Campaign de septiembre de 2026, que incluye compatibilidad con la mensajería LINE y mejoras en el acceso de navegación, aprobaciones de entregas y direccionamiento de SMS, para beneficiarse de los cambios más recientes.
+
+>[!ENDSHADEBOX]
 
 Las versiones de la interfaz de usuario web de Adobe Campaign funcionan con un modelo de envío continuo que permite un enfoque más escalable y gradual de la implementación de funcionalidades. Por lo tanto, estas notas de la versión se actualizan varias veces al mes. Compruébelas regularmente.
 

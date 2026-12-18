@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2251'
-ht-degree: 100%
+source-wordcount: '2286'
+ht-degree: 98%
 ---
 # Notas de la versión 2026 {#2026-release}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar las actualizaciones de la interfaz de usuario web de Adobe Campaign de 2026, empezando por la actividad del flujo de trabajo de aprobación, los controles de seguimiento abiertos y la vista de lista de programas dedicados, para beneficiarse de cada versión.
+
+>[!ENDSHADEBOX]
 
 Esta página enumera todos los cambios y mejoras disponibles en las **versiones de 2026**. Las notas de la versión más recientes están disponibles en [esta página](release-notes.md).
 
@@ -113,7 +119,7 @@ _28 de julio de 2026_
 <tbody>
 <tr>
 <td>
-<p>La actividad <strong>Carga de datos (RDBMS)</strong> ya está disponible en la interfaz de usuario web de Campaign. Utilice esta actividad para cargar datos directamente desde una base de datos relacional externa en el flujo de trabajo. Los datos extraídos están disponibles en todo el flujo de trabajo y se pueden utilizar para el direccionamiento, el enriquecimiento o un procesamiento de datos adicional.</p>
+<p>La actividad <strong>Carga de datos (RDBMS)</strong> ya está disponible en la interfaz de usuario web de Campaign. Utilice esta actividad para cargar datos directamente desde una base de datos relacional externa en el flujo de trabajo. Los datos extraídos están disponibles en todo el flujo de trabajo y se pueden utilizar para el direccionamiento, el enriquecimiento o el procesamiento posterior de datos.</p>
 <p>Para obtener más información, consulte la <a href="../workflows/activities/data-loading-rdbms.md">documentación detallada</a>.</p>
 </td>
 </tr>
@@ -129,7 +135,7 @@ _28 de julio de 2026_
 <tbody>
 <tr>
 <td>
-<p>Las páginas dinámicas de JavaScript (JSSP) le permiten crear páginas del lado del servidor que generan contenido dinámico cuando se accede a ellas a través de una dirección URL, como API personalizadas, exportaciones o lógica de aplicación web. Ahora puede crear, modificar, duplicar y eliminar estas páginas directamente desde la interfaz de usuario web de Campaign.</p>
+<p>Las páginas dinámicas de JavaScript (JSSP) le permiten crear páginas del lado del servidor que generan contenido dinámico cuando se accede a ellas a través de una URL, como API personalizadas, exportaciones o lógica de aplicación web. Ahora puede crear, modificar, duplicar y eliminar estas páginas directamente desde la interfaz de usuario web de Campaign.</p>
 <p>Para obtener más información, consulte la <a href="../administration/dynamic-javascript-pages.md">documentación detallada</a>.</p>
 </td>
 </tr>

@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '380'
-ht-degree: 44%
+source-wordcount: '416'
+ht-degree: 40%
 ---
 # Introducción a los informes de envío {#reports}
 
@@ -27,6 +27,12 @@ ht-degree: 44%
 >id="acw_campaign_reporting_deliveries_selection"
 >title="Informes agregados para envíos"
 >abstract="Seleccione al menos dos envíos para mostrar un informe de datos agregados."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a acceder a los informes desde un panel de envío y a elegir qué informe mostrar. A continuación, limite los resultados recurrentes de la entrega seleccionando envíos específicos o una fecha de contacto para centrarse en lo que importa.
+
+>[!ENDSHADEBOX]
 
 Los **informes de envío** proporcionan información y datos detallados centrados exclusivamente en sus **envíos** en cada canal. Estos informes ofrecen información detallada sobre el rendimiento, la eficacia y los resultados de las entregas individuales, lo que proporciona una visión general completa.
 
@@ -71,7 +77,7 @@ Para mostrar y administrar informes, siga estos pasos:
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_deliveries_overview"
->title="Información general de entrega de LINE"
+>title="Información general de envío de LINE"
 >abstract="Consulte los mensajes pendientes de enviar, los mensajes enviados y los errores de envío de su envío de LINE."
 
 >[!CONTEXTUALHELP]

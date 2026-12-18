@@ -17,23 +17,29 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2734'
+source-wordcount: '2770'
 ht-degree: 28%
 ---
 # Enriquecimiento {#enrichment}
 
 >[!CONTEXTUALHELP]
 >id="acw_homepage_welcome_rn3"
->title="Enriquecimiento de base de datos externa"
->abstract="Ahora puede enriquecer datos de una base de datos externa en la actividad Enrichment o Build audience."
+>title="Enriquecimiento con base de datos externa"
+>abstract="Ahora es posible enriquecer datos de una base de datos externa en la actividad Enriquecimiento o Generar público."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=es" text="Consulte las notas de la versión"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment"
 >title="Actividad de enriquecimiento"
 >abstract="La actividad de **enriquecimiento** permite mejorar los datos de destino con información adicional de la base de datos. Normalmente se utiliza en un flujo de trabajo después de actividades de segmentación."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a agregar una actividad de enriquecimiento, crear vínculos entre tablas de trabajo y registros de base de datos e incorporar campos de base de datos externos para poder mejorar las poblaciones de destino con información adicional para la segmentación y personalización.
+
+>[!ENDSHADEBOX]
 
 La actividad **Enriquecimiento** es una actividad de **Segmentación**. Mejora los datos de destino con información adicional de la base de datos. Normalmente se utiliza en un flujo de trabajo después de actividades de segmentación.
 

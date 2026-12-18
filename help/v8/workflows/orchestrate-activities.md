@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1827'
+source-wordcount: '1862'
 ht-degree: 9%
 ---
 # Organización de actividades {#orchestrate}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a agregar y conectar actividades en el lienzo del flujo de trabajo visual, utilice la barra de herramientas para desplazarse por el diagrama y manipularlo, y guarde o descarte los cambios para mantener organizado el flujo de trabajo.
+
+>[!ENDSHADEBOX]
 
 Una vez que haya [creado un flujo de trabajo](create-workflow.md), ya sea desde el menú de flujo de trabajo o dentro de una campaña, puede empezar a organizar las diferentes tareas que realiza. Para ello, se proporciona un lienzo visual, que le permite construir un diagrama de flujo de trabajo. Dentro de este diagrama, puede añadir varias actividades y conectarlas en un orden secuencial. Las barras de desplazamiento horizontales y verticales se muestran alrededor del lienzo, lo que permite desplazarse por flujos de trabajo grandes arrastrando directamente al área que desea ver.
 
@@ -44,7 +50,7 @@ Para quitar una actividad, selecciónela en el lienzo y haga clic en el icono **
 
 La barra de herramientas, situada en la esquina superior derecha del lienzo, proporciona opciones para manipular fácilmente las actividades y navegar en el lienzo.
 
-* **Modo de selección múltiple**: seleccione varias actividades para eliminarlas todas a la vez o cópielas y péguelas. Consulte [esta sección](#copy).
+* **Modo de selección múltiple**: utilice Select con varias actividades para eliminarlas todas a la vez o cópielas y péguelas. Consulte [esta sección](#copy).
 * **Agregar rama**: haga clic en el botón **+** de la barra de herramientas para crear una rama de ejecución independiente en el lienzo. El resultado equivale a usar [Fork](activities/fork.md) para rutas paralelas, pero el diagrama es gráficamente más claro.
 * **Rotar**: cambie el lienzo verticalmente.
 * **Ajustar a pantalla**: adapta el nivel de zoom del lienzo a la pantalla.
@@ -111,9 +117,9 @@ Este proceso desconecta la actividad y todo lo que se encuentra en su transició
 
 Para mover una actividad:
 
-1. Seleccione la actividad que desee mover.
+1. Select la actividad que desea mover.
 1. En el panel de propiedades de la actividad, haga clic en el botón **Mover**.
-1. Seleccione la transición en la que desea colocar la actividad y su transición saliente y, a continuación, confirme la selección.
+1. Select selecciona la transición en la que desea colocar la actividad y su transición saliente y, a continuación, confirma.
 
 ![Mover actividad y nodos secundarios](assets/activity-move.png)
 
@@ -145,7 +151,7 @@ Esto le permite reorganizar un diagrama de flujo de trabajo, por ejemplo, para d
 
 Puede hacerlo en una sola transición:
 
-1. Seleccione la transición que desee desconectar.
+1. Select la transición que desea desconectar.
 
 1. Haga clic en el icono **Desconectar** en las propiedades de transición.
 
@@ -159,7 +165,7 @@ Puede hacerlo en una sola transición:
 
 Si la actividad de origen tiene varias transiciones salientes (por ejemplo, una actividad **Split** con varias ramas de resultados o una actividad **Fork**), puede quitar cualquiera de ellas de forma individual del panel de propiedades de la actividad:
 
-1. Seleccione la actividad y luego busque la transición que desee eliminar en la sección **Segmento**.
+1. Select la actividad y luego busque la transición que desee eliminar en la sección **Segmento**.
 
 1. Haga clic en el icono de papelera junto a esa transición. Aparecerá un cuadro de diálogo de confirmación.
 
@@ -171,7 +177,7 @@ Si la actividad de origen tiene varias transiciones salientes (por ejemplo, una 
 
 ## Opciones de ejecución {#execution}
 
-Todas las actividades permiten administrar sus opciones de ejecución. Seleccione una actividad y haga clic en el botón **Opciones de ejecución**. Esto permite definir el modo de ejecución y el comportamiento de la actividad en caso de errores.
+Todas las actividades permiten administrar sus opciones de ejecución. Select una actividad y haz clic en el botón **Opciones de ejecución**. Esto permite definir el modo de ejecución y el comportamiento de la actividad en caso de errores.
 
 ![Panel de opciones de ejecución](assets/workflow-execution-options.png){zoomable="yes"}{width="70%"}
 

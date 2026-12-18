@@ -23,18 +23,24 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '967'
-ht-degree: 9%
+source-wordcount: '1001'
+ht-degree: 11%
 ---
 # Administración del proceso de aprobación {#campaign-approvals}
 
 >[!CONTEXTUALHELP]
 >id="acw_homepage_welcome_rn2"
 >title="Tipos de aprobación adicionales"
->abstract="Ahora puede requerir aprobaciones de presupuesto y de inicio de entrega para las entregas de Campaign, además de aprobaciones de contenido y objetivo."
+>abstract="Ahora es posible requerir aprobaciones de presupuesto y de inicio de entrega para las entregas de Campaign, además de aprobaciones de contenido y de público destinatario."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=es" text="Consulte las notas de la versión"
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar las opciones de aprobación, enviar contenido o destinatarios para su aprobación, aprobar o rechazar envíos y realizar un seguimiento de su estado para poder garantizar el control de calidad antes de que se envíen los envíos de la campaña.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
