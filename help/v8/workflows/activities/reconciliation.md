@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '850'
-ht-degree: 42%
+source-wordcount: '887'
+ht-degree: 40%
 ---
 # Reconciliación {#reconciliation}
 
@@ -37,6 +37,12 @@ ht-degree: 42%
 >id="acw_orchestration_reconciliation_complement"
 >title="Complemento de generación de reconciliación"
 >abstract="Complemento de generación de reconciliación"
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a aplicar las prácticas recomendadas de reconciliación para vincular datos no identificados a recursos existentes, configure la actividad y siga un ejemplo de archivo importado mientras comprueba la compatibilidad de la consola del cliente antes de confiar en los flujos de trabajo existentes.
+
+>[!ENDSHADEBOX]
 
 La actividad **Reconciliation** es una actividad **Targeting** que define el vínculo entre los datos de la base de datos de Adobe Campaign y los de una tabla de trabajo, como los cargados desde un archivo externo.
 
@@ -84,7 +90,7 @@ Siga estos pasos para configurar la actividad **Reconciliation**:
 
 1. Seleccionar la nueva dimensión de segmentación. Una dimensión define la población de destino: destinatarios, suscriptores de la aplicación, operadores, suscriptores, etc. [Más información sobre las dimensiones de segmentación](../../audience/about-recipients.md#targeting-dimensions).
 
-1. Seleccione los campos que se utilizarán para la reconciliación. Se pueden utilizar uno o más criterios de reconciliación.
+1. Select los campos que se utilizarán para la reconciliación. Se pueden utilizar uno o más criterios de reconciliación.
 
    1. Para usar atributos para reconciliar datos, seleccione la opción **Atributos simples**. El campo **Source** enumera los campos disponibles en la transición de entrada que deben conciliarse. El campo **Destino** corresponde a los campos de la dimensión de segmentación seleccionada. Los datos se concilian cuando el origen y el destino son iguales. Por ejemplo, seleccione los campos **Correo electrónico** para anular la duplicación de perfiles según su dirección de correo electrónico.
 

@@ -9,10 +9,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '194'
-ht-degree: 54%
+source-wordcount: '233'
+ht-degree: 45%
 ---
 # Finalizar {#end}
 
@@ -30,6 +30,12 @@ ht-degree: 54%
 >id="acw_orchestration_signal"
 >title="Señal externa"
 >abstract="marcador para la sección de señal externa en los parámetros de la actividad de finalización. Disponible solo para campañas orquestadas. NO ELIMINAR"
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a marcar el final de un flujo de trabajo con la actividad opcional Finalizar y utilice Conjuntos para unirse y conectar las actividades anteriores seleccionadas como transiciones entrantes, de modo que el lienzo muestre claramente dónde termina el proceso.
+
+>[!ENDSHADEBOX]
 
 La actividad **End** es una actividad **Flow control**. Permite marcar de forma gráfica el final de un flujo de trabajo. Esta actividad es opcional.
 
