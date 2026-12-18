@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '450'
+source-wordcount: '487'
 ht-degree: 0%
 ---
 # Filtrar listas {#filter-lists}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a aplicar filtros contextuales a las listas web de Adobe Campaign y, a continuación, cree reglas de filtrado personalizadas con el modelador de consultas para poder refinar la información mostrada en una lista utilizando sus propios criterios.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Web proporciona filtros dentro de cada lista de objetos, lo que permite filtrar la información en función de criterios contextuales específicos. Por ejemplo, puede filtrar las entregas según su estado, canal, fecha de contacto o carpeta. También puede ocultar las pruebas.
 

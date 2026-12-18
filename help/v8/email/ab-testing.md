@@ -10,9 +10,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1170'
+source-wordcount: '1208'
 ht-degree: 10%
 ---
 # Creación de experimentos de contenido {#content-experiment}
@@ -21,6 +21,12 @@ ht-degree: 10%
 >id="acw_deliveries_email_content_experiment"
 >title="Experimentos de contenido"
 >abstract="Los experimentos de contenido permiten definir varias variantes de envío de pruebas A/B para medir cuál ofrece el mejor rendimiento para el público de destino. Puede modificar el contenido, el asunto o el remitente del correo para probar diferentes versiones y determinar cuál de ellas ofrece los mejores resultados."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear un experimento de contenido de correo electrónico en la web de Adobe Campaign, a configurar la asignación de audiencias y la estrategia ganadora, y a definir los tratamientos de contenido, para que pueda medir qué variante ofrece el mejor rendimiento para la audiencia de destino.
+
+>[!ENDSHADEBOX]
 
 ## Acerca de los experimentos de contenido {#about-content-experiment}
 
@@ -70,7 +76,7 @@ Por ejemplo, con una audiencia de 10 000 destinatarios y un tamaño de audiencia
 
 ### Estrategia ganadora {#winning-strategy}
 
-Seleccione la métrica que se utilizará para determinar la variante ganadora:
+Select especifica la métrica que se utilizará para determinar la variante ganadora:
 
 * **[!UICONTROL Mejor tasa de apertura]** (predeterminada): la variante con el porcentaje más alto de aperturas por correo electrónico gana
 * **[!UICONTROL Mejor tasa de clics]**: la variante con el porcentaje más alto de clics en el correo electrónico gana
@@ -95,7 +101,7 @@ Defina cuánto tiempo debe ejecutarse el experimento y seleccione el método de 
 1. Elija cómo se debe enviar la variante ganadora a la población restante:
 
    * **[!UICONTROL Envío automático]** activado: el sistema envía automáticamente la variante ganadora a la audiencia restante una vez que finaliza el experimento.
-   * Se desactivó el envío automático **[!UICONTROL 1&rbrace;: debe hacer clic manualmente en el botón**&#x200B;[!UICONTROL &#x200B; Enviar &#x200B;]&#x200B;**para enviar la variante ganadora después de revisar los resultados del experimento.]**
+   * Se desactivó el envío automático **[!UICONTROL 1}: debe hacer clic manualmente en el botón**[!UICONTROL  Enviar ]**para enviar la variante ganadora después de revisar los resultados del experimento.]**
 
 Si ninguna variante logra resultados significativamente mejores que las demás al final del experimento, el sistema envía la primera variante a la población restante. Consulte esta [sección](#send-deliveries).
 
@@ -131,7 +137,7 @@ Una vez que haya definido todos los tratamientos de contenido, puede validar e i
 
 1. Una vez que se esté ejecutando el experimento, monitorice las diferentes métricas que se muestran en el panel de envío.
 
-Mientras se ejecuta el experimento, puede hacer clic en **[!UICONTROL Dejar de enviar]** para finalizar el experimento. También puedes decidir enviar manualmente antes del final del experimento haciendo clic en **[!UICONTROL Seleccionar y enviar al ganador]**.
+Mientras se ejecuta el experimento, puede hacer clic en **[!UICONTROL Dejar de enviar]** para finalizar el experimento. También puedes decidir enviar manualmente antes del final del experimento haciendo clic en **[!UICONTROL Select y enviar al ganador]**.
 
 >[!NOTE]
 >

@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '439'
-ht-degree: 15%
+source-wordcount: '475'
+ht-degree: 14%
 ---
 # Guardado de público {#save-audience}
 
@@ -27,6 +27,12 @@ ht-degree: 15%
 >id="acw_orchestration_saveaudience_outbound"
 >title="Generar transición de salida"
 >abstract="Utilice esta opción si desea añadir una transición después de la actividad **Guardar público**."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a conservar una población de flujo de trabajo como audiencia reutilizable, elija la configuración de creación o actualización y siga un ejemplo recurrente que actualice los suscriptores de una audiencia existente para usarlos en campañas posteriores.
+
+>[!ENDSHADEBOX]
 
 La actividad **Guardar audiencia** es una actividad de **segmentación**. Esta actividad le permite actualizar una audiencia existente o crear una nueva a partir de la población calculada en sentido ascendente en un flujo de trabajo. Las audiencias creadas se agregan a la lista de audiencias de aplicación y están disponibles a través del menú **Audiencias**.
 
@@ -46,7 +52,7 @@ Siga estos pasos para configurar la actividad **Guardar audiencia**:
 
    * **Actualizar una audiencia existente**: elija la **audiencia** que desee actualizar de la lista de audiencias existentes.
 
-1. Seleccione el **modo de actualización** que se aplica a las audiencias existentes:
+1. Select cambió el **modo de actualización** que se aplica a las audiencias existentes:
 
    * **Reemplazar contenido de audiencia por datos nuevos**: se reemplaza todo el contenido de audiencia y se pierden datos antiguos. Solo se conservan los datos de la transición entrante de la actividad **Guardar audiencia**. Esta opción borra el tipo de audiencia y la dimensión de segmentación de la audiencia actualizada.
 

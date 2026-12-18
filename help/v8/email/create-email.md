@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1695'
-ht-degree: 45%
+source-wordcount: '1735'
+ht-degree: 44%
 ---
 # Creación de su primer correo electrónico {#first-email}
 
@@ -27,6 +27,12 @@ ht-degree: 45%
 >id="acw_homepage_learning_card3"
 >title="Empezar con correos electrónicos"
 >abstract="Puede crear un envío de correo electrónico independiente o crear un correo electrónico en el contexto de un flujo de trabajo de campaña. Obtenga información sobre cómo crear el envío, seleccionar el público y diseñar el contenido del correo electrónico."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear un envío de correo electrónico independiente en Adobe Campaign, seleccionar una audiencia existente de miembros socio y personalizar una plantilla predefinida con contenido basado en perfiles para que pueda programar y enviar su primer correo electrónico de destino.
+
+>[!ENDSHADEBOX]
 
 Aprenda a crear su primer correo electrónico de destino. En este caso de uso, se programa el envío de un correo electrónico a los miembros socios plata y oro en una fecha específica.
 
@@ -54,7 +60,7 @@ Para crear un nuevo envío de correo electrónico independiente, siga los pasos 
 
    ![Captura de pantalla que muestra el botón Crear envío en el menú Envíos](../msg/assets/create-a-delivery.png)
 
-1. Seleccione **[!UICONTROL Correo electrónico]** como canal y elija una plantilla de envíos de correo electrónico en la lista.
+1. Select **[!UICONTROL Email]** como canal y elija una plantilla de envíos de correo electrónico en la lista.
 
    >[!NOTE]
    >
@@ -92,7 +98,7 @@ En este caso de uso, envía el correo electrónico a una audiencia existente.
 
 Encontrará instrucciones adicionales sobre cómo trabajar con públicos en [esta sección](../audience/about-recipients.md).
 
-1. Para seleccionar la audiencia del correo electrónico, haga clic en el botón **[!UICONTROL Seleccionar audiencia]** y elija una audiencia existente en la lista.
+1. Para seleccionar la audiencia del correo electrónico, haga clic en el botón **[!UICONTROL Audiencia de Select]** y elija una audiencia existente en la lista.
 
    En este ejemplo, queremos utilizar una audiencia existente dirigida a clientes que pertenecen a los niveles de puntos de lealtad Plata y Oro.
 
@@ -100,7 +106,7 @@ Encontrará instrucciones adicionales sobre cómo trabajar con públicos en [est
 
    >[!NOTE]
    >
-   >Las audiencias disponibles en la lista proceden de la instancia de Campaign v8 o de Adobe Experience Platform si se ha configurado la integración de destino y Source en la instancia. Esta integración le permite enviar segmentos de Experience Platform a Adobe Campaign y enviar registros de envío y seguimiento de Campaign a Adobe Experience Platform. Aprenda a trabajar con Campaign y Adobe Experience Platform en la [documentación de Campaign v8 (consola de cliente)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aep/ac-aep.html?lang=es){target="_blank"}.
+   >Las audiencias disponibles en la lista proceden de la instancia de Campaign v8 o de Adobe Experience Platform si se ha configurado la integración de destino y Source en la instancia. Esta integración le permite enviar segmentos de Experience Platform a Adobe Campaign y enviar registros de envío y seguimiento de Campaign a Adobe Experience Platform. Aprenda a trabajar con Campaign y Adobe Experience Platform en la [documentación de Campaign v8 (consola de cliente)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aep/ac-aep.html){target="_blank"}.
 
 1. Una vez seleccionado el público, puede refinar aún más el objetivo mediante la aplicación de reglas adicionales.
 
@@ -265,4 +271,4 @@ Después de revisar y probar el correo electrónico, puede prepararlo y enviarlo
 
 Obtenga información sobre cómo crear un envío de correo electrónico desde cero, definir el público, diseñar el contenido, simular la previsualización y enviar una prueba.
 
->[!VIDEO](https://video.tv.adobe.com/v/3454008/?captions=spa&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3425866/?quality=12)

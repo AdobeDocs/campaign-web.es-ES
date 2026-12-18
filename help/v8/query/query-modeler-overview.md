@@ -11,9 +11,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '898'
+source-wordcount: '936'
 ht-degree: 18%
 ---
 # Trabajar con el modelador de consultas {#segment-builder}
@@ -32,6 +32,12 @@ ht-degree: 18%
 >id="acw_deliveries_refine_target"
 >title="Refinamiento de destinatarios"
 >abstract="Estas reglas solo pueden modificarse en la consola del cliente."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a encontrar el modelador de consultas web de Adobe Campaign, a crear reglas de filtrado en su lienzo central y a revisar la información de consultas en el panel [!UICONTROL Propiedades de regla], para que pueda filtrar la base de datos según varios criterios.
+
+>[!ENDSHADEBOX]
 
 La interfaz de usuario web de Adobe Campaign incluye un modelador de consultas que simplifica el proceso de filtrado de la base de datos en función de diversos criterios. Garantiza la compatibilidad total con las consultas creadas en la consola del cliente, lo que facilita una transición sin problemas a la interfaz de usuario web.
 
@@ -83,7 +89,7 @@ El lienzo central del modelador de consultas es donde se agregan y combinan los 
 
 La barra de herramientas situada en la esquina inferior derecha del lienzo proporciona opciones para manipular fácilmente los componentes de la consulta y navegar por el lienzo:
 
-* **Modo de selección múltiple**: seleccione varios componentes de filtrado para copiarlos y pegarlos en la ubicación que elija.
+* **Modo de selección múltiple**: Select utiliza varios componentes de filtrado para copiarlos y pegarlos en la ubicación que elija.
 * **Rotar**: cambie el lienzo verticalmente.
 * **Ajustar a pantalla**: adapta el nivel de zoom del lienzo a la pantalla.
 * **Alejar** / **Acercar**: Aleja o acerca en el lienzo.

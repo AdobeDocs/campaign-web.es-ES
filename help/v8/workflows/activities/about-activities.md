@@ -24,12 +24,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '616'
-ht-degree: 18%
+source-wordcount: '655'
+ht-degree: 17%
 ---
 # Acerca de las actividades de flujo de trabajo {#workflow-activities}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a elegir entre actividades de segmentación para operaciones de audiencia, actividades de administración de datos para manipular datos de población y actividades de control de flujo y canal para mensajería, de modo que pueda elegir el bloque de creación correcto para cada flujo de trabajo.
+
+>[!ENDSHADEBOX]
 
 Las actividades de flujo de trabajo se agrupan en tres categorías. Dependiendo del contexto, las actividades disponibles pueden diferir.
 

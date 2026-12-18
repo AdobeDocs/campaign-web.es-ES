@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '379'
-ht-degree: 58%
+source-wordcount: '417'
+ht-degree: 53%
 ---
 # Introducción a los fragmentos de contenido {#gs-fragments}
 
@@ -27,6 +27,12 @@ ht-degree: 58%
 >id="acw_personalization_editor_fragments"
 >title="Añadir fragmentos de expresiones"
 >abstract="Los fragmentos de expresiones son bloques de contenido predefinidos que contienen un procesamiento específico que puede insertar en los envíos. Por ejemplo, puede añadir un logotipo, un mensaje de saludo o un enlace a la página espejo del mensaje. También puede crear sus propios fragmentos de expresiones para adaptarlos a sus necesidades."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a diferenciar los fragmentos de expresión de los fragmentos visuales y a crear e insertar fragmentos de contenido para que pueda actualizar un bloque reutilizable una vez y hacer que todos los mensajes que lo utilicen reflejen el cambio.
+
+>[!ENDSHADEBOX]
 
 ## ¿Qué son los fragmentos de contenido? {#what}
 

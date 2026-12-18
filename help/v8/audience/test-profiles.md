@@ -42,10 +42,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '645'
-ht-degree: 15%
+source-wordcount: '682'
+ht-degree: 14%
 ---
 # Creación y administración de perfiles de prueba {#create-test-profiles}
 
@@ -54,11 +54,17 @@ ht-degree: 15%
 >title="Crear perfiles de prueba"
 >abstract="Los perfiles de prueba son destinatarios adicionales que permiten previsualizar y probar la personalización así como el procesamiento antes de enviar los mensajes. Puede seleccionar un perfil de prueba al obtener una vista previa del contenido de un mensaje y enviar pruebas a los perfiles de prueba para controlar y validar el contenido y la configuración del mensaje."
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a acceder y administrar perfiles de prueba, crear perfiles con información de contacto controlada y utilizarlos para obtener una vista previa de la personalización y recibir pruebas, de modo que pueda validar los mensajes antes de enviarlos a su audiencia.
+
+>[!ENDSHADEBOX]
+
 Los perfiles de prueba se utilizan para enviar pruebas y validar el contenido y la configuración del mensaje. Estos perfiles son destinatarios adicionales que le permiten previsualizar y probar la personalización y el procesamiento antes de enviar los mensajes. Puede seleccionar un perfil de prueba al obtener una vista previa del contenido de un mensaje y enviar pruebas a los perfiles de prueba para controlar y validar el contenido y la configuración del mensaje.
 
 ➡️ [Descubra esta función en vídeo](#video)
 
-<!--Learn more about test profiles in the [Campaign v8 (client console) documentation](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/test-profiles.html?lang=es){target="_blank"}.-->
+<!--Learn more about test profiles in the [Campaign v8 (client console) documentation](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/test-profiles.html){target="_blank"}.-->
 
 Los pasos para enviar pruebas a perfiles de prueba se detallan en [esta sección](../preview-test/test-deliveries.md#test-profiles).
 
@@ -147,4 +153,4 @@ El perfil de prueba que acaba de crear ya está listo para utilizarse para envia
 
 Obtenga información sobre cómo crear y administrar perfiles de prueba mediante la interfaz de usuario web de Campaign.
 
->[!VIDEO](https://video.tv.adobe.com/v/3442898?captions=spa&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3442844?quality=12)

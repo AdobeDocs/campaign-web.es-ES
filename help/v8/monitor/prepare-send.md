@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '998'
-ht-degree: 33%
+source-wordcount: '1031'
+ht-degree: 32%
 ---
 # Preparación y envío de su correo electrónico {#prepare-send}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a preparar un correo electrónico, enviarlo inmediatamente o según una programación, pausar o detener el envío y comprobar los KPI para que pueda mantener el control de la ejecución del envío.
+
+>[!ENDSHADEBOX]
 
 ## Preparación del envío {#prepare}
 
@@ -24,7 +30,7 @@ Al definir el [contenido](../email/edit-content.md), la [audiencia](../audience/
 
 Durante la preparación, se calcula la población objetivo y se genera el contenido del mensaje para cada perfil incluido en el objetivo. Una vez finalizada la preparación, los mensajes están listos para enviarse, ya sea inmediatamente o en la fecha y la hora programadas.
 
-Las reglas de validación utilizadas durante la preparación de la entrega se describen en la [documentación de Campaign v8 (consola de cliente)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/send.html?lang=es){target="_blank"}.
+Las reglas de validación utilizadas durante la preparación de la entrega se describen en la [documentación de Campaign v8 (consola de cliente)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/send.html){target="_blank"}.
 
 A continuación se enumeran los pasos principales para preparar el envío.
 

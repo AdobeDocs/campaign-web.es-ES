@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '455'
-ht-degree: 40%
+source-wordcount: '489'
+ht-degree: 37%
 ---
 # Cree su primera campaña {#create-first-campaigns}
 
@@ -31,6 +31,12 @@ ht-degree: 40%
 >title="Propiedades de campaña"
 >abstract="En esta pantalla, puede comprobar y actualizar la configuración de la campaña: su etiqueta, nombre interno, carpeta y descripción. También puede ver a qué usuario está asignado."
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear una campaña, monitorizarla y rastrearla, definir su programación y combinar canales en una campaña en canales múltiples, para que pueda ejecutar comunicaciones coordinadas desde un solo lugar.
+
+>[!ENDSHADEBOX]
+
 Para crear una nueva campaña, defina su configuración, programe e incluya flujos de trabajo y envíos.
 
 ## Crear la campaña {#campaign-create}
@@ -41,7 +47,7 @@ Para crear una nueva campaña, siga estos pasos:
 
    ![Captura de pantalla que muestra el botón &quot;Crear campaña&quot; en el menú Campañas](assets/create-campaign-button.png)
 
-1. Seleccione la **plantilla** que desea usar y proporcione una etiqueta para la campaña. [Más información](manage-campaigns.md#manage-campaign-templates).
+1. Select la **Plantilla** que se va a usar y proporcione una etiqueta para la campaña. [Más información](manage-campaigns.md#manage-campaign-templates).
 1. Si es necesario, cambie las siguientes **opciones adicionales**: nombre interno, carpeta, usuario asignado, descripción y naturaleza.
 1. Defina el **Horario** de su campaña. Aprenda a establecer la programación de su campaña en [esta sección](#campaign-schedule).
 1. Haga clic en **Crear**.

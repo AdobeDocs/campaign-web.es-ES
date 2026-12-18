@@ -16,10 +16,10 @@ feature_v2:
 subfeature_v2:
   - id: cfc95e9b-b035-4403-a6a9-b27a8a053a37
     internal-label: PI
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '587'
-ht-degree: 15%
+source-wordcount: '623'
+ht-degree: 14%
 ---
 # Establecimiento de objetivos y filtrado de dimensiones {#targeting-dimensions}
 
@@ -27,6 +27,12 @@ ht-degree: 15%
 >id="acw_orchestration_build_audience_dimension"
 >title="Seleccionar la dimensión de segmentación"
 >abstract="La dimensión de segmentación permite definir la población a la que se dirige la operación: destinatarios, beneficiarios de contratos, operadores, suscriptores, etc. De forma predeterminada, en el caso de los correos electrónicos y SMS, el destinatario se selecciona en la tabla integrada Destinatarios. Para las notificaciones push, la dimensión de destino predeterminada son las aplicaciones del suscriptor."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar dimensiones de segmentación para definir la población que administran las actividades de flujo de trabajo, y dimensiones de filtrado para aplicar criterios a partir de datos relacionados, de modo que pueda refinar las consultas sin cambiar la población de destino.
+
+>[!ENDSHADEBOX]
 
 La dimensión de segmentación, también conocida como asignación de destino, es el tipo de datos que administra una operación. Define la población objetivo, como perfiles, beneficiarios de contratos, operadores o suscriptores. La dimensión de filtrado permite aplicar filtros a la población objetivo haciendo referencia a criterios relacionados sin cambiar la dimensión de segmentación principal.
 
@@ -54,7 +60,7 @@ Utilice otras asignaciones de destino integradas en flujos de trabajo y envíos,
 | Archivo externo | Envío a través de un archivo que contiene toda la información necesaria | No hay ningún esquema vinculado, no se ha introducido ningún destino |
 | Aplicaciones del suscriptor | Perfiles suscritos a una aplicación | nms:appSubscriptionRcp |
 
-Además, cree nuevas asignaciones de destino basadas en necesidades específicas. Realice esta operación únicamente desde la consola del cliente. Obtenga más información en la [documentación de Campaign v8 (consola de cliente)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/target-mappings.html?lang=es#new-mapping){target="_blank"}.
+Además, cree nuevas asignaciones de destino basadas en necesidades específicas. Realice esta operación únicamente desde la consola del cliente. Obtenga más información en la [documentación de Campaign v8 (consola de cliente)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/target-mappings.html#new-mapping){target="_blank"}.
 
 ## Filtrado de dimensiones {#filtering}
 

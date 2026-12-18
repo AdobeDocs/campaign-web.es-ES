@@ -18,10 +18,10 @@ feature_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: bc86048e548df4c551cde273c6100c6b5450fc5b
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '846'
-ht-degree: 36%
+source-wordcount: '882'
+ht-degree: 35%
 ---
 # Envío mediante olas {#send-using-waves}
 
@@ -35,6 +35,12 @@ ht-degree: 36%
 >title="Definición del tamaño de cada ola"
 >abstract="Debe introducir un tamaño para todas las olas que vaya a añadir. Introduzca un valor numérico (número de mensajes para cada ola) o un porcentaje (0-100 %)."
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a dividir un envío de correo electrónico en lotes programando olas del mismo tamaño o siguiendo un calendario, para que pueda equilibrar la carga en lugar de enviar volúmenes altos a la vez.
+
+>[!ENDSHADEBOX]
+
 Para equilibrar la carga, puede dividir los envíos de correo electrónico en varios lotes. Configure el número de lotes y su proporción con respecto a todo el envío, así como el intervalo entre dos olas.
 
 >[!NOTE]
@@ -47,7 +53,7 @@ Para realizar envíos mediante olas, siga los pasos a continuación.
 
 1. Vaya a la sección **[!UICONTROL Envío]**.
 
-1. Seleccione la opción **[!UICONTROL Enviar usando múltiples ondas]**.
+1. Select la opción **[!UICONTROL Enviar usando múltiples ondas]**.
 
 1. Para configurar las olas, se puede:
 

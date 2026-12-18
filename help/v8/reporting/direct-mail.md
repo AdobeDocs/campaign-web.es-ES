@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '710'
-ht-degree: 19%
+source-wordcount: '743'
+ht-degree: 18%
 ---
 # Informe del envío externo {#direct-mail-report}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a leer las métricas de información general de envíos de correo directo, analizar la población de destinatarios inicial e interpretar las estadísticas de envíos para que pueda comprender los mensajes y errores correctos de su envío externo.
+
+>[!ENDSHADEBOX]
 
 El **informe de envío externo** proporciona información y datos completos específicos de su envío externo. Incluye información detallada sobre el rendimiento, la eficacia y los resultados de los envíos individuales, y ofrece una visión general completa.
 
@@ -95,7 +101,7 @@ El gráfico de **[!UICONTROL estadísticas de envío]** proporciona una descripc
 >title="Causas de exclusión de entrega"
 >abstract="El gráfico **Causas de exclusión** ilustra la distribución de mensajes rechazados durante la preparación de la entrega, clasificados por cada regla."
 
-El gráfico **[!UICONTROL Causas de exclusión]** proporciona un desglose de los motivos del rechazo del mensaje durante la preparación de la entrega. Este desglose está organizado por varias reglas, lo que ofrece una vista detallada de los factores que contribuyen a la exclusión de mensajes. Las reglas de exclusión se detallan en la [documentación de Campaign v8 (consola)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=es#email-error-types){_blank}.
+El gráfico **[!UICONTROL Causas de exclusión]** proporciona un desglose de los motivos del rechazo del mensaje durante la preparación de la entrega. Este desglose está organizado por varias reglas, lo que ofrece una vista detallada de los factores que contribuyen a la exclusión de mensajes. Las reglas de exclusión se detallan en la [documentación de Campaign v8 (consola)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#email-error-types){_blank}.
 
 ![Gráfico de causas de exclusión que muestra la distribución de mensajes rechazados por regla.](assets/direct-mail-delivery-exclusions.png){zoomable="yes"}{align="center" zoomable="yes"}
 

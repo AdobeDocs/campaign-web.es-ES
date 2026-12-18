@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '674'
+source-wordcount: '710'
 ht-degree: 2%
 ---
 # Cuentas externas específicas de la campaña {#external-account}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo configurar las cuentas externas de instancia de Rebote de correos (POP3), Enrutamiento y ejecución rellenando sus campos de conexión para que el entorno de Adobe Campaign pueda recibir correo devuelto y comunicarse con sus instancias.
+
+>[!ENDSHADEBOX]
 
 Siga los pasos a continuación para configurar las opciones de la cuenta según el tipo de cuenta externa seleccionada.
 
@@ -40,7 +46,7 @@ Para configurar la cuenta externa **[!UICONTROL Correos rechazados (POP3)]**, re
   * POP3 no seguro (puerto 110 de forma predeterminada).
   * POP3 secure above SSL (puerto 995 de forma predeterminada).
 
-* **[!UICONTROL Función]** - Seleccione **[!UICONTROL Correo electrónico entrante]** para configurar la cuenta para recibir correos electrónicos entrantes o **[!UICONTROL enrutador de SOAP]** para administrar solicitudes de SOAP.
+* **[!UICONTROL Función]** - Select **[!UICONTROL Correo electrónico entrante]** para configurar la cuenta para recibir correos electrónicos entrantes o **[!UICONTROL enrutador SOAP]** para administrar solicitudes de SOAP.
 
 >[!IMPORTANT]
 >
@@ -74,11 +80,11 @@ Para configurar una cuenta externa específica para envíos externos, siga los p
 
 1. Cree una cuenta externa. [Más información](create-external-account.md)
 
-1. Seleccione el tipo **[!UICONTROL Routing]**.
+1. Select el tipo **[!UICONTROL Enrutamiento]**.
 
    ![Captura de pantalla que muestra la selección del tipo de cuenta externa de enrutamiento.](assets/external-account-routing.png){zoomable="yes"}
 
-1. Seleccione el canal deseado y haga clic en **[!UICONTROL Crear]**.
+1. Select el canal deseado y haz clic en **[!UICONTROL Crear]**.
 
 1. En la sección de la cuenta externa **[!UICONTROL Detalles]**, **[!UICONTROL Externo]** está seleccionado de forma predeterminada como **[!UICONTROL Modo de envío]**.
 
@@ -110,6 +116,6 @@ Para configurar la cuenta externa **[!UICONTROL Execution instance]**:
 
 * **[!UICONTROL Método]** - Elija entre servicio Web o acceso de datos federado (FDA).
 
-  Para FDA, seleccione su cuenta de FDA. Tenga en cuenta que la conexión de Campaign a sistemas externos está restringida a usuarios avanzados y solo está disponible desde la consola del cliente. [Más información](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/fda#_blank)
+  Para FDA, seleccione su cuenta de FDA. Tenga en cuenta que la conexión de Campaign a sistemas externos está restringida a usuarios avanzados y solo está disponible desde la consola del cliente. [Más información](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/fda#_blank)
 
 * **[!UICONTROL Crear flujo de trabajo de archivado]**: para cada instancia de ejecución registrada en el Centro de mensajes, independientemente de si tiene una o varias instancias, cree un flujo de trabajo de archivado independiente para cada cuenta externa asociada a la instancia de ejecución.

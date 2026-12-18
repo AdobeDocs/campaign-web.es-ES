@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '466'
+source-wordcount: '502'
 ht-degree: 8%
 ---
 # Envíos externos {#gs-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear una cuenta externa de [!UICONTROL Enrutamiento] dedicada y, a continuación, a crear y enviar una entrega externa para que un proveedor pueda enviar mensajes push, SMS o correo electrónico personalizados de forma masiva desde un archivo de extracción.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign le permite administrar los envíos creados fuera de Campaign para enviar correos electrónicos personalizados, mensajes SMS o notificaciones push (iOS y Android) de forma masiva a través de un sistema externo.
 
@@ -70,7 +76,7 @@ Una vez configurada la cuenta externa específica, cree la entrega externa. Siga
    Siga los mismos pasos que al diseñar el contenido del archivo de extracción generado por [envíos de correo directo](../direct-mail/content-direct-mail.md):
 
    * Defina las propiedades del archivo de extracción. [Más información](../direct-mail/content-direct-mail.md#properties)
-   * Seleccione las columnas que contienen la información que se va a exportar al archivo. [Más información](../direct-mail/content-direct-mail.md#content)
+   * Select muestra las columnas que contienen la información que se va a exportar al archivo. [Más información](../direct-mail/content-direct-mail.md#content)
 
 1. Previsualice el archivo y envíe pruebas<!--not in UI right now - to check-->. [Descubra cómo](../direct-mail/send-direct-mail.md#preview-dm)
 

@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '245'
+source-wordcount: '282'
 ht-degree: 2%
 ---
 # Prueba de representación de correo electrónico {#email-rendering}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a cumplir los requisitos previos para el procesamiento de correo electrónico en [!DNL Adobe Campaign], conecte su cuenta de Litmus y ejecute pruebas que muestren vistas previas en clientes de escritorio, móviles y basados en web, de modo que el mensaje se muestre de forma óptima para los destinatarios.
+
+>[!ENDSHADEBOX]
 
 Antes de enviar el correo electrónico, asegúrese de que el mensaje se muestre de forma óptima para los destinatarios en varios clientes y dispositivos web.
 
@@ -32,13 +38,13 @@ Para lograr esto, usa tu cuenta de **Litmus** en [!DNL Adobe Campaign] para prev
 Para acceder a las funcionalidades de procesamiento de correo electrónico, complete los siguientes requisitos previos:
 
 * Tener una cuenta de Litmus.
-* Seleccionar perfiles o perfiles de prueba. Aprenda en [esta sección](preview-content.md).
+* Perfiles de Select o perfiles de prueba. Aprenda en [esta sección](preview-content.md).
 
 A continuación, siga los pasos a continuación.
 
 1. En la pantalla [Editar contenido](../email/edit-content.md) o en el [Designer de correo electrónico](../email/get-started-email-designer.md), haga clic en el botón **[!UICONTROL Simular contenido]**.
 
-1. Seleccione el botón **[!UICONTROL Procesar correo electrónico]**.
+1. Select presionó el botón **[!UICONTROL Procesar correo electrónico]**.
 
    ![Botón Simular contenido en el editor de correo electrónico](assets/simulate-rendering-button.png){zoomable="yes"}
 

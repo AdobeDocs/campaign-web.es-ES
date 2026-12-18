@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '649'
-ht-degree: 1%
+source-wordcount: '682'
+ht-degree: 3%
 ---
 # Pista de auditoría {#audit-trail}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a usar [!UICONTROL Pista de auditoría] en la interfaz de usuario web de Adobe Campaign para revisar los cambios de entidad registrados y los historiales de modificaciones, de modo que pueda ver quién realizó cada acción y cuándo lo hizo.
+
+>[!ENDSHADEBOX]
 
 En la interfaz de usuario web de Adobe Campaign, la función **[!UICONTROL Pista de auditoría]** proporciona a los usuarios una visibilidad completa de todas las modificaciones realizadas en entidades importantes de su instancia, normalmente aquellas que afectan significativamente al funcionamiento sin problemas de la instancia.
 
@@ -57,7 +63,7 @@ La función **[!UICONTROL Pista de auditoría]** registra constantemente un regi
 
 * **Seguimiento de auditoría de esquemas de Source** le permite supervisar las actividades y las modificaciones recientes realizadas en los esquemas dentro de la consola del cliente de Campaign v8.
 
-  Para obtener información detallada sobre los esquemas, consulte [Documentación de Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/shemas-forms/schemas).
+  Para obtener información detallada sobre los esquemas, consulte [Documentación de Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/shemas-forms/schemas).
 
 * **Registro de auditoría de flujo de trabajo** le permite realizar un seguimiento de las actividades y los cambios recientes realizados en los flujos de trabajo, incluidos sus estados actuales, como:
 
@@ -74,7 +80,7 @@ La función **[!UICONTROL Pista de auditoría]** registra constantemente un regi
 
 * **Seguimiento de auditoría de opciones** le permite supervisar las actividades y las modificaciones recientes realizadas en las opciones de Campaign v8.
 
-  Para obtener más información sobre las opciones, consulte esta [página](https://experienceleague.adobe.com/es/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options).
+  Para obtener más información sobre las opciones, consulte esta [página](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options).
 
 * **Registro de auditoría de envíos** le permite comprobar las actividades y las últimas modificaciones realizadas en los envíos.
 
@@ -86,11 +92,11 @@ La función **[!UICONTROL Pista de auditoría]** registra constantemente un regi
 
 * **Asignación de entregas** le permite supervisar las actividades y las modificaciones recientes realizadas en la asignación de entregas en Campaign v8.
 
-  Para obtener más información sobre la asignación de envíos, consulte esta [página](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/audience/add-profiles/target-mappings).
+  Para obtener más información sobre la asignación de envíos, consulte esta [página](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/add-profiles/target-mappings).
 
 * **Aplicación web** le permite comprobar las modificaciones realizadas en los formularios web en Campaign v8, utilizados para crear páginas con campos de entrada y selección, y que pueden incluir datos de la base de datos.
 
-  Para obtener más información sobre las aplicaciones web, consulte esta [página](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/webapps).
+  Para obtener más información sobre las aplicaciones web, consulte esta [página](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/webapps).
 
 * **Oferta** le permite comprobar las actividades y las últimas modificaciones realizadas en sus ofertas.
 
@@ -112,7 +118,7 @@ Para acceder a la **[!UICONTROL pista de auditoría]** de su instancia:
 
 1. La ventana **[!UICONTROL Pista de auditoría]** se abre con la lista de sus entidades. La interfaz de usuario web de Adobe Campaign audita las acciones de creación, edición y eliminación de flujos de trabajo, opciones, envíos y esquemas.
 
-   Seleccione una de las entidades para obtener más información sobre las últimas modificaciones.
+   Select es una de las entidades para obtener más información sobre las últimas modificaciones.
 
 1. La ventana **[!UICONTROL Entidad de auditoría]** proporciona información detallada sobre la entidad elegida, como:
 

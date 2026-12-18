@@ -10,12 +10,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1243'
+source-wordcount: '1282'
 ht-degree: 0%
 ---
 # Generar casos de uso de contenido {#generative-uc}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a usar Generar contenido para producir variaciones a partir del contenido de campañas existentes, refinar el texto generado mediante mensajes y crear imágenes similares, manteniendo los resultados coherentes con el mensaje, la audiencia y el aspecto y el tema generales.
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
@@ -71,7 +77,7 @@ Ajuste una variación generada por IA en el lugar, el tono, la longitud, la reda
 
    Además, ajusta el **[!UICONTROL tono]** y la **[!UICONTROL estrategia de comunicación]** de tu contenido.
 
-1. Una vez que el contenido esté listo, haga clic en **[!UICONTROL Seleccionar]**.
+1. Una vez que el contenido esté listo, haz clic en **[!UICONTROL Select]**.
 
 ## Generar imagen similar
 
@@ -93,7 +99,7 @@ Cuando una imagen sea casi adecuada, genere opciones adicionales que conserven e
 
 1. Elija **[!UICONTROL Generar similares]** para explorar variaciones de imágenes que se asemejan mucho a la opción actual y que ofrecen diseños alternativos con un tema similar.
 
-1. Haz clic en **[!UICONTROL Seleccionar]** cuando encuentres el contenido apropiado.
+1. Haz clic en **[!UICONTROL Select]** cuando encuentres el contenido apropiado.
 
 ## Cargar una referencia de estilo
 
@@ -117,9 +123,9 @@ Cargue una imagen de referencia para que los nuevos elementos visuales sigan un 
 
 1. Revise las **[!UICONTROL sugerencias de variación]** para localizar el recurso que prefiera.
 
-1. Seleccione **[!UICONTROL Vista previa]** para ver la variación elegida en pantalla completa.
+1. **[!UICONTROL Vista previa]** de Select para ver la variación elegida en pantalla completa.
 
-1. Cuando encuentre el contenido adecuado, haga clic en **[!UICONTROL Seleccionar]**.
+1. Cuando encuentres el contenido adecuado, haz clic en **[!UICONTROL Select]**.
 
 ## Generar contenido en los idiomas compatibles{#languages}
 
@@ -139,7 +145,7 @@ Produzca texto en los idiomas admitidos por IA, combinando el mensaje de solicit
 
 1. Revise las **[!UICONTROL sugerencias de variación]** en el idioma seleccionado.
 
-1. Cuando encuentre el contenido adecuado, haga clic en **[!UICONTROL Seleccionar]**.
+1. Cuando encuentres el contenido adecuado, haz clic en **[!UICONTROL Select]**.
 
 ## Usar contenido de referencia para la generación
 
@@ -163,7 +169,7 @@ Puede dar más contexto a AI agregando **contenido de referencia**, una página 
 
 1. Ajuste la solicitud si es necesario y haga clic en **[!UICONTROL Generar]**.
 
-1. Revise **[!UICONTROL sugerencias de variación]** y haga clic en **[!UICONTROL Seleccionar]** en la variación que desee usar.
+1. Revise **[!UICONTROL sugerencias de variación]** y haga clic en **[!UICONTROL Select]** en la variación que desee usar.
 
 ## Utilice su modelo generativo {#generative-model}
 
@@ -181,7 +187,7 @@ Registre un modelo generativo personalizado y enrute la generación de imágenes
 
 1. En la campaña, haga clic en **[!UICONTROL Editar contenido]**.
 
-1. Seleccione el recurso que desea modificar y abra el menú **[!UICONTROL Generar contenido]**.
+1. Select el recurso que desea modificar y abra el menú **[!UICONTROL Generar contenido]**.
 
 1. Especifique su solicitud en el campo **[!UICONTROL Preguntar]** y ajuste los ajustes restantes según corresponda.
 
@@ -189,7 +195,7 @@ Registre un modelo generativo personalizado y enrute la generación de imágenes
 
 1. Ajuste la solicitud según sea necesario y luego haga clic en **[!UICONTROL Generar]**.
 
-1. Revise las **[!UICONTROL sugerencias de variación]** en el idioma seleccionado y haga clic en **[!UICONTROL Seleccionar]** una vez que se identifique una variación adecuada.
+1. Revise las **[!UICONTROL sugerencias de variación]** en el idioma seleccionado y haga clic en **[!UICONTROL Select]** una vez que se identifique una variación adecuada.
 
 ## Utilice Gemini como modelo generativo para la imagen de superposición de texto
 
@@ -199,7 +205,7 @@ Con **Gemini 2.5** seleccionado como modelo generador, puede producir variantes 
 
 1. Cuando la campaña esté lista, haga clic en **[!UICONTROL Editar contenido]**.
 
-1. Seleccione el recurso que se usará como imagen base y abra **[!UICONTROL Generar contenido]**.
+1. Select el recurso que se usará como imagen base y abrirá **[!UICONTROL Generar contenido]**.
 
 1. Haga clic en **[!UICONTROL Abrir configuración]** para ajustar las opciones de generación de imágenes.
 
@@ -217,7 +223,7 @@ Con **Gemini 2.5** seleccionado como modelo generador, puede producir variantes 
    * **[!UICONTROL Guardar en recursos de AEM]**
    * **[!UICONTROL Eliminar]**
 
-1. Seleccione **[!UICONTROL Crear una superposición de imagen]**. Agregue una superposición desde una dirección URL, cargue un archivo o use **[!UICONTROL Generar superposición de texto con AI]** y describa la superposición en **[!UICONTROL Preguntar]**.
+1. Select **[!UICONTROL Crear una superposición de imagen]**. Agregue una superposición desde una dirección URL, cargue un archivo o use **[!UICONTROL Generar superposición de texto con AI]** y describa la superposición en **[!UICONTROL Preguntar]**.
 
 1. Haga clic en **[!UICONTROL Generar]**.
 

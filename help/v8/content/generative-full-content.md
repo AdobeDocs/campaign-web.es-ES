@@ -16,19 +16,25 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1620'
+source-wordcount: '1660'
 ht-degree: 2%
 ---
 # Generar contenido completo {#generative-full-content}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a generar texto e imágenes para correos electrónicos y páginas de aterrizaje en Adobe Campaign Web, a refinar las variaciones resultantes y a crear títulos, mensajes e imágenes para notificaciones push, a fin de ofrecer experiencias de contenido completas en la marca en todos los canales.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
 >Antes de empezar a usar esta capacidad, lea las [Protecciones y limitaciones](generative-gs.md#generative-guardrails) relacionadas.
 ></br>
 >
->Debe aceptar un [acuerdo de usuario](https://www.adobe.com/es/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html){target="_blank"} antes de usar IA para generar contenido en Adobe Campaign Web. Para obtener más información, póngase en contacto con su representante Adobe.
+>Debe aceptar un [acuerdo de usuario](https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html){target="_blank"} antes de usar IA para generar contenido en Adobe Campaign Web. Para obtener más información, póngase en contacto con su representante Adobe.
 
 Utilice IA en la web de Adobe Campaign para generar experiencias de contenido completas en el correo electrónico, las páginas de aterrizaje y los canales de notificaciones push. La IA le ayuda a optimizar el impacto de sus envíos mediante la creación de contenido completo que resuene en su audiencia.
 
@@ -53,7 +59,7 @@ Antes de empezar a crear contenido con IA, debe configurar la entrega y abrir el
 
 Con Generar contenido abierto, ahora puede configurar los ajustes de generación para crear contenido que coincida con sus objetivos de marca y campaña. Personalice los parámetros de texto e imagen, añada recursos de marca y proporcione indicadores para guiar la IA en la generación de variaciones relevantes para su audiencia.
 
-1. Seleccione su **[!UICONTROL marca]** para asegurarse de que el contenido generado por IA se ajuste a las especificaciones de su marca. [Más información](brands.md) sobre marcas.
+1. Select su **[!UICONTROL marca]** para garantizar que el contenido generado por IA se ajuste a las especificaciones de su marca. [Más información](brands.md) sobre marcas.
 
 1. Ajuste el contenido describiendo lo que desea generar en el campo **[!UICONTROL Preguntar]**.
 
@@ -117,7 +123,7 @@ Después de generar variaciones de contenido, puede ajustar los resultados para 
 
 1. Abra la pestaña **[!UICONTROL Alineación de marca]** para ver cómo se ajusta su contenido a las [directrices de marca](brands.md).
 
-1. Haga clic en **[!UICONTROL Seleccionar]** cuando encuentre el contenido apropiado.
+1. Haga clic en **[!UICONTROL Select]** cuando encuentre el contenido apropiado.
 
 1. Inserte campos de personalización para personalizar el contenido en función de los datos de perfiles. A continuación, haga clic en el botón **[!UICONTROL Simular contenido]** para controlar la renderización y compruebe la configuración de personalización con perfiles de prueba. [Más información](../preview-test/preview-content.md)
 
@@ -147,7 +153,7 @@ Para utilizar IA para generar contenido para notificaciones push, configure prim
 
 Una vez que haya accedido a Generar contenido para las notificaciones push, puede configurar los ajustes de generación para crear contenido móvil atractivo. Defina sus preferencias de texto e imagen, seleccione recursos de marca y utilice mensajes para generar variaciones de notificaciones push que involucren a los usuarios móviles.
 
-1. Seleccione su **[!UICONTROL marca]** para asegurarse de que el contenido generado por IA se ajuste a las especificaciones de su marca. [Más información](brands.md) sobre marcas.
+1. Select su **[!UICONTROL marca]** para garantizar que el contenido generado por IA se ajuste a las especificaciones de su marca. [Más información](brands.md) sobre marcas.
 
 1. Ajuste el contenido describiendo lo que desea generar en el campo **[!UICONTROL Preguntar]**.
 
@@ -207,7 +213,7 @@ Después de revisar las variaciones de notificaciones push generadas, puede puli
 
 1. Abra la pestaña **[!UICONTROL Alineación de marca]** para ver cómo se ajusta su contenido a las [directrices de marca](brands.md).
 
-1. Haga clic en **[!UICONTROL Seleccionar]** cuando encuentre el contenido apropiado.
+1. Haga clic en **[!UICONTROL Select]** cuando encuentre el contenido apropiado.
 
 1. Inserte campos de personalización para personalizar el contenido del correo electrónico en función de los datos del perfil. A continuación, haga clic en el botón **[!UICONTROL Simular contenido]** para controlar la renderización y comprobar la configuración de personalización con perfiles de prueba. [Más información](../preview-test/preview-content.md)
 
@@ -217,4 +223,4 @@ Al definir el contenido, la audiencia y la programación, prepare su envío push
 
 Aprenda a utilizar IA para generar contenido, texto e imágenes completos de correo electrónico.
 
->[!VIDEO](https://video.tv.adobe.com/v/3505096?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/3428984)

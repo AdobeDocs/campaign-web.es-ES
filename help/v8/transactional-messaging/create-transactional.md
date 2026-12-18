@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1334'
+source-wordcount: '1367'
 ht-degree: 18%
 ---
 # Creación de mensajes transaccionales
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear una plantilla de mensaje transaccional, generar un mensaje vinculado a un tipo de evento y agregar ofertas para que los mensajes personalizados se envíen automáticamente cuando se active un evento.
+
+>[!ENDSHADEBOX]
 
 En la mensajería transaccional, un evento déclencheur el envío de un mensaje personalizado. Para habilitar esto, cree una plantilla de mensaje para cada tipo de evento. Estas plantillas contienen toda la información necesaria para personalizar el mensaje transaccional.
 
@@ -77,7 +83,7 @@ La sección **[!UICONTROL Propiedades]** de un mensaje transaccional le ayuda a 
 * La **[!UICONTROL carpeta de ejecución]**, donde se almacena el mensaje después de la ejecución.
 * El **[!UICONTROL código de envío]**, que es un código que ayuda a reconocer el mensaje para la creación de informes, si es necesario.
 * La **[!UICONTROL Descripción]**.
-* La **[!UICONTROL Naturaleza]**, que es la naturaleza de su entrega, como se muestra en la enumeración *deliveryNature*. [Más información sobre las enumeraciones](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/config/configuration/ui-settings#enumerations).
+* La **[!UICONTROL Naturaleza]**, que es la naturaleza de su entrega, como se muestra en la enumeración *deliveryNature*. [Más información sobre las enumeraciones](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/config/configuration/ui-settings#enumerations).
 
 ![Captura de pantalla que muestra la sección de propiedades de una plantilla de mensaje transaccional.](assets/template-properties.png){zoomable="yes"}
 

@@ -17,16 +17,22 @@ feature_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '510'
+source-wordcount: '547'
 ht-degree: 4%
 ---
 # Evaluar el contenido {#brands-score}
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a evaluar el contenido de la campaña en función de las directrices de marca publicadas con [!UICONTROL Alineación de marca] y, a continuación, evalúe la calidad del contenido de forma independiente para poder confirmar que el contenido del correo electrónico se ajusta a la marca antes de que se publique.
+
+>[!ENDSHADEBOX]
+
 >[!AVAILABILITY]
 >
->Debe aceptar el [acuerdo de usuario](https://www.adobe.com/es/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html){target="_blank"} para poder usar Generar contenido. Para obtener más información, póngase en contacto con su representante Adobe.
+>Debe aceptar el [acuerdo de usuario](https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html){target="_blank"} para poder usar Generar contenido. Para obtener más información, póngase en contacto con su representante Adobe.
 
 La función de revisión de contenido proporciona herramientas de evaluación completas para medir cómo se alinean las campañas con las directrices de marca y mantener los estándares de calidad de contenido en todas las comunicaciones:
 
@@ -55,7 +61,7 @@ Una vez [configurada y publicada su marca](brands.md), evalúe la puntuación de
 
    ![](assets/brand-score-3.png)
 
-1. Seleccione cualquier directriz marcada para ver comentarios y sugerencias específicos.
+1. Select utiliza cualquier directriz marcada para ver comentarios y sugerencias específicos.
 
    ![](assets/brand-score-4.png)
 
@@ -91,7 +97,7 @@ Para evaluar la calidad del contenido:
 
    ![](assets/quality-score-4.png)
 
-1. Seleccione cualquier elemento marcado para ver comentarios específicos y sugerencias de acción para mejorar. Las puntuaciones se basan en las siguientes categorías:
+1. Select utiliza cualquier elemento marcado para ver comentarios específicos y sugerencias de acción para mejorar. Las puntuaciones se basan en las siguientes categorías:
 
    * **[!UICONTROL Eficacia de CTA]**: evalúa la eficacia de call-to-action para motivar a los lectores a realizar la acción deseada.
    * **[!UICONTROL Línea de asunto]**: evalúa la claridad, la relevancia y la calidad que llama la atención para fomentar las aperturas de correos electrónicos.

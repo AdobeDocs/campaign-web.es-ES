@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '918'
+source-wordcount: '952'
 ht-degree: 11%
 ---
 # Administrar asignaciones de público destinatario {#target-mappings}
@@ -30,6 +30,12 @@ ht-degree: 11%
 >id="acw_targetmapping_list"
 >title="Asignaciones de destino "
 >abstract="Asignaciones de destino"
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar asignaciones de destino que vinculen canales de comunicación con datos de destinatarios, compruebe asignaciones existentes y cree una nueva asignación para poder establecer como objetivo la población que se adapte a sus necesidades.
+
+>[!ENDSHADEBOX]
 
 ## Acerca de las asignaciones de destino {#about}
 
@@ -76,7 +82,7 @@ Para crear una nueva asignación de destino, acceda al menú **[!UICONTROL Admin
    A continuación, puede hacer lo siguiente:
 
    * Deje vacío el campo **[!UICONTROL Esquema de las aplicaciones de suscriptor existentes]**. Adobe Campaign genera automáticamente el esquema de almacenamiento necesario en función de la plantilla de destinatario. Puede usar **[!UICONTROL Especificar campos adicionales]** para agregar campos personalizados al esquema generado.
-   * Seleccione un esquema de aplicación de suscriptor existente. En este caso, **[!UICONTROL Especifique campos adicionales]** está deshabilitado, ya que el esquema ya existe, y los campos **[!UICONTROL Dimensión de filtrado]** y **[!UICONTROL Dimensión de segmentación]** se rellenan automáticamente en función del esquema seleccionado.
+   * Select utiliza un esquema de aplicación de suscriptor existente. En este caso, **[!UICONTROL Especifique campos adicionales]** está deshabilitado, ya que el esquema ya existe, y los campos **[!UICONTROL Dimensión de filtrado]** y **[!UICONTROL Dimensión de segmentación]** se rellenan automáticamente en función del esquema seleccionado.
 
    Las asignaciones de destino móviles siempre utilizan sus propios esquemas de almacenamiento dedicados, con los registros de exclusión almacenados por separado. La opción **[!UICONTROL Exclusiones]**, descrita en la sección **[!UICONTROL Almacenamiento]** a continuación, no se aplica a las asignaciones de destino móviles.
 
@@ -84,9 +90,9 @@ Para crear una nueva asignación de destino, acceda al menú **[!UICONTROL Admin
    >
    >El sufijo de esquema no puede contener espacios.
 
-1. Seleccione la población objetivo. Puede:
+1. Select la población objetivo. Puede:
 
-   * **[!UICONTROL Usar la dimensión de segmentación directamente]**: seleccione la dimensión a la que se va a destinar directamente desde la lista de dimensiones disponibles.
+   * **[!UICONTROL Usar la dimensión de segmentación directamente]**: Select la dimensión para segmentar directamente desde la lista de dimensiones disponibles.
    * **[!UICONTROL Usar datos vinculados]**: Comience desde una dimensión de segmentación (por ejemplo, suscripciones) y, a continuación, cambie a la dimensión de segmentación que desee segmentar (por ejemplo, destinatarios).
 
    ![Pantalla de propiedades de asignaciones de destino que muestra las opciones de población](assets/target-mappings-properties.png)
@@ -131,7 +137,7 @@ Una vez creada la asignación de destino, aparecen dos secciones adicionales en 
 
     * **[!UICONTROL Almacenar exclusiones y mensajes en la misma tabla]**
     * **[!UICONTROL Almacenar solo mensajes]**: no almacene exclusiones.
-    * **[!UICONTROL Almacenar exclusiones y mensajes en tablas independientes]**: seleccione el esquema que se utilizará para almacenar los registros de exclusión en el campo **[!UICONTROL Esquema de rechazo]**.
+    * **[!UICONTROL Almacenar exclusiones y mensajes en tablas independientes]**: Select el esquema que se utilizará para almacenar los registros de exclusión en el campo **[!UICONTROL Esquema de rechazo]**.
 
   * **[!UICONTROL Registros de seguimiento]**: elige dónde almacenar los registros de seguimiento y el origen de tráfico predeterminado.
   * **[!UICONTROL Campos adicionales]**: especifique una lista de campos adicionales para almacenar en los registros de envío. Estos campos pueden almacenar permanentemente información sobre miembros individuales del destino (por ejemplo, `recipient/@firstName`) o almacenar datos adicionales calculados durante el flujo de trabajo (por ejemplo, `[targetData/@offeCode]`).

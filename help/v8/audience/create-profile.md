@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '601'
-ht-degree: 45%
+source-wordcount: '639'
+ht-degree: 43%
 ---
 # Creación de un perfil {#profiles}
 
@@ -52,6 +52,12 @@ ht-degree: 45%
 >title="Otros"
 >abstract="Esta sección proporciona atributos integrados adicionales. Para modificar cualquier información, realice los cambios directamente en el campo correspondiente y haga clic en el botón **Guardar**, situado en la esquina superior derecha de la pantalla."
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo agregar un perfil en la web de Campaign al escribir detalles básicos, información de contacto y dirección postal y, a continuación, guardar el registro para que el perfil se almacene en la base de datos y esté disponible para ediciones posteriores.
+
+>[!ENDSHADEBOX]
+
 Para crear un perfil, siga estos pasos:
 
 1. Vaya a **[!UICONTROL Administración de clientes]** > **[!UICONTROL Perfiles]** y haga clic en el botón **[!UICONTROL Crear perfil]** en la esquina superior derecha de la pantalla.
@@ -66,8 +72,8 @@ Para crear un perfil, siga estos pasos:
    | **Información de contacto** | La información de contacto del perfil, como la dirección de correo electrónico o el número de teléfono. |
    | **Dirección** | La dirección postal del perfil. Esta sección también proporciona una evaluación de la calidad de la dirección. La dirección de un perfil se considera válida si se especifican los campos &quot;Apellidos&quot;, &quot;Ciudad&quot; y &quot;Código postal&quot;. |
    | **Detalles de la cuenta** | Información sobre la cuenta del perfil, como su estado o número de cuenta. |
-   | **Ya no se puede contactar** | Las preferencias de contacto del perfil. Cuando se selecciona cualquiera de estas opciones, el perfil se encuentra en la lista de bloqueados de la.<br/>Por ejemplo, si el destinatario hace clic en un vínculo para darse de baja de un boletín, esta información se agrega a los datos de contacto. Este destinatario ya no está dirigido a los canales seleccionados. Obtenga más información acerca de la administración de cuarentena en [Documentación de Adobe Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/quarantines.html?lang=es){target="_blank"} |
-   | **Campos personalizados** | Si se han configurado campos personalizados, estos se muestran en esta sección. Los campos personalizados son atributos adicionales agregados al esquema **[!UICONTROL Profiles]** a través de la consola Adobe Campaign. Obtenga más información en la [documentación de Adobe Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/developer/shemas-forms/extend-schema.html?lang=es){target="_blank"} |
+   | **Ya no se puede contactar** | Las preferencias de contacto del perfil. Cuando se selecciona cualquiera de estas opciones, el perfil se encuentra en la lista de bloqueados de la.<br/>Por ejemplo, si el destinatario hace clic en un vínculo para darse de baja de un boletín, esta información se agrega a los datos de contacto. Este destinatario ya no está dirigido a los canales seleccionados. Obtenga más información acerca de la administración de cuarentena en [Documentación de Adobe Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/quarantines.html){target="_blank"} |
+   | **Campos personalizados** | Si se han configurado campos personalizados, estos se muestran en esta sección. Los campos personalizados son atributos adicionales agregados al esquema **[!UICONTROL Profiles]** a través de la consola Adobe Campaign. Obtenga más información en la [documentación de Adobe Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/developer/shemas-forms/extend-schema.html){target="_blank"} |
    | **Otros** | Atributos integrados adicionales. |
 
 1. Una vez configurado el perfil, haga clic en **[!UICONTROL Crear]** para guardarlo en la base de datos.

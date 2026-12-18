@@ -8,10 +8,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '423'
-ht-degree: 13%
+source-wordcount: '460'
+ht-degree: 11%
 ---
 # Controlar las acciones sobre los datos {#action-data}
 
@@ -19,6 +19,12 @@ ht-degree: 13%
 >id="acw_schema_action_data"
 >title="Datos de acciones"
 >abstract="Configure las acciones disponibles para las pantallas de detalles y listas del esquema. Habilite **[!UICONTROL Solo lectura]** para establecer la pantalla de detalles como de solo lectura y quitar acciones de la lista. Habilite **[!UICONTROL No permitir eliminación]** para quitar la acción de eliminación de las pantallas de detalles y lista."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a restringir acciones en registros de esquema personalizados habilitando [!UICONTROL Solo lectura], no permitiendo la eliminación o duplicación y comprobando el resultado en pantallas de lista y detalle, para que pueda controlar qué usuarios pueden cambiar.
+
+>[!ENDSHADEBOX]
 
 La sección **[!UICONTROL Datos de acción]** le permite restringir las acciones disponibles en los registros de un esquema personalizado, independientemente de las [reglas de seguridad](../get-started/work-with-folders.md) configuradas en carpetas individuales. Esta restricción se aplica al nivel de esquema, en todas las carpetas, para cada usuario, incluidos los administradores.
 
@@ -32,13 +38,13 @@ Para configurar los datos de acción, siga los pasos a continuación:
 
 1. Vaya al menú **[!UICONTROL Esquemas]** y busque esquemas editables mediante los filtros.
 
-1. Seleccione el nombre del esquema en la lista para abrirlo y haga clic en el botón **[!UICONTROL Screen edition]** de la vista de detalles del esquema para acceder a la definición de pantalla.
+1. Select el nombre del esquema en la lista para abrirlo y haga clic en el botón **[!UICONTROL Edición de pantalla]** de la vista de detalles del esquema para acceder a la definición de pantalla.
 
 1. Desplácese hacia abajo hasta la sección **[!UICONTROL Datos de acción]**, en la parte inferior de la definición de pantalla.
 
    ![Sección de datos de acción en la definición de pantalla](assets/schemas-action-data1.png)
 
-1. Seleccione una o varias de las opciones disponibles:
+1. Select cuenta con una o más de las opciones disponibles:
 
    * **[!UICONTROL Solo lectura]**: La pantalla de detalles se convierte en de solo lectura para todos los usuarios. No hay ninguna acción de creación, duplicado, actualización o eliminación disponible en la lista, y las acciones de eliminación y duplicado están ocultas en la pantalla de detalles. Seleccionar esta opción es similar a configurar una vista: los usuarios aún pueden abrir registros y reutilizarlos, por ejemplo al segmentar una entrega, pero no pueden modificarlos.
 

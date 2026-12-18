@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '545'
-ht-degree: 23%
+source-wordcount: '579'
+ht-degree: 22%
 ---
 # Informes de campaña para el canal push {#campaign-reports-push-channel}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a analizar el rendimiento de las campañas push mediante métricas de resumen de envíos, estadísticas de audiencia de destinatario inicial y estadísticas de ejecución, para que pueda ver mensajes correctos, errores y nuevas cuarentenas de un vistazo.
+
+>[!ENDSHADEBOX]
 
 Cada informe de campaña se divide en diferentes widgets que detallan el éxito y los errores de la campaña. A continuación se describen los informes y las métricas del canal push. Obtenga información sobre cómo acceder a los informes de campaña en [esta página](campaign-reports.md).
 
@@ -88,7 +94,7 @@ La tabla **[!UICONTROL Estadísticas de ejecución]** detalla el éxito de su en
 
 * **[!UICONTROL Nuevas cuarentenas]**: Número total de direcciones en cuarentena después de un envío fallido (registro no válido, rechazo de mensaje o error de carga útil, por ejemplo) en relación con el número de mensajes que se van a enviar.
 
-  Los tipos de error de notificaciones push se enumeran en [Adobe Campaign v8 (consola de cliente)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=es#push-error-types){target="_blank"}.
+  Los tipos de error de notificaciones push se enumeran en [Adobe Campaign v8 (consola de cliente)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#push-error-types){target="_blank"}.
 
 +++
 

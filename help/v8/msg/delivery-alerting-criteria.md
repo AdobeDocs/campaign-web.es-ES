@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '718'
-ht-degree: 24%
+source-wordcount: '752'
+ht-degree: 23%
 ---
 # Criterios de alertas de envío {#delivery-alerting-criteria}
 
@@ -25,6 +25,12 @@ ht-degree: 24%
 >id="acw_delivery_alerting_criteria"
 >title="Panel de control de criterios de alertas de envío"
 >abstract="La interfaz de usuario web de Campaign proporciona criterios de alertas predefinidos (envíos con bajo rendimiento, envíos cuya preparación ha fallado...) que puede añadir a su panel de control. También puede crear sus propios criterios para adaptarlos a sus necesidades."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar los criterios de alerta predefinidos y a crear sus propios criterios para que los paneles de alerta de entrega puedan marcar problemas como entregas con bajo rendimiento o preparación fallida.
+
+>[!ENDSHADEBOX]
 
 La interfaz de usuario web de Campaign proporciona criterios de alerta predefinidos, como envíos con bajo rendimiento o envíos cuya preparación ha fallado, que puede añadir al panel. También puede crear sus propios criterios para adaptarlos a sus necesidades.
 

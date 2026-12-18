@@ -14,9 +14,9 @@ product_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1018'
+source-wordcount: '1053'
 ht-degree: 15%
 ---
 # Crear públicos {#create-audiences}
@@ -25,6 +25,12 @@ ht-degree: 15%
 >id="acw_audiences_list"
 >title="Públicos"
 >abstract="Desde esta pantalla, puede acceder a la lista de todos los públicos que se pueden segmentar en flujos de trabajo o envíos independientes. Haga clic en **Crear** para crear un nuevo público en un lienzo visual.<br/><br/>Además de empezar desde cero para crear un público sencillo, también puede aprovechar las actividades del flujo de trabajo para detallar su público. Por ejemplo, puede combinar varios públicos en uno solo, enriquecerlo con atributos externos o dividirlo en varios públicos en función de las reglas que elija."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear audiencias en el lienzo visual, revisar permisos para grupos de operadores personalizados y crear su primera audiencia con actividades de flujo de trabajo para que pueda segmentar perfiles en flujos de trabajo o envíos.
+
+>[!ENDSHADEBOX]
 
 <!--
 [!CONTEXTUALHELP]
@@ -118,4 +124,4 @@ Si prefiere no reemplazar los resultados de audiencia existentes, configure las 
 
 Aprenda a crear y administrar públicos, a seleccionar públicos para un envío y definir grupos de control.
 
->[!VIDEO](https://video.tv.adobe.com/v/3453205?captions=spa&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3425861?quality=12)

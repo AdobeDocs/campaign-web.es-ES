@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '185'
-ht-degree: 3%
+source-wordcount: '220'
+ht-degree: 2%
 ---
 # Añadir listas de colección {#collection-lists}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a agregar vínculos de colección a la definición de pantalla del esquema Destinatarios y seleccione listas personalizadas relacionadas, como compras, de modo que los datos relacionados aparezcan en una pestaña dedicada de pantallas de perfil.
+
+>[!ENDSHADEBOX]
 
 La sección **Lista de listas personalizadas** le permite definir vínculos de colección, como compras. A continuación, los datos relacionados se muestran en pantallas de perfil a través de una pestaña dedicada.
 
@@ -28,13 +34,13 @@ Para añadir listas de colecciones:
 
 1. Vaya al menú **[!UICONTROL Esquemas]** y busque esquemas editables mediante los filtros.
 
-1. Seleccione el nombre del esquema en la lista para abrirlo y haga clic en el botón **[!UICONTROL Screen edition]** de la vista de detalles del esquema para acceder a la definición de pantalla.
+1. Select el nombre del esquema en la lista para abrirlo y haga clic en el botón **[!UICONTROL Edición de pantalla]** de la vista de detalles del esquema para acceder a la definición de pantalla.
 
-1. Haga clic en el icono de los tres puntos y elija **[!UICONTROL Seleccionar listas personalizadas]**.
+1. Haga clic en el icono de los tres puntos y seleccione **[!UICONTROL listas personalizadas de Select]**.
 
    ![Creación de listas de colección](assets/schemas-collection1.png)
 
-1. Seleccione una de las listas personalizadas disponibles, por ejemplo, compras, luego haga clic en **[!UICONTROL Confirmar]**.
+1. Select es una de las listas personalizadas disponibles, por ejemplo, compras, luego haz clic en **[!UICONTROL Confirmar]**.
 
    ![Creación de listas de colección](assets/schemas-collection2.png)
 

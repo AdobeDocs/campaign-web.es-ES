@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '382'
-ht-degree: 37%
+source-wordcount: '416'
+ht-degree: 34%
 ---
 # Prueba {#test}
 
@@ -30,6 +30,12 @@ ht-degree: 37%
 >id="acw_orchestration_test_conditions"
 >title="Condiciones"
 >abstract="La actividad **Prueba** puede tener varias transiciones de salida. Durante la ejecución del flujo de trabajo, cada condición se prueba secuencialmente hasta que se cumpla una de ellas. Si no se cumple ninguna de las condiciones, el flujo de trabajo continúa en la ruta de la **[!UICONTROL condición predeterminada]**. Si no se activa ninguna condición predeterminada, el flujo de trabajo se detiene en este punto."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar transiciones de flujo de trabajo condicionales con la actividad Prueba, definir expresiones mediante variables o funciones de evento y seguir un ejemplo de ramificación basado en el número de perfiles de destino.
+
+>[!ENDSHADEBOX]
 
 La actividad **Prueba** es una actividad de **Control de flujo**. Permite habilitar transiciones en función de condiciones especificadas.
 

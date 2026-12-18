@@ -14,10 +14,10 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5a231f1dc49379d1be5d36e1732660111f851649
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 26%
+source-wordcount: '358'
+ht-degree: 23%
 ---
 # Añadir metadatos al contenido del correo electrónico {#email-metadata}
 
@@ -25,6 +25,12 @@ ht-degree: 26%
 >id="ac_edition_preheader"
 >title="Definir un preencabezado"
 >abstract="Un preencabezado es un breve texto de resumen que sigue a la línea del asunto cuando se visualiza un correo electrónico desde su cliente de correo electrónico. En muchos casos, proporciona un breve resumen del correo electrónico y suele contener una frase."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar [!UICONTROL Preheader], [!UICONTROL Título del documento] y [!UICONTROL Idioma del documento] en la configuración del cuerpo de Designer de correo electrónico, mejorando la legibilidad y accesibilidad del correo electrónico y especificando el idioma utilizado por los lectores de pantalla.
+
+>[!ENDSHADEBOX]
 
 Al diseñar los correos electrónicos, para mejorar la legibilidad y la accesibilidad, puede definir metaatributos adicionales para el contenido. El [!DNL Journey Optimizer] [Designer de correo electrónico](get-started-email-designer.md) le permite especificar los siguientes elementos:
 

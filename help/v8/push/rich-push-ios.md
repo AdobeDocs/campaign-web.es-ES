@@ -11,16 +11,22 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1653'
+source-wordcount: '1685'
 ht-degree: 5%
 ---
 # Diseño de un envío push enriquecido para iOS {#rich-push}
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a elegir una plantilla push enriquecida para iOS y a configurar el sonido, el distintivo, el color y las opciones avanzadas para que pueda enviar notificaciones con imágenes, botones y formato enriquecido.
+
+>[!ENDSHADEBOX]
+
 >[!IMPORTANT]
 >
->Antes de diseñar una notificación push enriquecida, debe configurar el conector V2. Consulte [esta página](https://experienceleague.adobe.com/es/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application) para ver el procedimiento detallado.
+>Antes de diseñar una notificación push enriquecida, debe configurar el conector V2. Consulte [esta página](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application) para ver el procedimiento detallado.
 
 ## Definición del contenido de la notificación {#push-message}
 

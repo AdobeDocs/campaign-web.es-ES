@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '418'
-ht-degree: 26%
+source-wordcount: '453'
+ht-degree: 24%
 ---
 # Introducción a los públicos {#monitor-manage}
 
@@ -38,6 +38,12 @@ ht-degree: 26%
 >title="Error de público"
 >abstract="Los datos de público no están disponibles. Espere al final de la ejecución del flujo de trabajo."
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a examinar las audiencias disponibles y sus orígenes en la web de Campaign, a inspeccionar las propiedades de las audiencias y los recuentos de perfiles, y a personalizar la vista de datos para que pueda examinar quién pertenece a cada audiencia.
+
+>[!ENDSHADEBOX]
+
 La audiencia es el destinatario principal del envío: los perfiles que reciben los mensajes. Se puede acceder a la lista de audiencias disponibles para usar en Campaign Web desde el menú **[!UICONTROL Audiencias]**.
 
 ![Captura de pantalla que muestra la lista de audiencias disponibles en Campaign Web.](assets/audiences-list.png){zoomable="yes"}
@@ -46,7 +52,7 @@ Las audiencias pueden proceder de varias fuentes. La columna **[!UICONTROL Orige
 
 * **[!UICONTROL Adobe Campaign]**: estas audiencias se han creado en la [interfaz de usuario web de Adobe Campaign](create-audience.md) o en la [consola de cliente de Adobe Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/create-audiences/create-audiences.html?lang=es){target="_blank"}.
 
-* **[!UICONTROL Adobe Experience Platform:]** Estas audiencias se han creado en Adobe Experience Platform y se integran en el sitio web de Campaign mediante la integración de orígenes y destinos de Adobe. Aprenda a configurar esta integración en la [documentación de Campaign v8 (consola de cliente)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aep/ac-aep.html?lang=es){target="_blank"}.
+* **[!UICONTROL Adobe Experience Platform:]** Estas audiencias se han creado en Adobe Experience Platform y se integran en el sitio web de Campaign mediante la integración de orígenes y destinos de Adobe. Aprenda a configurar esta integración en la [documentación de Campaign v8 (consola de cliente)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aep/ac-aep.html){target="_blank"}.
 
   ➡️ [Descubra esta función en vídeo](#video)
 
@@ -66,4 +72,4 @@ Obtenga información sobre cómo crear un destino para utilizar una audiencia de
 
 >[!VIDEO](https://video.tv.adobe.com/v/3427635?quality=12)
 
-Encontrará información detallada sobre cómo configurar la integración de orígenes y destinos de Adobe en la [documentación de Campaign v8 (consola de cliente)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aep/ac-aep.html?lang=es){target="_blank"}.
+Encontrará información detallada sobre cómo configurar la integración de orígenes y destinos de Adobe en la [documentación de Campaign v8 (consola de cliente)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aep/ac-aep.html){target="_blank"}.

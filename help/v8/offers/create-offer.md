@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1057'
+source-wordcount: '1094'
 ht-degree: 3%
 ---
 # Crear y publicar una oferta {#create-offer}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo acceder al catálogo de ofertas, crear una oferta con su idoneidad y contenido, previsualizarla, aprobarla e implementarla, y utilizarla en una entrega para que pueda presentar propuestas relevantes a los destinatarios.
+
+>[!ENDSHADEBOX]
 
 Una **oferta** es una propuesta individual con su propio período de elegibilidad, filtro de destinatario, peso y contenido. Las ofertas se organizan en el catálogo de ofertas a través de **categorías** y se presentan a los destinatarios a través de **espacio de ofertas**.
 
@@ -41,7 +47,7 @@ Para crear una oferta nueva:
 
 1. En la lista de ofertas, haga clic en **[!UICONTROL Crear oferta]**.
 
-1. Seleccione la **[!UICONTROL plantilla]** desde la que crear la oferta (por ejemplo, una oferta en blanco o una plantilla de oferta anónima).
+1. Select cambió la **[!UICONTROL Plantilla]** desde la que se creará la oferta (por ejemplo, una oferta en blanco o una plantilla de oferta anónima).
 
    ![Captura de pantalla que muestra la creación de la oferta.](assets/offers-offer-1.png){zoomable="yes"}
 
@@ -67,13 +73,13 @@ Esta sección le permite controlar cuándo y a quién se puede presentar la ofer
   >
   >Se tienen en cuenta las intersecciones del periodo de elegibilidad con la categoría principal: incluso si el propio calendario de la oferta es más amplio, la oferta solo se presenta mientras que su categoría principal también es elegible.
 
-* **[!UICONTROL Filtros en el destino]** — Haga clic en **[!UICONTROL Crear filtro]** para abrir el generador de reglas y restringir la oferta a una audiencia específica. Deje el filtro vacío para que la oferta sea apta para toda la audiencia del entorno. Para reutilizar un **filtro predefinido** declarado a nivel de plataforma, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-predefined-filters.html?lang=es){target="_blank"}. Los filtros predefinidos se crean desde la consola del cliente.
+* **[!UICONTROL Filtros en el destino]** — Haga clic en **[!UICONTROL Crear filtro]** para abrir el generador de reglas y restringir la oferta a una audiencia específica. Deje el filtro vacío para que la oferta sea apta para toda la audiencia del entorno. Para reutilizar un **filtro predefinido** declarado a nivel de plataforma, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-predefined-filters.html){target="_blank"}. Los filtros predefinidos se crean desde la consola del cliente.
 
 * **[!UICONTROL Administración de la ponderación de la oferta]** — Haga clic en **[!UICONTROL Mostrar ponderación de la oferta]** y luego en **[!UICONTROL Agregar ponderación]** para influir en la prioridad de la oferta cuando varias ofertas sean elegibles al mismo tiempo. Cada ponderación tiene una fecha de inicio, una fecha de finalización y un filtro opcional.
 
 >[!NOTE]
 >
->El motor de oferta clasifica las ofertas aptas por peso descendente y devuelve primero las propuestas con peso más alto. La lógica de selección (denominada **arbitraje**) también tiene en cuenta las reglas de elegibilidad y las ponderaciones configuradas en la categoría principal y en el entorno. Obtenga más información acerca del principio de arbitraje en la [Documentación de Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-best-practices.html?lang=es){target="_blank"}.
+>El motor de oferta clasifica las ofertas aptas por peso descendente y devuelve primero las propuestas con peso más alto. La lógica de selección (denominada **arbitraje**) también tiene en cuenta las reglas de elegibilidad y las ponderaciones configuradas en la categoría principal y en el entorno. Obtenga más información acerca del principio de arbitraje en la [Documentación de Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-best-practices.html){target="_blank"}.
 
 ### Definición del contenido {#content}
 
@@ -97,7 +103,7 @@ Puede obtener una vista previa de la oferta antes de enviarla.
 
    ![Captura de pantalla que muestra la vista previa de la oferta.](assets/offers-offer-3.png){zoomable="yes"}
 
-1. Seleccione un perfil de destino y, si procede, el espacio de oferta en el que se debe ejecutar la vista previa.
+1. Select proporciona un perfil de destino y, si corresponde, el espacio de oferta en el que se debe ejecutar la vista previa.
 
    La función de renderización definida en el espacio de oferta se aplica al contenido de la oferta y se muestra la representación resultante.
 
@@ -143,5 +149,5 @@ Una vez que una oferta está activa, la modificación de cualquier configuració
 
 Cuando la oferta está activa, se puede seleccionar desde cualquier entrega orientado al espacio de oferta coincidente. Aprenda a configurar ofertas en una entrega de [Agregar ofertas a sus mensajes](../msg/offers.md).
 
-Para obtener la integración de la entrega saliente completa, incluido cómo se crea la llamada al motor y cómo se aplica el seguimiento a los vínculos de oferta, consulte las [ofertas de documentación de Campaign v8 en las entregas salientes](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-send-offers.html?lang=es){target="_blank"}.
+Para obtener la integración de la entrega saliente completa, incluido cómo se crea la llamada al motor y cómo se aplica el seguimiento a los vínculos de oferta, consulte las [ofertas de documentación de Campaign v8 en las entregas salientes](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-send-offers.html){target="_blank"}.
 

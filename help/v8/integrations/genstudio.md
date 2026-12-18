@@ -27,9 +27,9 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '562'
+source-wordcount: '596'
 ht-degree: 7%
 ---
 # Trabajo con GenStudio for Performance Marketing {#genstudio}
@@ -39,9 +39,15 @@ ht-degree: 7%
 >title="Uso de una plantilla creada con GenStudio"
 >abstract="Gracias a la integración perfecta con Adobe GenStudio for Performance Marketing, puede importar fácilmente una plantilla de GenStudio mejorada con la tecnología de IA de Adobe."
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar la integración con [!DNL GenStudio for Performance Marketing], exportar una plantilla de HTML de [!DNL Adobe Campaign] e importar las variaciones de correo electrónico generadas en una entrega para que los especialistas en marketing técnico y de rendimiento puedan colaborar en los correos electrónicos de marca.
+
+>[!ENDSHADEBOX]
+
 ## Introducción a GenStudio {#gs-genstudio}
 
-[Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/es/docs/genstudio-for-performance-marketing/user-guide/home){target="_blank"} es una aplicación generativa con prioridad de IA que permite a los equipos de marketing crear sus propios anuncios y correos electrónicos para impulsar campañas de marketing personalizadas e impactantes que se ajusten a los estándares de su marca y a las políticas de su empresa. Al aprovechar la tecnología de Adobe AI, proporciona un conjunto completo de herramientas que simplifican las complejidades de la creación y administración de contenido para que los creativos puedan centrarse en la innovación.
+[Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/home){target="_blank"} es una aplicación generativa con prioridad de IA que permite a los equipos de marketing crear sus propios anuncios y correos electrónicos para impulsar campañas de marketing personalizadas e impactantes que se ajusten a los estándares de su marca y a las políticas de su empresa. Al aprovechar la tecnología de Adobe AI, proporciona un conjunto completo de herramientas que simplifican las complejidades de la creación y administración de contenido para que los creativos puedan centrarse en la innovación.
 
 >[!AVAILABILITY]
 >
@@ -51,7 +57,7 @@ Para mejorar la eficacia del marketing y mantener la coherencia de la marca, pue
 
 >[!INFO]
 >
->Para ir más lejos, mira esta [descripción general](https://business.adobe.com/es/products/genstudio-for-performance-marketing.html#watch-overview){target="_blank"} y una [demostración](https://business.adobe.com/es/products/genstudio-for-performance-marketing.html#demo){target="_blank"} de [!DNL Adobe GenStudio for Performance Marketing].
+>Para ir más lejos, mira esta [descripción general](https://business.adobe.com/products/genstudio-for-performance-marketing.html#watch-overview){target="_blank"} y una [demostración](https://business.adobe.com/products/genstudio-for-performance-marketing.html#demo){target="_blank"} de [!DNL Adobe GenStudio for Performance Marketing].
 
 ## Uso de las funcionalidades de GenStudio en Adobe Campaign {#use-genstudio}
 
@@ -75,13 +81,13 @@ Primero, puede exportar una plantilla de HTML [!DNL Adobe Campaign] que incluya 
 
    >[!NOTE]
    >
-   >Aprenda a cargar una plantilla de HTML en [!DNL GenStudio] en la sección [Guía del usuario de Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/es/docs/genstudio-for-performance-marketing/user-guide/content/templates/use-templates#templates-from-ajo-and-marketo){target="_blank"} dedicada.<!--GenStudio doc to be updated with Campaign-->
+   >Aprenda a cargar una plantilla de HTML en [!DNL GenStudio] en la sección [Guía del usuario de Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/content/templates/use-templates#templates-from-ajo-and-marketo){target="_blank"} dedicada.<!--GenStudio doc to be updated with Campaign-->
 
 1. En GenStudio, utilice esta plantilla para crear varias variaciones de correo electrónico con peticiones de datos de IA y guardarlas.
 
    >[!NOTE]
    >
-   >Aprenda a crear experiencias de correo electrónico en la [sección](https://experienceleague.adobe.com/es/docs/genstudio-for-performance-marketing/user-guide/create/create-email-experience){target="_blank"} de GenStudio.
+   >Aprenda a crear experiencias de correo electrónico en la [sección](https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/create/create-email-experience){target="_blank"} de GenStudio.
 
 ### Aprovechamiento de las experiencias de GenStudio en Adobe Campaign {#leverage-genstudio-experiences}
 
@@ -99,11 +105,11 @@ Para aprovechar las [!DNL GenStudio] variaciones de correo electrónico que acab
 
    <!--![](assets/genstudio-filter-experiences.png){zoomable="yes"}-->
 
-1. Seleccione una experiencia y haga clic en **[!UICONTROL Usar]**.
+1. Select una experiencia y haz clic en **[!UICONTROL Usar]**.
 
    ![](assets/genstudio-use-experience.png){zoomable="yes"}
 
-1. Seleccione la carpeta donde desea importar la experiencia de GenStudio.
+1. Select la carpeta donde desea importar la experiencia de GenStudio.
 
    ![](assets/genstudio-choose-destination.png){zoomable="yes"}
 
@@ -125,6 +131,6 @@ Para aprovechar las [!DNL GenStudio] variaciones de correo electrónico que acab
 
 Discover the process of exporting an email template from Adobe Campaign to GenStudio for Performance Marketing, crafting brand-compliant emails using the template in GenStudio, and importing them seamlessly back into Adobe Campaign.
 
->[!VIDEO](https://video.tv.adobe.com/v/3456052/?captions=spa&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3456038/?quality=12)
 TO REPLACE WITH CAMPAIGN VIDEO WHEN/IF RELEASED
 -->

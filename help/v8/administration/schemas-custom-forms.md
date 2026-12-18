@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '442'
+source-wordcount: '477'
 ht-degree: 2%
 ---
 # Trabajar con formularios personalizados {#custom-forms}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear y publicar esquemas personalizados, configurar su definición de pantalla y agregar entradas de navegación para que pueda crear, editar y examinar registros en esquemas personalizados desde la interfaz de usuario web.
+
+>[!ENDSHADEBOX]
 
 Los formularios personalizados son interfaces de entrada de datos que permiten administrar registros en esquemas personalizados directamente desde la interfaz de usuario web. Cada formulario personalizado corresponde a un esquema personalizado específico y proporciona una vista de lista para examinar los registros y una vista de detalles para crear, editar y eliminar registros.
 

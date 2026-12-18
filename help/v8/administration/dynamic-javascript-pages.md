@@ -14,10 +14,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '392'
-ht-degree: 29%
+source-wordcount: '431'
+ht-degree: 26%
 ---
 # Trabajar con páginas dinámicas de JavaScript {#dynamic-javascript-pages}
 
@@ -30,6 +30,12 @@ ht-degree: 29%
 >id="acw_dynamic_javascript_pages_create"
 >title="Crear una página de dinámica de JavaScript"
 >abstract="Defina un espacio de nombres, un nombre y una etiqueta para su página dinámica de JavaScript y, a continuación, escriba su contenido con el código JavaScript. Una vez creados, el espacio de nombres y el nombre no se pueden modificar."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar páginas dinámicas de JavaScript para generar contenido del lado del servidor, administrar páginas existentes de la lista y crear una página con su identidad y contenido de JavaScript para poder generar API o exportaciones personalizadas.
+
+>[!ENDSHADEBOX]
 
 ## Acerca de las páginas dinámicas de JavaScript {#about}
 

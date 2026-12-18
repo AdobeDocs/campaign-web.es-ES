@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '951'
-ht-degree: 17%
+source-wordcount: '987'
+ht-degree: 16%
 ---
 # Extracción de archivos {#extract-file}
 
@@ -27,6 +27,12 @@ ht-degree: 17%
 >id="acw_orchestration_extractfile"
 >title="Extracción de archivos"
 >abstract="La actividad **Extraer archivo** permite exportar datos desde Adobe Campaign en forma de archivo externo. A continuación, los datos se pueden exportar a una ubicación de servidor como SFTP, el almacenamiento en la nube o el servidor de campaña mediante una actividad Transferir archivo."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo definir los datos y las propiedades de un archivo extraído, configurar su formato de salida y agregar una fase de procesamiento opcional, como compresión o cifrado, para que pueda exportar perfiles de destino.
+
+>[!ENDSHADEBOX]
 
 La actividad **Extraer archivo** es una actividad **Administración de datos**. Utilice esta actividad para exportar datos desde Adobe Campaign en forma de archivo externo. A continuación, los datos se pueden exportar a una ubicación de servidor como SFTP, el almacenamiento en la nube o el servidor de campaña mediante una actividad Transferir archivo.
 

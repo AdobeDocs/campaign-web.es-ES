@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '573'
+source-wordcount: '606'
 ht-degree: 1%
 ---
 # Previsualización y envío de una entrega de correo directo {#send-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo obtener una vista previa del archivo de extracción con perfiles de prueba, enviar pruebas y realizar la entrega de correo postal para que pueda comprobar la personalización antes de generar el archivo para su proveedor.
+
+>[!ENDSHADEBOX]
 
 Una vez configurado el archivo de extracción para la entrega de correo postal, utilice perfiles de prueba para previsualizarlo. Si se incluye contenido personalizado, examine cómo aparece este contenido en las columnas mediante los datos del perfil de prueba. Esto garantiza que el contenido del archivo se represente correctamente y que los elementos personalizados se incorporen correctamente.
 

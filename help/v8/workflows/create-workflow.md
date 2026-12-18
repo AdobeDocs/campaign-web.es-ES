@@ -14,9 +14,9 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '806'
+source-wordcount: '842'
 ht-degree: 18%
 ---
 # Creación del flujo de trabajo {#create-first-workflow}
@@ -25,6 +25,12 @@ ht-degree: 18%
 >id="acw_campaign_creation_workflow"
 >title="Lista de flujos de trabajo de la campaña"
 >abstract="La pestaña **Flujos de trabajo** enumera todos los flujos de trabajo vinculados a la campaña actual. Haga clic en el nombre de un flujo de trabajo para editarlo. Utilice el botón **Crear flujo de trabajo** para añadir un nuevo flujo de trabajo para esta campaña."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo crear un flujo de trabajo independiente o un flujo de trabajo de campaña seleccionando una plantilla y definiendo propiedades generales; a continuación, trabaje con plantillas de flujo de trabajo para reutilizar la configuración y las actividades preconfiguradas en nuevos flujos de trabajo.
+
+>[!ENDSHADEBOX]
 
 Puede crear flujos de trabajo independientes o flujos de trabajo dentro de una campaña. El primer paso es seleccionar una plantilla y definir sus propiedades generales. A continuación, configure las opciones adicionales que sean necesarias.
 
@@ -78,7 +84,7 @@ Para crear una plantilla de flujo de trabajo a partir de un flujo de trabajo exi
 1. En la ventana emergente, confirme la creación de la plantilla.
 1. En el lienzo de la plantilla de flujo de trabajo, compruebe, añada y configure las actividades según sea necesario.
 1. Vaya a la configuración, en el botón **Configuración**, para cambiar el nombre de la plantilla de flujo de trabajo e introduzca una descripción.
-1. Seleccione la **carpeta** y la **carpeta de ejecución** de la plantilla. La carpeta es la ubicación donde se guarda la plantilla de flujo de trabajo. La carpeta de ejecución es la carpeta en la que se guardan los flujos de trabajo creados basándose en esta plantilla.
+1. Select cambió la **carpeta** y **carpeta de ejecución** de la plantilla. La carpeta es la ubicación donde se guarda la plantilla de flujo de trabajo. La carpeta de ejecución es la carpeta en la que se guardan los flujos de trabajo creados basándose en esta plantilla.
 
    ![Captura de pantalla que muestra la configuración de la carpeta y la carpeta de ejecución en la plantilla de flujo de trabajo.](assets/wf-settings-template.png){zoomable="yes"}
 
@@ -95,7 +101,7 @@ Para crear una plantilla de flujo de trabajo desde cero, siga estos pasos:
 1. Abra el menú **Flujos de trabajo** y vaya a la pestaña **Plantillas**. Puede ver la lista de plantillas de flujo de trabajo disponibles.
 1. Haga clic en el botón **[!UICONTROL Crear plantilla]** en la esquina superior derecha de la pantalla.
 1. Introduzca la etiqueta y abra las opciones adicionales para introducir una descripción de la plantilla de flujo de trabajo.
-1. Seleccione la carpeta y la carpeta de ejecución de la plantilla. La carpeta es la ubicación donde se guarda la plantilla de flujo de trabajo. La carpeta de ejecución es la carpeta en la que se guardan los flujos de trabajo creados basándose en esta plantilla.
+1. Select muestra la carpeta y la carpeta de ejecución de la plantilla. La carpeta es la ubicación donde se guarda la plantilla de flujo de trabajo. La carpeta de ejecución es la carpeta en la que se guardan los flujos de trabajo creados basándose en esta plantilla.
 
    ![Captura de pantalla que muestra la creación de una nueva plantilla de flujo de trabajo con la configuración de carpeta y carpeta de ejecución.](assets/new-wf-template.png){zoomable="yes"}
 

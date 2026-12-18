@@ -15,12 +15,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '517'
-ht-degree: 3%
+source-wordcount: '554'
+ht-degree: 2%
 ---
 # Creación de una dimensión de perfil{#creating-a-custom-profile-dimension}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a ampliar los esquemas de registro de envíos y destinatarios con un campo personalizado, a vincular ese campo a una dimensión de informes y a utilizar la dimensión para desglosar informes dinámicos según sus propios datos de perfil.
+
+>[!ENDSHADEBOX]
 
 Los informes también se pueden crear y administrar en función de los datos de perfil creados durante la extensión del esquema de destinatario.
 
@@ -36,7 +42,7 @@ Para añadir un nuevo campo de perfil, debe ampliar el esquema, siga los pasos a
 
    ![](assets/custom_field_1.png)
 
-1. Identifique el esquema de destinatario personalizado y selecciónelo. Si todavía no ha ampliado el esquema integrado nms:recipient, consulte [este procedimiento](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/shemas-forms/extend-schema).
+1. Identifique el esquema de destinatario personalizado y selecciónelo. Si todavía no ha ampliado el esquema integrado nms:recipient, consulte [este procedimiento](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/shemas-forms/extend-schema).
 
 1. Añada el campo personalizado al editor de esquemas.
 
@@ -50,7 +56,7 @@ Para añadir un nuevo campo de perfil, debe ampliar el esquema, siga los pasos a
 
 1. Haga clic en **[!UICONTROL Save]**.
 
-1. A continuación, identifique el esquema broadLogRcp personalizado y selecciónelo. Si todavía no ha ampliado el esquema integrado de registro de envío, consulte [este procedimiento](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/shemas-forms/extend-schema).
+1. A continuación, identifique el esquema broadLogRcp personalizado y selecciónelo. Si todavía no ha ampliado el esquema integrado de registro de envío, consulte [este procedimiento](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/shemas-forms/extend-schema).
 
 1. Añada el mismo campo personalizado que el esquema Recipient al editor de esquemas.
 
@@ -58,7 +64,7 @@ Para añadir un nuevo campo de perfil, debe ampliar el esquema, siga los pasos a
 
 1. Haga clic en **[!UICONTROL Save]**.
 
-1. Para aplicar las modificaciones realizadas en los esquemas, inicie el Asistente para la actualización de bases de datos mediante **[!UICONTROL Herramientas]** > **[!UICONTROL Avanzadas]** > **[!UICONTROL Actualizar la estructura de la base de datos]** y ejecute Actualizar la estructura de la base de datos. [Más información](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/shemas-forms/update-database-structure)
+1. Para aplicar las modificaciones realizadas en los esquemas, inicie el Asistente para la actualización de bases de datos mediante **[!UICONTROL Herramientas]** > **[!UICONTROL Avanzadas]** > **[!UICONTROL Actualizar la estructura de la base de datos]** y ejecute Actualizar la estructura de la base de datos. [Más información](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/shemas-forms/update-database-structure)
 
    ![](assets/custom_field_4.png)
 
@@ -80,7 +86,7 @@ Antes de ampliar el registro con nuestro campo de perfil, asegúrese de que se a
 
 1. Haga clic en **[!UICONTROL Nuevo]** para crear su dimensión de informes dinámicos correspondiente.
 
-1. Seleccione **[!UICONTROL Editar expresión]** y examine el esquema Destinatario para encontrar el campo de perfil creado anteriormente.
+1. Select **[!UICONTROL Editar expresión]** y examinar el esquema Destinatario para encontrar el campo de perfil creado anteriormente.
 
    ![](assets/custom_field_6.png)
 

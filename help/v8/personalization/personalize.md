@@ -27,9 +27,9 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '659'
+source-wordcount: '694'
 ht-degree: 4%
 ---
 # Personalización de su contenido {#add-personalization}
@@ -38,6 +38,12 @@ ht-degree: 4%
 >id="acw_personalization_editor_add_current_date"
 >title="Añadir fecha actual"
 >abstract="Este menú proporciona funciones relacionadas con el formato de fecha que puede aprovechar para personalizar el contenido."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a insertar datos de perfil en el contenido de envío con el editor de expresiones, siga la sintaxis de etiquetas de personalización y utilice variables de envío para poder adaptar los mensajes a destinatarios individuales y mejorar la participación.
+
+>[!ENDSHADEBOX]
 
 El Personalization del contenido de la entrega es una función clave que le permite adaptar los mensajes a destinatarios individuales, lo que hace que la comunicación sea más relevante y atractiva.
 

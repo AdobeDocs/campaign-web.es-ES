@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '370'
-ht-degree: 11%
+source-wordcount: '403'
+ht-degree: 10%
 ---
 # Variables de eventos de flujo de trabajo {#event-variables}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a trabajar con objetos de scripts de flujo de trabajo y variables de eventos y, a continuación, utilícelos en el editor de expresiones para recuperar datos de actividades anteriores, generar condiciones o calcular nombres de archivo.
+
+>[!ENDSHADEBOX]
 
 Algunas actividades de flujo de trabajo permiten editar scripts en el editor de expresiones para realizar acciones específicas, como recuperar datos de actividades anteriores, crear condiciones o calcular nombres de archivo basados en variables de evento.
 
@@ -35,7 +41,7 @@ Cada tipo de **objeto** está asociado con una categoría de **variables** que s
 
 >[!NOTE]
 >
->Encontrará información adicional sobre scripts y los objetos y variables expuestos en Adobe Campaign en la documentación de Campaign v8 (consola de cliente) en [esta sección](https://experienceleague.adobe.com/es/docs/campaign/automation/workflows/advanced-management/javascript-scripts-and-templates).
+>Encontrará información adicional sobre scripts y los objetos y variables expuestos en Adobe Campaign en la documentación de Campaign v8 (consola de cliente) en [esta sección](https://experienceleague.adobe.com/en/docs/campaign/automation/workflows/advanced-management/javascript-scripts-and-templates).
 >
 >Tenga en cuenta que, aunque este recurso ofrece perspectivas valiosas, pueden existir discrepancias ya que se aplica específicamente a la consola del cliente en lugar de a la interfaz de usuario web de Campaign.
 

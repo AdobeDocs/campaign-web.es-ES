@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '363'
-ht-degree: 16%
+source-wordcount: '398'
+ht-degree: 15%
 ---
 # Acceso y administración de flujos de trabajo {#access-monitor}
 
@@ -22,6 +22,12 @@ ht-degree: 16%
 >id="acw_targeting_workflow_list"
 >title="Flujos de trabajo"
 >abstract="En esta pantalla, puede acceder a la lista completa de flujos de trabajo de la campaña e independientes, comprobar su estado actual, las fechas de última/siguiente ejecución y crear un nuevo flujo de trabajo. Vaya a la pestaña “Plantillas” para acceder a las plantillas de flujo de trabajo disponibles."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a examinar los flujos de trabajo independientes y de campaña desde el menú Flujos de trabajo, revisar sus estados de ejecución y abrir plantillas de flujo de trabajo desde la pestaña Plantillas para poder encontrar rápidamente lo que necesita.
+
+>[!ENDSHADEBOX]
 
 El menú **[!UICONTROL Flujos de trabajo]** proporciona acceso a la lista completa de flujos de trabajo. Esta lista incluye **flujos de trabajo independientes**, creados a partir de esta pantalla, y **flujos de trabajo de campaña**, creados dentro de una campaña.
 

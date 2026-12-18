@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 9f6e7f05783276d217311e1b2ab6ea6bb1f8b536
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '987'
-ht-degree: 41%
+source-wordcount: '1022'
+ht-degree: 39%
 ---
 # Actividades de correo electrónico, SMS, push, correo directo {#channel}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a preparar las actividades de direccionamiento y programación que requieren los envíos, configurar una actividad de canal y explorar un ejemplo multicanal que combine la segmentación de audiencia con envíos para crear campañas de varios mensajes.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Web le permite automatizar y ejecutar campañas de marketing por correo electrónico, SMS, correo directo y canales push. Puede combinar actividades del canal en el lienzo del flujo de trabajo para crear flujos de trabajo entre canales que desencadenan acciones basadas en el comportamiento y los datos del cliente.
 
@@ -82,7 +88,7 @@ Para configurar una entrega en el contexto de un flujo de trabajo, siga los paso
 
 1. Agregue una actividad de canal: **[!UICONTROL Correo electrónico]**, **[!UICONTROL SMS]**, **[!UICONTROL Notificación push (Android)]**, **[!UICONTROL Notificación push (iOS)]** o **[!UICONTROL Correo directo]**.
 
-1. Seleccione **Tipo de entrega**: individual o recurrente.
+1. Select **Tipo de entrega**: única o recurrente.
 
    * Una **entrega única** es una entrega con una sola toma que se realiza una sola vez, como un correo electrónico de Black Friday.
    * Se realiza **una entrega recurrente** varias veces según su frecuencia de ejecución definida en una [actividad de planificador](scheduler.md). Cada vez que se ejecuta el flujo de trabajo, la audiencia se vuelve a calcular y se realiza la entrega a la audiencia actualizada con el contenido actualizado. Puede ser un boletín semanal o un correo electrónico de cumpleaños recurrente.
@@ -91,7 +97,7 @@ Para configurar una entrega en el contexto de un flujo de trabajo, siga los paso
 
    ![Captura de pantalla que muestra la actividad de envío en un flujo de trabajo](../assets/delivery-activity-in-wf.png)
 
-   Seleccione la plantilla en el panel izquierdo de la configuración de la actividad del canal. Si la audiencia seleccionada anteriormente no es compatible con el canal, no puede seleccionar una plantilla. Para resolver esto, actualice la actividad **Generar público destinatario** para seleccionar un público destinatario con la asignación de destino correcta. Obtenga más información acerca de las asignaciones de destino en [esta sección](../../audience/targeting-dimensions.md).
+   Select la plantilla desde el panel izquierdo de configuración de la actividad del canal. Si la audiencia seleccionada anteriormente no es compatible con el canal, no puede seleccionar una plantilla. Para resolver esto, actualice la actividad **Generar público destinatario** para seleccionar un público destinatario con la asignación de destino correcta. Obtenga más información acerca de las asignaciones de destino en [esta sección](../../audience/targeting-dimensions.md).
 
 1. Haga clic en **Crear envío**. Defina la configuración del mensaje y su contenido del mismo modo que crea un envío independiente. Prueba y simulación del contenido. [Más información](../../msg/gs-messages.md)
 

@@ -1,6 +1,6 @@
 ---
 audience: end-user
-title: Selección de destinatarios de envío
+title: Destinatarios de envíos de Select
 description: Obtenga información sobre cómo seleccionar los destinatarios de los envíos
 exl-id: 33366af1-17b5-4ef7-8e0c-b7a8ae6e1e82
 TQID: 'https://experienceleague.adobe.com/6s-DhV8X3fOHvy-cpUvMRUiSKbSYElQpD-EsoNNSJwI'
@@ -14,16 +14,22 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '111'
+source-wordcount: '151'
 ht-degree: 0%
 ---
-# Selección de destinatarios de envío {#add-audience}
+# Destinatarios de envíos de Select {#add-audience}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a definir los destinatarios de una entrega seleccionando una audiencia existente, creando una audiencia única o cargando un archivo externo, y cómo agregar grupos de control para que pueda llegar a las personas adecuadas.
+
+>[!ENDSHADEBOX]
 
 Para definir los destinatarios de una entrega, puede:
 
-* [Seleccione una audiencia existente](add-audience.md) creada en la consola del cliente de Adobe Campaign o en la interfaz de usuario web, o originada en Adobe Experience Platform.
+* [Select tiene una audiencia existente](add-audience.md) creada en la consola del cliente de Adobe Campaign o en la interfaz de usuario web, o que se origina desde Adobe Experience Platform.
 * [Cree una audiencia única](one-time-audience.md) para usarla una vez para este envío específico. Defina y combine criterios de filtrado en el modelador de consultas.
 * [Cargar una audiencia desde un archivo externo](file-audience.md). Esta opción solo se aplica a los envíos de correo electrónico independientes.
 

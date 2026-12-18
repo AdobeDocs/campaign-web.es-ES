@@ -12,12 +12,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '623'
-ht-degree: 14%
+source-wordcount: '661'
+ht-degree: 13%
 ---
 # Añadir fragmentos visuales a los correos electrónicos {#use-visual-fragments}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a insertar bloques visuales reutilizables en correos electrónicos o plantillas con Email Designer, trabajar con fragmentos de solo lectura y romper la herencia, de modo que pueda editar el contenido de los fragmentos de forma independiente cuando el correo electrónico lo necesite.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -40,7 +46,7 @@ Para insertar un fragmento visual en el contenido del correo electrónico, siga 
 
 1. Abra cualquier contenido de correo electrónico o plantilla con [Email Designer](../email/get-started-email-designer.md).
 
-1. Seleccione el icono **[!UICONTROL Fragmentos]** del carril izquierdo.
+1. Select muestra el icono **[!UICONTROL Fragmentos]** desde el carril izquierdo.
 
    ![Captura de pantalla que muestra el icono Fragmentos en la interfaz de Designer de correo electrónico](assets/fragments-in-designer.png)
 
@@ -58,7 +64,7 @@ Para insertar un fragmento visual en el contenido del correo electrónico, siga 
 
 1. Arrastre y suelte cualquier fragmento visual de la lista en el área en la que desea insertarlo. Al igual que cualquier otro componente, puede mover el fragmento por el contenido.
 
-1. Seleccione el fragmento para mostrar sus opciones en el panel derecho.
+1. Select el fragmento para mostrar sus opciones en el panel derecho.
 
    ![Captura de pantalla que muestra las opciones de fragmento en el panel derecho](assets/fragment-right-pane.png)
 
@@ -97,7 +103,7 @@ Sin embargo, puede romper la herencia del fragmento original. En este caso, el c
 
 Para interrumpir la herencia, siga estos pasos:
 
-1. Seleccione el fragmento visual.
+1. Select el fragmento visual.
 
 1. Haga clic en el icono de desbloqueo de la barra de herramientas contextual.
 

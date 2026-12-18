@@ -13,12 +13,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '76'
-ht-degree: 5%
+source-wordcount: '110'
+ht-degree: 3%
 ---
 # Informe SMS{#sms-report}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a analizar los resultados de las entregas de SMS mediante la tabla de resumen de SMS, los gráficos y los números de resumen, de modo que pueda comparar los mensajes enviados, las entregas correctas y los mensajes que no se pudieron entregar.
+
+>[!ENDSHADEBOX]
 
 El informe **SMS** proporciona detalles sobre las entregas de SMS, como las tasas de entrega y devolución.
 

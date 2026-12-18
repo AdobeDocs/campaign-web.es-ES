@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '571'
-ht-degree: 21%
+source-wordcount: '610'
+ht-degree: 20%
 ---
 # Adición de vínculos y seguimiento de mensajes {#tracking}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a insertar vínculos en el contenido de su correo electrónico con el Designer de correo electrónico, a revisar las direcciones URL rastreadas desde el panel [!UICONTROL Vínculos] y a ajustar la configuración de seguimiento de los vínculos individuales para que pueda supervisar el comportamiento de sus destinatarios.
+
+>[!ENDSHADEBOX]
 
 Utilice la Designer de correo electrónico para añadir vínculos al contenido y realizar un seguimiento de los mensajes enviados, lo que le permite supervisar el comportamiento de los destinatarios.
 
@@ -30,7 +36,7 @@ Al diseñar un mensaje, puede agregar vínculos al contenido.
 
 Para insertar vínculos en el contenido del correo electrónico, siga estos pasos:
 
-1. Seleccione un elemento y haga clic en **[!UICONTROL Insertar vínculo]** en la barra de herramientas contextual.
+1. Select un elemento y haga clic en **[!UICONTROL Insertar vínculo]** desde la barra de herramientas contextual.
 
 1. Elija el tipo de vínculo que desea crear:
 

@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '800'
-ht-degree: 22%
+source-wordcount: '839'
+ht-degree: 21%
 ---
 # Establecer un grupo de control {#control-group}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a habilitar un grupo de control, extraer perfiles del destinatario principal o agregar una población adicional y comparar resultados para poder medir el impacto de sus campañas en los destinatarios que recibieron el mensaje.
+
+>[!ENDSHADEBOX]
 
 Un grupo de control es una subpoblación excluida del envío. Puede definir un grupo de control para evitar enviar mensajes a una parte de la audiencia y comparar el comportamiento tras la entrega con el destinatario principal. Esta opción ayuda a medir el impacto de la campaña.
 
@@ -65,7 +71,7 @@ A continuación, utilice la sección **Límite de tamaño** para establecer el n
 
 Por ejemplo, para crear un grupo de control con los 100 perfiles más nuevos, siga estos pasos:
 
-1. Seleccione el campo **Age** como criterio de ordenación. Deje la opción de ordenación **Ascendente**.
+1. Select usa el campo **Age** como criterio de ordenación. Deje la opción de ordenación **Ascendente**.
 1. Agregue el campo **Fecha de creación**. Cambie a la opción de orden **Descending**.
 1. Defina 100 como el umbral en la sección **Límite de tamaño**.
 

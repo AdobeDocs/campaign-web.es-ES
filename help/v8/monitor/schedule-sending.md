@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '534'
-ht-degree: 8%
+source-wordcount: '568'
+ht-degree: 7%
 ---
 # Programar la entrega de un envío {#schedule-sending}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a programar envíos independientes de correo electrónico, SMS y push, y a programar envíos en un flujo de trabajo de campaña para que los mensajes se publiquen en la fecha y la hora que elija.
+
+>[!ENDSHADEBOX]
 
 Puede programar el envío de una entrega. Los pasos dependen de si es una entrega independiente (única) o si está trabajando en el contexto de un flujo de trabajo de campaña.
 

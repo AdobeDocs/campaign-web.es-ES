@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '431'
+source-wordcount: '469'
 ht-degree: 2%
 ---
 # Administración de cuarentena {#quarantines}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar la cuarentena, que excluye las direcciones no válidas de los destinos de entrega, descubra por qué se envían las direcciones a la cuarentena y busque direcciones de correo electrónico, números de teléfono y tokens de dispositivo en cuarentena para proteger su reputación de remitente.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign administra las direcciones en cuarentena de los canales de correo electrónico, push y SMS.
 
@@ -39,7 +45,7 @@ Cuando una dirección está en cuarentena en Adobe Campaign, el perfil se excluy
 
 La cuarentena reduce los costes de envío de SMS al excluir de las entregas los números de teléfono incorrectos.
 
-Obtenga más información acerca de las cuarentenas en la [documentación de Campaign v8 (consola)](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/failures/quarantines){target="_blank"}.
+Obtenga más información acerca de las cuarentenas en la [documentación de Campaign v8 (consola)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/failures/quarantines){target="_blank"}.
 
 ## Por qué se envía una dirección a cuarentena {#quarantines-why}
 
@@ -50,7 +56,7 @@ Muchas razones pueden enviar una dirección a cuarentena:
 * En el caso del correo electrónico, cuando el mensaje se clasifica como correo no deseado. El mensaje se redirige automáticamente a un buzón de correo técnico administrado por Adobe. A continuación, la dirección de correo electrónico del usuario se envía automáticamente a la cuarentena con el estado.
 * Una dirección de correo electrónico se puede poner en cuarentena, por ejemplo, cuando el buzón está lleno, si la dirección no existe o si el servidor de correo electrónico no está disponible.
 
-Obtenga más información acerca de los errores de entrega en la [documentación de Campaign v8 (consola)](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/failures/delivery-failures){target="_blank"}.
+Obtenga más información acerca de los errores de entrega en la [documentación de Campaign v8 (consola)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/failures/delivery-failures){target="_blank"}.
 
 ## Dónde encontrar las direcciones en cuarentena {#quarantines-where}
 
@@ -66,4 +72,4 @@ Para cada entrega, puede consultar el Delivery summary report. Muestra el númer
 
 ![Informe de resumen de entrega que muestra direcciones en cuarentena](assets/quarantine_delivery.png){zoomable="yes"}
 
-Puede explorar más opciones para administrar las direcciones en cuarentena en la consola de Adobe Campaign. [Más información](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/failures/quarantines#access-quarantined-addresses).
+Puede explorar más opciones para administrar las direcciones en cuarentena en la consola de Adobe Campaign. [Más información](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/failures/quarantines#access-quarantined-addresses).

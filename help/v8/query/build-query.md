@@ -7,12 +7,18 @@ TQID: https://experienceleague.adobe.com/s8cjbxjs-71srb0hufQBlBgqJhUxBHFSHhBsxID
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
-source-git-commit: 73553f19c6e88256f0e9f38479bdfc292a3221f8
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3041'
-ht-degree: 10%
+source-wordcount: '3080'
+ht-degree: 9%
 ---
 # Genere su primera consulta {#build-query}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a inspeccionar las distribuciones de valores de campo en el modelador de consultas, agregar componentes de filtrado mediante condiciones personalizadas, audiencias o filtros predefinidos, y reorganizar los componentes en el lienzo para que pueda refinar la consulta y validarla.
+
+>[!ENDSHADEBOX]
 
 Para empezar a crear una consulta, acceda al modelador de consultas desde la ubicación que elija, según la acción que desee realizar. El modelador de consultas se abre con un lienzo en blanco. Haga clic en el botón **+** para configurar el primer nodo de la consulta.
 
@@ -23,7 +29,7 @@ Para empezar a crear una consulta, acceda al modelador de consultas desde la ubi
 
 Se pueden añadir dos tipos de elementos:
 
-* Los **componentes de filtrado** (condición personalizada, Seleccionar audiencia, Filtro predefinido) le permiten crear sus propias reglas, seleccionar una audiencia o utilizar un filtro predefinido para restringir la consulta. Se añaden al principio de la consulta y en transiciones punteadas. [Aprenda a trabajar con los componentes de filtrado](#filtering)
+* **Los componentes de filtrado** (condición personalizada, audiencia de Select, filtro predefinido) le permiten crear sus propias reglas, seleccionar una audiencia o utilizar un filtro predefinido para restringir la consulta. Se añaden al principio de la consulta y en transiciones punteadas. [Aprenda a trabajar con los componentes de filtrado](#filtering)
 
   Ejemplo: *Destinatarios que se suscribieron al boletín &#39;Deportes&#39;*, *Destinatarios que viven en Nueva York*, *Destinatarios que viven en San Francisco*
 
@@ -71,7 +77,7 @@ Para acceder a esta opción, en la consulta, haga clic en el botón de selecció
 >
 >* Para los campos con muchos valores, solo se muestran los veinte primeros valores. En estos casos, una notificación **[!UICONTROL Carga parcial]** le advierte.
 >* La opción **[!UICONTROL Distribution of values]** es accesible en todos los selectores de atributos. [Aprenda a seleccionar atributos](../get-started/attributes.md)
->* Puede agregar condiciones a los resultados usando los **[ !Afiltros avanzados]**. [Más información aquí](../get-started/work-with-folders.md#filter-values).
+>* Puede agregar condiciones a los resultados usando los **[!Afiltros avanzados]**. [Más información aquí](../get-started/work-with-folders.md#filter-values).
 
 ## Adición de componentes de filtrado {#filtering}
 
@@ -100,7 +106,7 @@ Para filtrar la consulta mediante una condición personalizada, siga estos pasos
    >
    >El botón **Edit expression** le permite utilizar el editor de expresiones web de Campaign para definir manualmente una expresión mediante campos de la base de datos y funciones de ayuda. [Obtenga información sobre cómo editar expresiones](expression-editor.md)
 
-1. Seleccione el operador que desee aplicar en la lista desplegable. Hay varios operadores disponibles. Tenga en cuenta que los operadores disponibles en la lista desplegable dependen del tipo de datos del atributo.
+1. Select selecciona el operador que se aplicará en la lista desplegable. Hay varios operadores disponibles. Tenga en cuenta que los operadores disponibles en la lista desplegable dependen del tipo de datos del atributo.
 
    +++Lista de operadores disponibles
 
@@ -187,13 +193,13 @@ Este es un ejemplo de consulta en el que se ha seleccionado directamente un vín
 
 Para un vínculo **1-N**, puede definir condiciones de dos maneras:
 
-* **Seleccione la colección en sí**, como **Compras**. Esto crea una condición **[!UICONTROL exists como]** donde puede agregar subcondiciones.
+* **Select la colección en sí**, como **Compras**. Esto crea una condición **[!UICONTROL exists como]** donde puede agregar subcondiciones.
 
   +++Ejemplo de consulta
 
   En este caso, la consulta se dirige a los destinatarios que han realizado compras relacionadas con el producto BrewMaster, por más de 100$.
 
-  1. Seleccione la tabla **Purchases** y confirme.
+  1. Select la tabla **Purchases** y confirme.
 
   1. Haga clic en **[!UICONTROL Agregar condición]** para definir las subcondiciones que se aplicarán a la tabla seleccionada.
 
@@ -205,7 +211,7 @@ Para un vínculo **1-N**, puede definir condiciones de dos maneras:
 
   +++
 
-* **Seleccione un atributo de la colección**, como **Precio** en **Compras**. Se le proporcionan tres opciones para definir la condición.
+* **Select ha agregado un atributo de la colección**, como **Precio** en **Compras**. Se le proporcionan tres opciones para definir la condición.
 
   ![Captura de pantalla que muestra las opciones de condición de colección](assets/rule-builder-collection.png){zoomable="yes"}{width="85%" align="center"}
 
@@ -230,9 +236,9 @@ Para filtrar la consulta utilizando una audiencia existente, siga estos pasos:
 
 >[!TAB Modelador de consultas clásico]
 
-1. Haga clic en el botón **+** del nodo deseado y elija **[!UICONTROL Seleccionar audiencia]**.
+1. Haga clic en el botón **+** del nodo deseado y elija **[!UICONTROL audiencia de Select]**.
 
-1. El panel de propiedades **Seleccionar audiencia** se abre en el lado derecho. Elija la audiencia que desee utilizar para filtrar la consulta.
+1. El panel de propiedades **Audiencia de Select** se abre a la derecha. Elija la audiencia que desee utilizar para filtrar la consulta.
 
    *Ejemplo de consulta que devuelve todos los perfiles pertenecientes a la audiencia &quot;Visitantes del festival&quot;:*
 
@@ -240,9 +246,9 @@ Para filtrar la consulta utilizando una audiencia existente, siga estos pasos:
 
 >[!TAB Nuevo generador de reglas]
 
-1. Haga clic en el botón **Expandir** junto al botón **[!UICONTROL Agregar condición]** y elija **[!UICONTROL Seleccionar audiencia]**.
+1. Haga clic en el botón **Expand** junto al botón **[!UICONTROL Add condition]** y elija **[!UICONTROL Select audience]**.
 
-1. El panel de propiedades **Seleccionar audiencia** se abre en el lado derecho. Elija la audiencia que desee utilizar para filtrar la consulta.
+1. El panel de propiedades **Audiencia de Select** se abre a la derecha. Elija la audiencia que desee utilizar para filtrar la consulta.
 
    *Ejemplo de consulta que devuelve todos los perfiles pertenecientes a la audiencia &quot;Coffee Works&quot;:*
 
@@ -265,7 +271,7 @@ Para filtrar la consulta utilizando un filtro predefinido, siga estos pasos:
 
 1. Haga clic en el botón **+** del nodo deseado y seleccione **[!UICONTROL Filtro predefinido]**.
 
-1. El panel de propiedades **Filtro predefinido** se abre en el lado derecho. Seleccione un filtro predefinido de la lista de filtros personalizados o de favoritos.
+1. El panel de propiedades **Filtro predefinido** se abre en el lado derecho. Select crea un filtro predefinido a partir de la lista de filtros personalizados o de los favoritos.
 
    *Ejemplo de consulta que devuelve todos los perfiles correspondientes al filtro predefinido &quot;Clientes inactivos&quot;:*
 
@@ -275,7 +281,7 @@ Para filtrar la consulta utilizando un filtro predefinido, siga estos pasos:
 
 1. Haga clic en el botón **Expandir** junto al botón **[!UICONTROL Agregar condición]** y seleccione **[!UICONTROL Filtro predefinido]**.
 
-1. El panel de propiedades **Filtro predefinido** se abre en el lado derecho. Seleccione un filtro predefinido de la lista de filtros personalizados o de favoritos.
+1. El panel de propiedades **Filtro predefinido** se abre en el lado derecho. Select crea un filtro predefinido a partir de la lista de filtros personalizados o de los favoritos.
 
    *Ejemplo de consulta que devuelve todos los perfiles correspondientes al filtro predefinido &quot;Clientes inactivos&quot;:*
 
@@ -298,7 +304,7 @@ El modelador de consultas permite copiar uno o varios componentes de filtrado y 
 
 Para copiar y pegar componentes de filtrado, siga estos pasos:
 
-1. Seleccione el componente de filtrado que desea copiar haciendo clic en él en el lienzo de la consulta. Para seleccionar varios componentes, utilice la herramienta de selección múltiple disponible en la barra de herramientas situada en la esquina superior derecha del lienzo.
+1. Select muestra el componente de filtrado que desea copiar haciendo clic en él en el lienzo de la consulta. Para seleccionar varios componentes, utilice la herramienta de selección múltiple disponible en la barra de herramientas situada en la esquina superior derecha del lienzo.
 
 1. Haga clic en el botón **[!UICONTROL Copiar]** del panel de propiedades del componente o en la cinta azul de la parte inferior de la pantalla si ha seleccionado varios componentes.
 
@@ -393,11 +399,11 @@ Una vez que haya creado la consulta en el lienzo, puede comprobarla con el panel
 * **Ver resultados:** Muestra los datos resultantes de la consulta.
 * **Vista de código**: muestra una versión basada en código de la consulta en SQL.
 * **Calcular**: actualiza y muestra el número de registros dirigidos por la consulta.
-* **Seleccione o guarde el filtro**: elija un filtro predefinido existente para utilizarlo en el lienzo o guarde la consulta como un filtro predefinido para reutilizarlo en el futuro. [Aprenda a trabajar con filtros predefinidos](../get-started/predefined-filters.md)
+* **Select o guardar filtro**: elija un filtro predefinido existente para utilizarlo en el lienzo o guárdelo como un filtro predefinido para reutilizarlo en el futuro. [Aprenda a trabajar con filtros predefinidos](../get-started/predefined-filters.md)
 
   >[!IMPORTANT]
   >
-  >Seleccione un filtro predefinido en el panel de propiedades de la regla para reemplazar la consulta que se ha creado en el lienzo por el filtro seleccionado.
+  >Select usa un filtro predefinido del panel de propiedades de regla para reemplazar la consulta que se ha creado en el lienzo por el filtro seleccionado.
 
 Al utilizar la nueva experiencia del generador de reglas, puede mostrar la población objetivo directamente en cada condición y grupo:
 

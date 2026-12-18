@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '451'
+source-wordcount: '483'
 ht-degree: 3%
 ---
 # Añadir filtros personalizados {#custom-filters}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a seleccionar atributos de esquema como campos de acceso rápido en el panel de filtros de lista y a restringir los valores de los filtros personalizados de tipo de vínculo para que los usuarios puedan encontrar registros más rápido.
+
+>[!ENDSHADEBOX]
 
 La sección **[!UICONTROL Configuración de lista de inventario]** > **[!UICONTROL Filtros personalizados]** le permite elegir qué atributos se muestran como campos de acceso rápido en el [panel de filtros](../query/filter.md) de la vista de lista de un esquema, encima del generador de reglas **[!UICONTROL Filtros avanzados]**.
 
@@ -24,13 +30,13 @@ Para obtener más información sobre la pantalla de definición de pantalla y c�
 
 1. Vaya al menú **[!UICONTROL Esquemas]** y busque esquemas editables mediante los filtros.
 
-1. Seleccione el nombre del esquema en la lista para abrirlo y haga clic en el botón **[!UICONTROL Screen edition]** de la vista de detalles del esquema para acceder a la definición de pantalla.
+1. Select el nombre del esquema en la lista para abrirlo y haga clic en el botón **[!UICONTROL Edición de pantalla]** de la vista de detalles del esquema para acceder a la definición de pantalla.
 
-1. Vaya a la sección **[!UICONTROL Configuración de la lista de inventario]** y haga clic en el icono de puntos suspensivos sobre la tabla **[!UICONTROL Filtros personalizados]**. A continuación, elija **[!UICONTROL Seleccionar atributos]**.
+1. Vaya a la sección **[!UICONTROL Configuración de la lista de inventario]** y haga clic en el icono de puntos suspensivos sobre la tabla **[!UICONTROL Filtros personalizados]**. A continuación, elija **[!UICONTROL atributos de Select]**.
 
    ![Selección de filtros personalizados](assets/schemas-custom-filters1.png)
 
-1. Seleccione uno o varios atributos y confirme.
+1. Select tiene uno o varios atributos y confirme.
 
    Puede seleccionar:
 

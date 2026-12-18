@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1130'
-ht-degree: 29%
+source-wordcount: '1164'
+ht-degree: 28%
 ---
 # Crear y administrar servicios de suscripción {#manage-services}
 
@@ -22,6 +22,12 @@ ht-degree: 29%
 >id="acw_subscriptions_list"
 >title="Crear y administrar servicios"
 >abstract="Utilice Adobe Campaign para crear y monitorizar sus servicios, como los boletines informativos, y comprobar las suscripciones o las bajas en estos servicios. Las suscripciones solo se aplican al envío de correo electrónico y SMS."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a obtener acceso a los servicios de suscripción, a crear un servicio para correo electrónico o SMS y a configurar un mensaje de confirmación para que pueda supervisar las suscripciones y las bajas de suscripción a los boletines y alertas.
+
+>[!ENDSHADEBOX]
 
 Utilice Adobe Campaign Web para administrar y crear sus servicios, como los boletines informativos, y para comprobar las suscripciones o cancelaciones de suscripción a estos servicios.
 
@@ -66,11 +72,11 @@ Para acceder a los servicios de suscripción disponibles para su plataforma, sig
 
 Para crear un servicio de suscripción, siga los pasos a continuación.
 
-1. Seleccione el botón **[!UICONTROL Crear servicio de suscripción]**.
+1. Botón **[!UICONTROL Crear servicio de suscripción]** en Select.
 
    ![Captura de pantalla que muestra el botón Crear servicio de suscripción](assets/service-create-button.png){zoomable="yes"}
 
-1. Seleccione un canal: **[!UICONTROL Correo electrónico]** o **[!UICONTROL SMS]**.
+1. Select un canal: **[!UICONTROL Correo electrónico]** o **[!UICONTROL SMS]**.
 
 1. En las propiedades del servicio, escriba una etiqueta y defina **[!UICONTROL Opciones adicionales]** según sea necesario.
 
@@ -86,13 +92,13 @@ Para crear un servicio de suscripción, siga los pasos a continuación.
 
    ![Captura de pantalla que muestra la configuración del período de validez de un servicio de suscripción](assets/service-create-validity-period.png){zoomable="yes"}
 
-1. Cuando un usuario se suscribe o cancela la suscripción a un servicio, puede enviar un mensaje de confirmación. Seleccione las plantillas que desea utilizar para ese mensaje según el caso de uso. Estas plantillas deben configurarse con la asignación de destino **[!UICONTROL Subscriptions]**. [Más información](#create-confirmation-message)
+1. Cuando un usuario se suscribe o cancela la suscripción a un servicio, puede enviar un mensaje de confirmación. Select muestra las plantillas que se utilizarán para ese mensaje según su caso de uso. Estas plantillas deben configurarse con la asignación de destino **[!UICONTROL Subscriptions]**. [Más información](#create-confirmation-message)
 
    ![Captura de pantalla que muestra la selección de la plantilla del mensaje de confirmación](assets/service-create-confirmation-msg.png){zoomable="yes"}
 
 1. Haz clic en **[!UICONTROL Guardar y revisar]**. El nuevo servicio se agrega a la lista **[!UICONTROL Servicios de suscripción]**.
 
-1. Seleccione las páginas de aterrizaje predeterminadas de suscripción y de cancelación de suscripción asociadas a este servicio.
+1. Select muestra las páginas de aterrizaje de suscripción y de baja predeterminadas asociadas a este servicio.
 
    ![Captura de pantalla que muestra la configuración predeterminada de la página de aterrizaje para un servicio de suscripción](assets/service-create-default-lp.png){zoomable="yes"}
 
@@ -170,7 +176,7 @@ Ahora puede seleccionar estos mensajes al [crear un servicio de suscripción](#c
 
 Para medir la eficacia de sus servicios de suscripción para canales de correo electrónico y SMS, acceda a los registros e informes de un servicio determinado.
 
-1. Seleccione un servicio existente de la lista **[!UICONTROL Servicios de suscripción]**. Haga clic en **[!UICONTROL Calcular]** para obtener el número total de suscriptores.
+1. Select tiene un servicio existente de la lista **[!UICONTROL Servicios de suscripción]**. Haga clic en **[!UICONTROL Calcular]** para obtener el número total de suscriptores.
 
    ![Captura de pantalla que muestra el número total de suscriptores](assets/service-logs-subscribers-count.png){zoomable="yes"}
 

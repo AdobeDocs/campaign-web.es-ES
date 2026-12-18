@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1135'
-ht-degree: 28%
+source-wordcount: '1171'
+ht-degree: 27%
 ---
 # Servicios de suscripción {#subscription-services}
 
@@ -41,6 +41,12 @@ ht-degree: 28%
 >title="Más información"
 >abstract="Especifique los datos y el origen de la suscripción para cada registro. Puede dejar esta sección vacía, en cuyo caso no se definirá ninguna fecha ni ningún origen al ejecutar el flujo de trabajo. Si los datos de entrada contienen una columna que indica la fecha de suscripción del perfil al servicio, puede seleccionarla en el campo **[!UICONTROL Fecha]**. En el campo **[!UICONTROL Ruta de origen]**, defina el origen de la suscripción. Puede definirlo en uno de los campos de los datos de entrada o en un valor constante de su elección marcando la opción **[!UICONTROL Establecer un valor constante como origen]**."
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo configurar los servicios de suscripción para suscribirse o cancelar la suscripción de una población de flujo de trabajo, y siga ejemplos de un servicio específico y de varias actualizaciones de suscripción de un archivo importado para mantener las suscripciones actualizadas.
+
+>[!ENDSHADEBOX]
+
 La actividad **Servicios de suscripción** es una actividad de **Administración de datos**. Permite crear o eliminar una suscripción a un servicio informativo para la población especificada en la transición.
 
 ## Configure la actividad Subscription services {#subscription-services-configuration}
@@ -49,21 +55,21 @@ Siga estos pasos para configurar la actividad **Servicios de suscripción**:
 
 1. Agregue una actividad **Servicios de suscripción** a su flujo de trabajo. Puede utilizar esta actividad después de segmentar perfiles o importar un archivo con datos identificados.
 
-1. Seleccione el servicio para el que desea administrar las suscripciones mediante una de las siguientes opciones:
+1. Select utiliza el servicio para el que desea administrar las suscripciones mediante una de las siguientes opciones:
 
-   * **[!UICONTROL Seleccionar un servicio específico]**: Seleccione manualmente un servicio mediante el campo **[!UICONTROL Servicio]**.
+   * **[!UICONTROL Select ofrece un servicio específico]**: Seleccione manualmente un servicio mediante el campo **[!UICONTROL Servicio]**.
 
    * **[!UICONTROL De transición entrante]**: use el servicio especificado en la transición entrante. Por ejemplo, puede importar un archivo que especifique el servicio que se va a administrar para cada línea. El servicio en el que se realiza la operación se selecciona dinámicamente para cada perfil.
 
    ![Captura de pantalla de la interfaz del servicio de suscripción de flujo de trabajo.](../assets/workflow-subscription-service.png)
 
-1. Seleccione la operación que desea realizar: **Suscribirse** o **Cancelar la suscripción**.
+1. Select cambió la operación a realizar: **Suscribirse** o **Cancelar la suscripción**.
 
    Si el servicio se define en la transición entrante, elija cómo recuperar esta operación:
 
-   * **Seleccionar un tipo de operación específico**: Seleccione manualmente la operación que desea realizar (**Suscribirse** o **Cancelar la suscripción**).
+   * **Select tiene un tipo de operación específico**: Seleccione manualmente la operación que desea realizar (**Suscribirse** o **Cancelar la suscripción**).
 
-   * **Seleccione un tipo de operación de una ruta de transición entrante**: seleccione la columna de los datos entrantes que especifica la operación que se realizará para cada registro. Por ejemplo, puede importar un archivo que especifique la operación que se va a realizar para cada línea en una columna &quot;operación&quot;.
+   * **Select genera un tipo de operación a partir de una ruta de transición entrante**: Select muestra la columna de datos entrantes que especifica la operación que se va a realizar para cada registro. Por ejemplo, puede importar un archivo que especifique la operación que se va a realizar para cada línea en una columna &quot;operación&quot;.
 
      Aquí solo se pueden seleccionar campos booleanos o enteros. Asegúrese de que los datos que contienen la operación que se va a realizar coinciden con este formato. Por ejemplo, si está cargando datos desde una actividad de Cargar archivo, compruebe que ha establecido correctamente el formato de la columna que contiene la operación en la actividad **[!UICONTROL Cargar archivo]**. Se presenta un ejemplo en [esta sección](#uc2).
 

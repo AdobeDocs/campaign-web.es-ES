@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '661'
-ht-degree: 27%
+source-wordcount: '694'
+ht-degree: 25%
 ---
 # Informes globales para el canal de correo postal {#global-report-direct}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a leer las métricas de entrega de correo directo a nivel de canal, analizar los datos de audiencias objetivo e interpretar las estadísticas de entrega para que pueda comprender los envíos correctos y los errores en toda la instancia de Campaign.
+
+>[!ENDSHADEBOX]
 
 Los informes globales de correo directo proporcionan a los usuarios una visión general completa de las métricas de tráfico y participación a nivel de canal.
 

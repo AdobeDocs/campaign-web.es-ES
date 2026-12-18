@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1002'
-ht-degree: 23%
+source-wordcount: '1039'
+ht-degree: 22%
 ---
 # Acceso y administración de campañas {#manage-campaigns}
 
@@ -25,6 +25,12 @@ ht-degree: 23%
 >id="acw_campaign_schedule"
 >title="Programación de campañas"
 >abstract="Establezca o modifique la programación de campañas."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a examinar y filtrar el inventario de campañas, a usar el panel de campañas y a eliminar, duplicar o reutilizar campañas a través de plantillas, de modo que pueda mantener sus campañas organizadas y configurar otras nuevas más rápido.
+
+>[!ENDSHADEBOX]
 
 Para acceder y administrar sus campañas, haga clic en el menú **[!UICONTROL Campañas]** en el panel de navegación izquierdo. Hay dos pestañas disponibles:
 
@@ -126,7 +132,7 @@ Una plantilla de campaña puede almacenar la siguiente información:
 Para crear una plantilla de campaña, siga estos pasos:
 
 1. Haga clic en el menú **[!UICONTROL Campañas]**, vaya a la pestaña **Plantillas** y, a continuación, haga clic en el botón **[!UICONTROL Crear plantilla]**.
-1. Seleccione la **plantilla** que desea utilizar. Esto le permite basar la nueva plantilla en una plantilla creada anteriormente.
+1. Select la **plantilla** que se va a usar. Esto le permite basar la nueva plantilla en una plantilla creada anteriormente.
 1. Proporcione una etiqueta para la plantilla.
 1. Si es necesario, cambie las siguientes **opciones adicionales**: nombre interno, carpeta, usuario asignado, descripción y naturaleza.
 1. Defina el **Horario** de su campaña. Aprenda a establecer la programación de su campaña en [esta sección](create-campaigns.md#campaign-schedule).

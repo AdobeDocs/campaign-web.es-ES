@@ -15,12 +15,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '374'
-ht-degree: 4%
+source-wordcount: '411'
+ht-degree: 3%
 ---
 # Administración de husos horarios {#timezone-management}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a interpretar las zonas horarias del explorador, el operador, el servidor y el flujo de trabajo, compare las marcas de tiempo mostradas a través de un ejemplo y evalúe el impacto de estas diferencias para que pueda leer las fechas y horas correctamente en todas las interfaces.
+
+>[!ENDSHADEBOX]
 
 La interfaz de usuario web de Adobe Campaign muestra todos los valores de fecha y hora según la **zona horaria local del explorador web del usuario**. Este comportamiento puede provocar diferencias al comparar marcas de tiempo entre la interfaz de usuario web y la consola de cliente.
 

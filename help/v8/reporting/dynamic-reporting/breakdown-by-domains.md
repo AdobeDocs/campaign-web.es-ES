@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '236'
+source-wordcount: '270'
 ht-degree: 2%
 ---
 # Desglose por dominios{#breakdown-by-domains}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo analizar el rendimiento del correo electrónico por dominio de destinatario mediante estadísticas de difusión para errores de entrega y estadísticas de seguimiento para aperturas, clics y declaraciones de correo no deseado, para ver cómo responde cada dominio de cliente.
+
+>[!ENDSHADEBOX]
 
 Este informe contiene los datos de rendimiento de cada dominio representado en la audiencia de un envío de correo electrónico. Si se trata de un informe de campaña o de programa, los datos de rendimiento están disponibles para varias audiencias. Estos datos le permiten analizar el comportamiento de cada dominio en reacción a eventos específicos. Por ejemplo, visualización de vínculos, dirección URL en la lista de bloqueados de la, etc.
 

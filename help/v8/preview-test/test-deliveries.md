@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1215'
-ht-degree: 14%
+source-wordcount: '1256'
+ht-degree: 13%
 ---
 # Envío de pruebas {#send-test-deliveries}
 
@@ -30,6 +30,12 @@ ht-degree: 14%
 >id="acw_deliveries_additional_proof_target"
 >title="Público destinatario de prueba adicional"
 >abstract="Estas reglas solo pueden modificarse en la consola del cliente."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a preparar la simulación de contenido para una entrega con una audiencia definida, seleccione perfiles de prueba para recibir pruebas y sustituya los datos de perfil existentes para poder detectar errores en el contenido o la personalización antes de llegar a la audiencia de destino.
+
+>[!ENDSHADEBOX]
 
 Una vez definido el contenido del mensaje, puede previsualizarlo y probarlo enviando pruebas a los perfiles de prueba. Si ha insertado contenido personalizado, puede comprobar cómo se muestra este en el mensaje con los datos del perfil de prueba.
 
@@ -52,13 +58,13 @@ Para comenzar a probar el contenido del mensaje:
 
    ![Botón Simular contenido para la prueba de correo electrónico](assets/simulate-test-button-email.png){zoomable="yes"}
 
-1. Seleccione los destinatarios de la prueba.
+1. Select asigna a los destinatarios de prueba.
 
    Según el canal de mensajes, las pruebas se pueden enviar a los siguientes tipos de destinatarios:
 
    * Para SMS y correos electrónicos, puedes usar [perfiles de prueba](#test-profiles), que son destinatarios adicionales específicos en la base de datos. También puede usar el modo [substitution from main target](#substitution-profiles), que envía la prueba a una dirección de prueba de correo electrónico o a un número de teléfono, y usa datos de personalización de un perfil existente. Esto le permite experimentar el mensaje como lo harían los destinatarios, lo que le ofrece una representación precisa del contenido que recibirá el perfil.
 
-   * Para los mensajes push, puede usar [suscriptores](#subscribers), que son suscriptores ficticios agregados a la base de datos. Se crean en la consola [!DNL Campaign]. Obtenga más información en la [documentación de Campaign v8 (consola de cliente)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/test-profiles.html?lang=es){target="_blank"}
+   * Para los mensajes push, puede usar [suscriptores](#subscribers), que son suscriptores ficticios agregados a la base de datos. Se crean en la consola [!DNL Campaign]. Obtenga más información en la [documentación de Campaign v8 (consola de cliente)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/test-profiles.html){target="_blank"}
 
    A continuación, encontrará la configuración detallada para cada modo.
 
@@ -128,7 +134,7 @@ Para sustituir los datos de perfil del destinatario principal, siga los pasos a 
    >
    >Puede introducir cualquier dirección de correo electrónico o número de teléfono. Esto le permite enviar pruebas a cualquier destinatario, incluso si no son usuarios de [!DNL Adobe Campaign].
 
-1. Seleccione el perfil del destinatario definido para la entrega que se utilizará como sustituto. También puede permitir que [!DNL Adobe Campaign] seleccione un perfil aleatorio en el destino. Los datos de perfil del perfil seleccionado se muestran en la prueba.
+1. Select el perfil del destinatario definido para la entrega que se utilizará como sustituto. También puede permitir que [!DNL Adobe Campaign] seleccione un perfil aleatorio en el destino. Los datos de perfil del perfil seleccionado se muestran en la prueba.
 
 1. Confirme el destinatario y repita la operación para añadir tantas direcciones de correo electrónico o números de teléfono como sea necesario.
 

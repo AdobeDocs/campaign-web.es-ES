@@ -9,10 +9,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '247'
-ht-degree: 26%
+source-wordcount: '283'
+ht-degree: 22%
 ---
 # Configurar columnas de lista {#list-columns}
 
@@ -22,6 +22,12 @@ ht-degree: 26%
 >abstract="Configure qué columnas se muestran de forma predeterminada en las vistas de lista. Cada columna muestra su etiqueta y el atributo correspondiente. Añada filtros personalizados para mostrar los campos de filtro de acceso rápido en el panel de filtros de la vista de lista."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/conf/schemas/schemas-custom-filters.html?lang=es" text="Añadir filtros personalizados"
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo abrir una definición de pantalla de esquema editable, seleccionar los atributos mostrados como columnas de lista predeterminadas y comprobar el resultado en la lista de perfiles para que los usuarios vean los datos más importantes.
+
+>[!ENDSHADEBOX]
+
 La sección **[!UICONTROL Configuración de lista de inventario]** le permite configurar qué columnas se muestran de forma predeterminada en las vistas de lista. Cada columna muestra su etiqueta y el atributo correspondiente.
 
 Para obtener más información sobre la pantalla de definición de pantalla y cómo acceder a ella, consulte la sección [Acceder a la definición de pantalla](schemas-browse-access.md#screen-def).
@@ -30,13 +36,13 @@ Para agregar nuevas columnas a la lista predeterminada:
 
 1. Vaya al menú **[!UICONTROL Esquemas]** y busque esquemas editables mediante los filtros.
 
-1. Seleccione el nombre del esquema en la lista para abrirlo y haga clic en el botón **[!UICONTROL Screen edition]** de la vista de detalles del esquema para acceder a la definición de pantalla.
+1. Select el nombre del esquema en la lista para abrirlo y haga clic en el botón **[!UICONTROL Edición de pantalla]** de la vista de detalles del esquema para acceder a la definición de pantalla.
 
 1. Haga clic en el icono de tres puntos.
-1. Elija **[!UICONTROL Seleccionar columnas]**.
+1. Elija **[!UICONTROL columnas de Select]**.
    ![Configuración de columnas de lista](assets/schemas-list-columns2.png)
 
-1. Seleccione los atributos que desee mostrar en las vistas de lista y confirme.
+1. Select muestra los atributos que desea mostrar en las vistas de lista y los confirma.
 
    ![Configuración de columnas de lista](assets/schemas-list-columns.png)
 

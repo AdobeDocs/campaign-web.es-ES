@@ -13,10 +13,10 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1204'
-ht-degree: 37%
+source-wordcount: '1238'
+ht-degree: 36%
 ---
 # Indicadores clave de rendimiento {#kpis}
 
@@ -24,6 +24,12 @@ ht-degree: 37%
 >id="acw_homepage_kpi"
 >title="Indicadores clave de rendimiento"
 >abstract="Los **indicadores clave de rendimiento** le permiten comprobar la eficacia de la plataforma mediante indicadores clave de rendimiento (KPI) frecuentes."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar los indicadores de la página de inicio para comprender los mensajes enviados, las aperturas de correo electrónico y las tasas de pulsaciones, así como para ajustar el período o el canal del informe a fin de examinar el rendimiento de su plataforma.
+
+>[!ENDSHADEBOX]
 
 <!-- à enlever? -->
 

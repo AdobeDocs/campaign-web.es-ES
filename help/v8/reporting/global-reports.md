@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '389'
-ht-degree: 43%
+source-wordcount: '422'
+ht-degree: 40%
 ---
 # Introducción a los informes globales {#global-report-gs}
 
@@ -30,6 +30,12 @@ ht-degree: 43%
 >id="acw_campaign_reporting_global_report"
 >title="Informe global"
 >abstract="Los informes globales ofrecen una forma potente y eficaz de analizar el rendimiento de la campaña. Estos informes proporcionan una vista consolidada de las métricas clave de tráfico y participación de cada canal dentro de la campaña."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a acceder a los paneles de [!UICONTROL informes] y revise las métricas de canal consolidadas. Después, filtre los datos de informes por intervalo de tiempo, carpeta o reglas de consulta para enfocar su análisis en lo que importa.
+
+>[!ENDSHADEBOX]
 
 Los **informes globales** constituyen una herramienta eficaz que ofrece un resumen global consolidado de las métricas de tráfico y participación para cada canal dentro de la instancia de Campaign. Estos informes constan de varios widgets, cada uno de los cuales ofrece una perspectiva distinta sobre el rendimiento de la campaña o el envío.
 

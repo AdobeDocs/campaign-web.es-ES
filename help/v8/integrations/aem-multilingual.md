@@ -26,12 +26,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '527'
-ht-degree: 4%
+source-wordcount: '564'
+ht-degree: 3%
 ---
 # Creación de correos electrónicos multilingües con Adobe Experience Manager {#aem-multilingual}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a cumplir los requisitos previos para las copias de idioma de Adobe Experience Manager, habilitar la entrega multilingüe, crear variantes de contenido en Campaign Web y administrar los idiomas predeterminados para poder enviar correos electrónicos con contenido en distintos idiomas.
+
+>[!ENDSHADEBOX]
 
 La integración de Adobe Experience Manager le permite crear envíos de correo electrónico multilingües utilizando copias de idioma de Adobe Experience Manager. Esto le permite administrar variantes de contenido en diferentes idiomas y enviar correos electrónicos personalizados en función de las preferencias de idioma del destinatario.
 
@@ -40,7 +46,7 @@ La integración de Adobe Experience Manager le permite crear envíos de correo e
 Antes de crear un envío multilingüe de correo electrónico, asegúrese de lo siguiente:
 
 * Acceso a una instancia de Adobe Experience Manager configurada para la integración de la interfaz web de Adobe Campaign.
-* Contenido de Adobe Experience Manager con copias de idioma ya creadas y aprobadas. Obtenga más información acerca del Asistente para copia de idioma en [Documentación de Adobe Experience Manager](https://experienceleague.adobe.com/es/docs/experience-manager-cloud-service/content/sites/administering/reusing-content/translation/wizard)
+* Contenido de Adobe Experience Manager con copias de idioma ya creadas y aprobadas. Obtenga más información acerca del Asistente para copia de idioma en [Documentación de Adobe Experience Manager](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/administering/reusing-content/translation/wizard)
 * Plantilla de envíos de correo electrónico configurada para recibir contenido de Adobe Experience Manager. Consulte los pasos detallados en la sección [Habilitar el modo multilingüe](#enable-multilingual).
 
 ## Creación de una entrega multilingüe
@@ -55,7 +61,7 @@ Cree una nueva entrega y active la opción multilingüe en la configuración ava
 
    ![](assets/lg-copy-1.png)
 
-1. Seleccione la plantilla **[!UICONTROL Email delivery with AEM content]** y haga clic en **[!UICONTROL Crear entrega]**.
+1. Select cambió la plantilla **[!UICONTROL Envío de correo electrónico con contenido de AEM]** y hace clic en **[!UICONTROL Crear envío]**.
 
    ![](assets/lg-copy-2.png)
 
@@ -76,21 +82,21 @@ Cree una nueva entrega y active la opción multilingüe en la configuración ava
 
 ### Crear variantes de contenido {#create-variants}
 
-Seleccione el contenido de Adobe Experience Manager y elija las variantes de idioma que desea incluir en el envío.
+Select el contenido de Adobe Experience Manager y elija las variantes de idioma que se incluirán en el envío.
 
 1. Haga clic en **[!UICONTROL Editar contenido]**.
 
-1. Seleccione **[!UICONTROL Crear variante de contenido]**.
+1. Select **[!UICONTROL Crear variante de contenido]**.
 
    ![](assets/lg-copy-4.png)
 
-1. Seleccione el contenido de Adobe Experience Manager de la lista.
+1. Select elimina el contenido de Adobe Experience Manager de la lista.
 
    ![](assets/lg-copy-5.png)
 
 1. El sistema detecta todas las copias de idioma asociadas con el contenido seleccionado (relación principal-secundario). Por ejemplo, si el contenido de Adobe Experience Manager tiene variantes en francés, alemán e italiano, todas las variantes están disponibles para su selección.
 
-   Seleccione las variantes de idioma que desee incluir en el envío.
+   Select especifica las variantes de idioma que desea incluir en el envío.
 
    ![](assets/lg-copy-6.png)
 
@@ -114,7 +120,7 @@ Después de crear variantes de contenido, puede administrarlas directamente en l
 
    ![](assets/lg-copy-9.png)
 
-1. Seleccione copias de idioma adicionales para incluir más variantes y haga clic en **[!UICONTROL Guardar]**.
+1. Copias de idioma adicionales de Select para incluir más variantes y haz clic en **[!UICONTROL Guardar]**.
 
    ![](assets/lg-copy-11.png)
 

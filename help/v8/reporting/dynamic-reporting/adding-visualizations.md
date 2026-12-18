@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '222'
+source-wordcount: '257'
 ht-degree: 1%
 ---
 # Adición de visualizaciones{#adding-visualizations}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a arrastrar elementos de visualización a los paneles del informe, seleccionar la tabla de forma libre que proporciona sus datos y configurar tipos de gráficos, porcentajes, ejes, leyendas o límites de visualización para presentar los resultados gráficamente.
+
+>[!ENDSHADEBOX]
 
 La pestaña **Visualizaciones** le permite arrastrar y soltar elementos de visualización, como área, anillo y gráfico. Las visualizaciones le proporcionan representaciones gráficas de los datos.
 
@@ -27,7 +33,7 @@ La pestaña **Visualizaciones** le permite arrastrar y soltar elementos de visua
 
    ![](assets/dynamic_report_visualization_1.png)
 
-1. Después de agregar una visualización al panel, los informes dinámicos detectan automáticamente los datos de la tabla de forma libre. Seleccione la configuración de la visualización.
+1. Después de agregar una visualización al panel, los informes dinámicos detectan automáticamente los datos de la tabla de forma libre. Select ajusta la configuración de la visualización.
 1. Si tiene más de una tabla de forma libre, elija la fuente de datos disponible para agregar en el gráfico en la ventana **Configuración de Data Source**. Esta ventana también está disponible si hace clic en el punto de color situado junto al título de la visualización.
 
    ![](assets/dynamic_report_visualization_2.png)

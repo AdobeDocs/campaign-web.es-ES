@@ -19,12 +19,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '448'
-ht-degree: 24%
+source-wordcount: '482'
+ht-degree: 22%
 ---
 # Introducción a la marca {#branding-gs}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a administrar las identidades de marca de forma centralizada en Adobe Campaign, configurar subdominios y plantillas de entrega, y revisar notas de compatibilidad para que pueda presentar una imagen de marca coherente en todos los mensajes.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -36,7 +42,7 @@ Los administradores técnicos pueden crear y administrar varias marcas directame
 
 Puede añadir nuevas entidades de su organización en Campaign o crear un nuevo tipo de correo electrónico que debe enviar en un subdominio diferente. Para realizar esto, siga los pasos a continuación:
 
-1. **Configurar un nuevo subdominio**: para que Adobe utilice cualquier nuevo subdominio, el primer paso será configurarlo. Puede hacerlo a través de [Panel de control de Campaign de Campaign](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/subdomains-branding.html?lang=es) o ponerse en contacto con su contacto técnico de Adobe. Obtenga más información acerca de la configuración de subdominios [en esta página](https://experienceleague.adobe.com/es/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/ac-domain-name-setup).
+1. **Configurar un nuevo subdominio**: para que Adobe utilice cualquier nuevo subdominio, el primer paso será configurarlo. Puede hacerlo a través de [Panel de control de Campaign de Campaign](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/subdomains-branding.html?lang=es) o ponerse en contacto con su contacto técnico de Adobe. Obtenga más información acerca de la configuración de subdominios [en esta página](https://experienceleague.adobe.com/en/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/ac-domain-name-setup).
 
    >[!NOTE]
    >
@@ -48,7 +54,7 @@ Puede añadir nuevas entidades de su organización en Campaign o crear un nuevo 
 
 ## Nota sobre la compatibilidad {#compatibility-note}
 
-El nuevo modelo de promoción de marca centralizada no es compatible con la configuración de [promoción de marca heredada](https://experienceleague.adobe.com/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/additional-configurations.html?lang=es#configuring-multibranding){target="_blank"} que se usaba anteriormente en la consola del cliente.
+El nuevo modelo de promoción de marca centralizada no es compatible con la configuración de [promoción de marca heredada](https://experienceleague.adobe.com/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/additional-configurations.html#configuring-multibranding){target="_blank"} que se usaba anteriormente en la consola del cliente.
 
 En el método heredado, los clientes implementaron la promoción de la marca mediante la ampliación del formulario extAccount y el uso de la pestaña **Promoción de marca**.
 

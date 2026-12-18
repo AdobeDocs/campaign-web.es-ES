@@ -25,14 +25,20 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '278'
-ht-degree: 6%
+source-wordcount: '313'
+ht-degree: 5%
 ---
 # Uso de plantillas de contenido de correo electrónico {#use-email-templates}
 
-Al [crear un correo electrónico](../email/create-email.md), usa la sección **[!UICONTROL Seleccionar plantilla de diseño]** de la interfaz **[!UICONTROL Crear tu correo electrónico]** para empezar a crear tu contenido a partir de una plantilla.
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a elegir entre [!UICONTROL Plantillas de ejemplo] y [!UICONTROL Plantillas guardadas] en el Designer de correo electrónico, obtenga una vista previa de los diseños disponibles y aplique uno, para que pueda empezar a crear el contenido de su correo electrónico a partir de una plantilla.
+
+>[!ENDSHADEBOX]
+
+Al [crear un correo electrónico](../email/create-email.md), usa la sección **[!UICONTROL Plantilla de diseño de Select]** de la interfaz **[!UICONTROL Crear tu correo electrónico]** para empezar a crear tu contenido a partir de una plantilla.
 
 ![Interfaz de correo electrónico de Designer que muestra las plantillas disponibles](assets/email_designer-templates.png){zoomable="yes"}
 
@@ -62,7 +68,7 @@ Para empezar a crear contenido con una de las plantillas de ejemplo o guardadas,
 
    ![Lista de plantillas guardadas en el correo electrónico Designer](assets/email_designer-saved-templates.png){zoomable="yes"}
 
-1. Seleccione una plantilla de la lista para mostrar su contenido.
+1. Select selecciona una plantilla de la lista para mostrar su contenido.
 
 1. Utilice las flechas derecha e izquierda para desplazarse entre las plantillas (ejemplo o guardado según su selección).
 

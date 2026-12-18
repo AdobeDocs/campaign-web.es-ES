@@ -15,16 +15,22 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4ac71499967647b9e0b51b504669e917c157cf62
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '794'
-ht-degree: 34%
+source-wordcount: '828'
+ht-degree: 32%
 ---
 # Transferir datos a cuentas externas {#transfer-external-account}
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar las cuentas externas de transferencia de datos para Amazon Simple Storage Service (S3), Azure Blob Storage, SFTP, HTTP y FTP para que pueda importar o exportar datos con Adobe Campaign.
+
+>[!ENDSHADEBOX]
+
 ## Amazon Simple Storage Service (S3) {#amazon-simple-storage-service--s3--external-account}
 
-El conector de Amazon Simple Storage Service (S3) se puede utilizar para importar o exportar datos a Adobe Campaign. Se puede configurar en una actividad de flujo de trabajo. Para obtener más información, consulte [esta página](https://experienceleague.adobe.com/es/docs/campaign-web/v8/wf/design-workflows/transfer-file){target=_blank}.
+El conector de Amazon Simple Storage Service (S3) se puede utilizar para importar o exportar datos a Adobe Campaign. Se puede configurar en una actividad de flujo de trabajo. Para obtener más información, consulte [esta página](https://experienceleague.adobe.com/en/docs/campaign-web/v8/wf/design-workflows/transfer-file){target=_blank}.
 
 ![Captura de pantalla que muestra los campos de configuración de cuenta externa de Amazon Simple Storage Service S3.](assets/external-AWS.png)
 
@@ -54,7 +60,7 @@ Para saber dónde encontrar el ID de clave de acceso y la clave de acceso secret
 
 ## Azure Blob Storage {#azure-blob-external-account}
 
-La cuenta externa **[!UICONTROL Azure Blob Storage]** se puede usar para importar o exportar datos a Adobe Campaign mediante la actividad de flujo de trabajo **[!UICONTROL Transferir archivo]**. Para obtener más información, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign-web/v8/wf/design-workflows/transfer-file){target=_blank}.
+La cuenta externa **[!UICONTROL Azure Blob Storage]** se puede usar para importar o exportar datos a Adobe Campaign mediante la actividad de flujo de trabajo **[!UICONTROL Transferir archivo]**. Para obtener más información, consulte [esta sección](https://experienceleague.adobe.com/en/docs/campaign-web/v8/wf/design-workflows/transfer-file){target=_blank}.
 
 ![Captura de pantalla que muestra los campos de configuración de cuenta externa de almacenamiento de Azure Blob.](assets/external-azure.png)
 
@@ -148,7 +154,7 @@ Para configurar la cuenta externa **[!UICONTROL HTTP]**, rellene los campos sigu
 
 * **[!UICONTROL Tipo de autenticación SFTP]**
 
-  Seleccione el tipo de autenticación para la conexión. Las opciones incluyen:
+  Select el tipo de autenticación para la conexión. Las opciones incluyen:
 
   * Contraseña
   * Clave pública
@@ -187,7 +193,7 @@ Para configurar la cuenta externa **[!UICONTROL FTP]**, rellene los campos sigui
 
 * **[!UICONTROL Cifrado]**
 
-  Seleccione el tipo de cifrado para la conexión. Las opciones incluyen:
+  Select el tipo de cifrado para la conexión. Las opciones incluyen:
 
   * De forma predeterminada
   * POP3 + STARTTLS

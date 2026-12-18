@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '579'
-ht-degree: 39%
+source-wordcount: '611'
+ht-degree: 37%
 ---
 # Informes de envío push {#push-report}
 
@@ -27,6 +27,12 @@ ht-degree: 39%
 >id="acw_delivery_reporting_sending_push"
 >title="Envío de creación de informes"
 >abstract="La pestaña **Envío** dentro del informe proporciona una perspectiva detallada de las interacciones de los visitantes con los envíos y cualquier posible error que hayan encontrado."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a leer las métricas de información general de las entregas push, analizar la población objetivo e interpretar las estadísticas generales para que pueda seguir las notificaciones, los errores y las cuarentenas correctos de una entrega individual.
+
+>[!ENDSHADEBOX]
 
 El **informe de envío push** proporciona información general detallada sobre el canal push y proporciona datos específicos e información exhaustiva. Proporciona información completa sobre el rendimiento, la eficacia y los resultados de cada envío.
 
@@ -96,7 +102,7 @@ El informe **Estadísticas generales** presenta datos para las notificaciones pu
 >title="Exclusiones push"
 >abstract="El gráfico y la tabla **Exclusiones** muestran los distintos motivos que impedían que los perfiles de usuario, que se excluyeron de los perfiles de destino, recibieran el mensaje."
 
-El gráfico y la tabla **[!UICONTROL Exclusiones]** muestran los distintos motivos que impedían que los perfiles de usuario, que se excluyeron de los perfiles de destino, recibieran el mensaje. Las reglas de exclusión se detallan en la [documentación de Campaign v8 (consola)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=es#push-error-types){_blank}.
+El gráfico y la tabla **[!UICONTROL Exclusiones]** muestran los distintos motivos que impedían que los perfiles de usuario, que se excluyeron de los perfiles de destino, recibieran el mensaje. Las reglas de exclusión se detallan en la [documentación de Campaign v8 (consola)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#push-error-types){_blank}.
 
 ![Esta captura de pantalla muestra el gráfico y la tabla Exclusiones, que muestran motivos que impiden que los perfiles de usuario excluidos reciban mensajes.](assets/reporting_push_6.png){zoomable="yes"}
 

@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '382'
-ht-degree: 18%
+source-wordcount: '416'
+ht-degree: 17%
 ---
 # Selección de un público existente {#add-audience}
 
@@ -25,6 +25,12 @@ ht-degree: 18%
 >id="acw_deliveries_email_audience_select"
 >title="Selección de un público existente"
 >abstract="Examine la lista para seleccionar un público existente. Utilice el icono “Mostrar filtros” para filtrar la lista o seleccionar una carpeta específica."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a elegir una audiencia existente para una entrega, a reducir la lista con selección de carpetas y filtros y a revisar la población de destinatarios para que pueda definir quién recibe el mensaje.
+
+>[!ENDSHADEBOX]
 
 En esta sección se explica cómo seleccionar una audiencia existente al definir la población objetivo de una entrega. Al definir el objetivo principal de una entrega, también puede:
 * [Cree una audiencia única](one-time-audience.md) con el modelador de consultas.
@@ -34,9 +40,9 @@ Se puede acceder a las audiencias a las que se pueden dirigir los envíos desde 
 
 Para seleccionar un público existente para el mensaje, siga los pasos a continuación:
 
-1. En la sección **Audience** del asistente de creación de envíos, haga clic en el botón **[!UICONTROL Seleccionar audiencia]** y, a continuación, elija **[!UICONTROL Seleccionar audiencia]**.
+1. En la sección **Audience** del asistente de creación de envíos, haga clic en el botón **[!UICONTROL Audiencia de Select]** y, a continuación, elija **[!UICONTROL Audiencia de Select]**.
 
-   [Esta captura de pantalla muestra el botón **Seleccionar audiencia** en el asistente de creación de envíos.](assets/create-audience.png){zoomable="yes"}
+   [Esta captura de pantalla muestra el botón **Audiencia de Select** en el asistente de creación de envíos.](assets/create-audience.png){zoomable="yes"}
 
 1. Esta pantalla muestra todas las audiencias existentes para la carpeta actual.
 

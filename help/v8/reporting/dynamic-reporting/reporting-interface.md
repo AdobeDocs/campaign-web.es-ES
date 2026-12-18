@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '424'
+source-wordcount: '460'
 ht-degree: 4%
 ---
 # Interfaz de informes{#reporting-interface}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a usar las fichas para paneles, visualizaciones y componentes y, a continuación, aplique los controles de la barra de herramientas para administrar informes, deshacer ediciones e insertar tablas o gráficos para que pueda navegar por su espacio de trabajo con confianza.
+
+>[!ENDSHADEBOX]
 
 La barra de herramientas superior permite, por ejemplo, modificar, guardar o imprimir el informe.
 

@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '119'
-ht-degree: 6%
+source-wordcount: '158'
+ht-degree: 5%
 ---
 # URL y flujos de clics{#urls-and-click-streams}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a buscar direcciones URL en las que se hace clic con frecuencia en envíos, campañas o programas, y a usar la tabla Vínculos más visitados para comparar el total de clics con los destinatarios que hicieron clic en el contenido, de modo que pueda ver qué vínculos funcionan mejor.
+
+>[!ENDSHADEBOX]
 
 Las **URL y flujos de clics** muestran las URL en las que se hizo clic con mayor frecuencia durante una entrega o varias entregas si están vinculadas a una campaña o programa.
 

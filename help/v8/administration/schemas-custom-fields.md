@@ -9,9 +9,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '744'
+source-wordcount: '777'
 ht-degree: 12%
 ---
 # Editar campos personalizados {#fields}
@@ -21,6 +21,12 @@ ht-degree: 12%
 >title="Configuración de pantalla detallada"
 >abstract="Configure qué campos personalizados se muestran en pantallas detalladas y organícelos en secciones. Añada listas de colección para mostrar los datos relacionados en las pantallas de perfil."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/conf/schemas/schemas-collection-lists.html?lang=es" text="Añadir listas de colección"
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar la configuración y la visibilidad de los campos personalizados, obtener una vista previa del resultado y organizar los campos en subsecciones para que pueda controlar qué atributos aparecen en las pantallas de detalles.
+
+>[!ENDSHADEBOX]
 
 Los campos personalizados son atributos adicionales añadidos a los esquemas predeterminados a través de la consola de Adobe Campaign. Permiten personalizar esquemas incluyendo nuevos atributos para adaptarlos a las necesidades de la organización.
 
@@ -32,11 +38,11 @@ Para agregar campos personalizados a la lista:
 
 1. Vaya al menú **[!UICONTROL Esquemas]** y busque esquemas editables mediante los filtros.
 
-1. Seleccione el nombre del esquema en la lista para abrirlo y haga clic en el botón **[!UICONTROL Screen edition]** de la vista de detalles del esquema para acceder a la definición de pantalla.
+1. Select el nombre del esquema en la lista para abrirlo y haga clic en el botón **[!UICONTROL Edición de pantalla]** de la vista de detalles del esquema para acceder a la definición de pantalla.
 
-1. Haga clic en el icono de puntos suspensivos sobre la tabla **[!UICONTROL Lista de campos personalizados]** y elija **[!UICONTROL Seleccionar atributos]** para seleccionar uno o varios campos personalizados que se mostrarán en la interfaz.
+1. Haga clic en el icono de puntos suspensivos sobre la tabla **[!UICONTROL Lista de campos personalizados]** y elija **[!UICONTROL Atributos de Select]** para seleccionar uno o varios campos personalizados que se mostrarán en la interfaz.
    ![Pantalla de campos personalizados que muestra atributos editables](assets/schemas-custom5.png)
-1. Seleccione los campos personalizados que desee añadir y confirmar.
+1. Select muestra los campos personalizados que desea añadir y confirmar.
 
    ![Pantalla de campos personalizados que muestra atributos editables](assets/schemas-custom2.png)
 

@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '805'
-ht-degree: 23%
+source-wordcount: '842'
+ht-degree: 22%
 ---
 # Añadir ofertas a los mensajes {#offers-content}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar las ofertas para proponerlas e insertarlas en su envío, de modo que pueda presentar ofertas relevantes a los destinatarios directamente desde la interfaz de usuario web de Campaign sin cambiar a la consola del cliente.
+
+>[!ENDSHADEBOX]
 
 Puede añadir ofertas a los envíos directamente desde la interfaz de usuario de Campaign Web. Estas ofertas están disponibles en el menú de la izquierda **Ofertas**, que le permite acceder a la lista de ofertas.
 
@@ -102,7 +108,7 @@ Para insertar una oferta mediante el editor de expresiones, siga los pasos a con
 
    ![Captura de pantalla que muestra el icono de personalización usado para abrir el editor de expresiones](assets/offer-insert-perso-icon.png){zoomable="yes"}
 
-1. Seleccione el menú **[!UICONTROL Proposiciones]**. Las propuestas disponibles se muestran en la lista.
+1. Select usa el menú **[!UICONTROL Proposiciones]**. Las propuestas disponibles se muestran en la lista.
 
    >[!NOTE]
    >
@@ -114,7 +120,7 @@ Para insertar una oferta mediante el editor de expresiones, siga los pasos a con
 
    >[!NOTE]
    >
-   >El número de propuestas disponibles depende de la forma en que se configure la visualización del motor y su orden depende de la prioridad de las ofertas. Obtenga más información en la [documentación de Campaign v8 (consola de cliente)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-best-practices.html?lang=es){target="_blank"}.
+   >El número de propuestas disponibles depende de la forma en que se configure la visualización del motor y su orden depende de la prioridad de las ofertas. Obtenga más información en la [documentación de Campaign v8 (consola de cliente)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-best-practices.html){target="_blank"}.
 
 1. Guarde los cambios.
 

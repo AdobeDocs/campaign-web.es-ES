@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '504'
-ht-degree: 24%
+source-wordcount: '537'
+ht-degree: 23%
 ---
 # Creación de una entrega de correo directo {#create-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear una entrega de correo postal independiente eligiendo una plantilla, introduciendo sus propiedades y seleccionando una audiencia, de modo que esté listo para diseñar el contenido del archivo de extracción.
+
+>[!ENDSHADEBOX]
 
 Puede crear una entrega de correo postal independiente o crear una entrega de correo directo en el contexto de un flujo de trabajo de la campaña. Los pasos siguientes detallan el procedimiento para un envío de correo postal independiente (único). Si está trabajando en el contexto de un flujo de trabajo de campaña, los pasos de creación se detallan en [esta sección](../workflows/activities/channels.md#create-a-delivery-in-a-campaign-workflow).
 

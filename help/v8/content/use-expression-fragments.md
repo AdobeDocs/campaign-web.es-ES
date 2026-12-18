@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '161'
-ht-degree: 26%
+source-wordcount: '199'
+ht-degree: 21%
 ---
 # Añadir fragmentos de expresiones en el editor de expresiones {#expression}
 
@@ -25,6 +25,12 @@ ht-degree: 26%
 >id="acw_fragments_list"
 >title="Fragmentos"
 >abstract="Todos los fragmentos de expresiones creados en la zona protegida actual se muestran en esta lista. Para utilizar un fragmento, haga clic en el botón + para añadir el ID del fragmento al editor."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a seleccionar un fragmento de expresión del menú [!UICONTROL Fragmentos], insertar su ID en el contenido y ver cómo se sincronizan las ediciones en los envíos de [!UICONTROL Borrador], de modo que cada envío que utilice el fragmento se mantenga actualizado.
+
+>[!ENDSHADEBOX]
 
 <!-- pas vu dans l'UI-->
 

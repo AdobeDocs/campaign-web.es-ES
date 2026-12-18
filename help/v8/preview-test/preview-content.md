@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '363'
-ht-degree: 1%
+source-wordcount: '401'
+ht-degree: 0%
 ---
 # Vista previa del contenido del mensaje. {#preview-content}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a seleccionar perfiles, probar perfiles o insertar suscriptores en [!UICONTROL Simular contenido], revisar las vistas previas de envío personalizadas y ajustar la visualización de escritorio o móvil para los mensajes de correo electrónico para que pueda comprobar su contenido antes de enviarlo.
+
+>[!ENDSHADEBOX]
 
 Utilice la funcionalidad de simulación de contenido [!DNL Campaign] para obtener una vista previa del contenido del mensaje antes de enviarlo. Esta función le permite controlar la personalización y comprobar cómo se muestra el mensaje a los destinatarios.
 
@@ -31,7 +37,7 @@ Para obtener una vista previa del contenido del envío, siga estos pasos:
 
    ![Imagen que muestra el botón Simular contenido](assets/simulate-button.png){zoomable="yes"}
 
-1. Seleccione los perfiles que desea utilizar para obtener una vista previa del contenido. Para realizar esta acción, haga clic en el botón **[!UICONTROL Agregar perfiles de prueba]** (para correo electrónico y SMS) o en el botón **[!UICONTROL Agregar suscriptores]** (para notificaciones push).
+1. Select muestra los perfiles que se utilizarán para obtener una vista previa del contenido. Para realizar esta acción, haga clic en el botón **[!UICONTROL Agregar perfiles de prueba]** (para correo electrónico y SMS) o en el botón **[!UICONTROL Agregar suscriptores]** (para notificaciones push).
 
 1. Combine perfiles y perfiles de prueba para previsualizar el mensaje de correo electrónico o SMS.
 
@@ -45,7 +51,7 @@ Para obtener una vista previa del contenido del envío, siga estos pasos:
 
    ![Imagen que muestra filtros aplicados a perfiles de prueba](assets/simulate-test-profile-filter.png){zoomable="yes"}
 
-1. Haga clic en **[!UICONTROL Seleccionar]** para confirmar la selección.
+1. Haga clic en **[!UICONTROL Select]** para confirmar la selección.
 
    Aparecerá una vista previa del contenido de la entrega en el panel derecho de la pantalla **[!UICONTROL Simular]**. Los elementos personalizados se sustituyen por los datos del perfil seleccionado en el panel izquierdo.
 

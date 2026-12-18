@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '620'
-ht-degree: 31%
+source-wordcount: '652'
+ht-degree: 30%
 ---
 # Informes de envío de SMS {#sms-report}
 
@@ -27,6 +27,12 @@ ht-degree: 31%
 >id="acw_delivery_reporting_sending_sms"
 >title="Envío de creación de informes"
 >abstract="La pestaña **Envío** dentro del informe proporciona una perspectiva detallada de las interacciones de los visitantes con los envíos y cualquier posible error que hayan encontrado."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a leer las métricas de información general de entrega de SMS, analizar la población objetivo e interpretar las estadísticas generales para seguir los mensajes enviados, las entregas correctas, los errores y las cuarentenas de una entrega individual.
+
+>[!ENDSHADEBOX]
 
 La **descripción general de la entrega de SMS** proporciona un resumen detallado de su entrega de SMS, con información exhaustiva y datos específicos. Incluye información completa sobre el rendimiento, la eficacia y los resultados de su envío.
 
@@ -100,7 +106,7 @@ El informe **Estadísticas generales** presenta datos para los mensajes SMS envi
 >title="Exclusiones de SMS"
 >abstract="El gráfico y la tabla **Exclusiones** muestran los distintos motivos que impedían que los perfiles de usuario, que se excluyeron de los perfiles de destino, recibieran el mensaje."
 
-El gráfico y la tabla **[!UICONTROL Exclusions]** muestran los motivos que impidieron que los perfiles de usuario, que se excluyeron de los perfiles de destino, recibieran el mensaje. Las reglas de exclusión se detallan en la [documentación de Campaign v8 (consola)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=es#sms-quarantines){_blank}.
+El gráfico y la tabla **[!UICONTROL Exclusions]** muestran los motivos que impidieron que los perfiles de usuario, que se excluyeron de los perfiles de destino, recibieran el mensaje. Las reglas de exclusión se detallan en la [documentación de Campaign v8 (consola)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#sms-quarantines){_blank}.
 
 ![Descripción: la imagen muestra el gráfico y la tabla Exclusiones, que detallan los motivos por los que se excluyen los perfiles de usuario de la recepción de mensajes.](assets/reporting_sms_6.png){zoomable="yes"}
 

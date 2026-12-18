@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '278'
-ht-degree: 50%
+source-wordcount: '308'
+ht-degree: 45%
 ---
 # Diseño de un envío de SMS {#design-sms}
 
@@ -30,6 +30,12 @@ ht-degree: 50%
 >id="acw_deliveries_sms_msg"
 >title="Contenido del mensaje SMS"
 >abstract="Defina el contenido del mensaje SMS. Para componer el mensaje, haga clic en el campo **Mensaje** e introduzca el contenido. Utilice el Editor de expresiones para añadir datos personalizados y contenido dinámico. También puede personalizar el nombre del remitente. De forma predeterminada, el seguimiento está habilitado para todos los envíos de SMS, de modo que puede medir cuándo los destinatarios hacen clic en los vínculos."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a personalizar el nombre del remitente, escribir contenido de mensaje personalizado y revisar la configuración de seguimiento para que pueda simular el SMS y guardarlo listo para enviarlo.
+
+>[!ENDSHADEBOX]
 
 Para diseñar el contenido de un envío SMS, siga estos pasos:
 

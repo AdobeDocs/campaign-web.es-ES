@@ -13,10 +13,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '441'
-ht-degree: 14%
+source-wordcount: '478'
+ht-degree: 13%
 ---
 # Introducción a los perfiles {#profiles}
 
@@ -24,6 +24,12 @@ ht-degree: 14%
 >id="acw_recipients_list"
 >title="Perfiles"
 >abstract="Un perfil es un registro que está destinado a recibir mensajes enviados por Adobe Campaign. En esta lista, puede ver los detalles de los perfiles en función de sus permisos. Utilice las opciones de filtrado para examinar esta lista. Puede editar y actualizar un pequeño conjunto de atributos de los perfiles."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar perfiles para la creación y personalización de audiencias y abra la lista de perfiles para filtrar registros y revisar detalles para que pueda supervisar y administrar los datos a los que tiene permiso de acceso.
+
+>[!ENDSHADEBOX]
 
 ## ¿Qué es un perfil? {#what}
 
@@ -55,4 +61,4 @@ Para eliminar un perfil, seleccione la opción correspondiente en el menú **[!U
 
 Obtenga información sobre cómo acceder, administrar y explorar perfiles mediante la interfaz de usuario web de Campaign.
 
->[!VIDEO](https://video.tv.adobe.com/v/3448367?captions=spa&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3427293?quality=12)

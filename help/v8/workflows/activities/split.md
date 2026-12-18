@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1076'
-ht-degree: 74%
+source-wordcount: '1111'
+ht-degree: 71%
 ---
 # División {#split}
 
@@ -22,6 +22,12 @@ ht-degree: 74%
 >id="acw_orchestration_split"
 >title="Actividad de división"
 >abstract="La actividad **División** permite segmentar las poblaciones entrantes en varios subconjuntos en función de diferentes criterios de selección, como las reglas de filtrado o el tamaño de la población."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a segmentar las poblaciones de flujo de trabajo entrantes en subconjuntos con reglas de filtrado o límites de tamaño, configurar transiciones de salida y, opcionalmente, generar un complemento para los registros restantes para que se administre cada perfil.
+
+>[!ENDSHADEBOX]
 
 La actividad **Split** es una actividad **Targeting** que segmenta las poblaciones entrantes en varios subconjuntos según diferentes criterios de selección, como reglas de filtrado o tamaño de población.
 

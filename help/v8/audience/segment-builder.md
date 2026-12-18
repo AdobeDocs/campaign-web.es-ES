@@ -3,12 +3,18 @@ audience: end-user
 title: Creación de una audiencia con el generador de reglas de Campaign
 description: Aprenda a trabajar con el generador de reglas
 exl-id: 167ad4ce-3760-413c-9949-9649245766e3
-source-git-commit: 8de6db4dc4aa20cfb72a9e9c997f4348fccb2c39
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '624'
-ht-degree: 24%
+source-wordcount: '658'
+ht-degree: 23%
 ---
 # Trabajar con el generador de reglas {#segment-builder}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar el panel de propiedades de la paleta, el lienzo y el generador de reglas para filtrar los datos de la base de datos y crear una audiencia, de modo que pueda definir la población objetivo de su envío.
+
+>[!ENDSHADEBOX]
 
 El generador de reglas permite definir la población objetivo de la entrega filtrando los datos contenidos en la base de datos. Utilícelo para crear una audiencia a partir de un flujo de trabajo con una actividad **[!UICONTROL Generar audiencia]** o directamente al crear una entrega para crear una audiencia única.
 
@@ -47,7 +53,7 @@ A la derecha, el panel **Propiedades de regla** le permite realizar las acciones
 * **Vista de código**: muestra una versión basada en código de la audiencia en SQL.
 * **Mostrar atributos avanzados**: Marque esta opción para ver la lista completa de atributos en la paleta izquierda, incluidos nodos, agrupaciones, vínculos 1-1 y vínculos 1-N.
 * **Calcular**: actualiza y muestra el número de perfiles objetivo por la consulta.
-* **Seleccione o guarde el filtro**: use un filtro predefinido para filtrar la consulta o guárdela como un nuevo filtro para reutilizarla en el futuro. [Aprenda a trabajar con filtros predefinidos](../get-started/predefined-filters.md).
+* **Select o guardar filtro**: use un filtro predefinido para filtrar la consulta o guárdela como un nuevo filtro para reutilizarla en el futuro. [Aprenda a trabajar con filtros predefinidos](../get-started/predefined-filters.md).
 
   >[!IMPORTANT]
   >

@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1038'
-ht-degree: 24%
+source-wordcount: '1078'
+ht-degree: 23%
 ---
 # Crear fragmentos de contenido {#fragments}
 
@@ -25,6 +25,12 @@ ht-degree: 24%
 >id="acw_fragments_create"
 >title="Defina sus propios fragmentos de contenido"
 >abstract="Defina las propiedades de los fragmentos y el tipo de fragmento que desea crear. A continuación, puede utilizar el diseñador de correo electrónico o el editor de expresiones para configurar el contenido del fragmento."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear fragmentos de contenido desde el menú dedicado, guardar partes del contenido del correo electrónico como fragmentos visuales y editarlas, eliminarlas, archivarlas o duplicarlas, de modo que un fragmento guardado esté disponible en cualquier entrega o plantilla de contenido.
+
+>[!ENDSHADEBOX]
 
 <!-- pas vu dans l'UI-->
 
@@ -96,11 +102,11 @@ Cualquier contenido del correo electrónico se puede guardar como un fragmento v
 
 1. En [Email Designer](../email/get-started-email-designer.md), haga clic en el botón **Más** en la parte superior derecha de la pantalla.
 
-1. Seleccione **[!UICONTROL Guardar como fragmento]** en el menú desplegable.
+1. Select **[!UICONTROL Guardar como fragmento]** del menú desplegable.
 
    ![Guardar como opción de fragmento en el correo electrónico Designer](assets/fragment-save-as.png)
 
-1. Se muestra la pantalla **[!UICONTROL Guardar como fragmento]**. Seleccione los elementos que desea incluir en el fragmento, incluidos los campos de personalización y el contenido dinámico.
+1. Se muestra la pantalla **[!UICONTROL Guardar como fragmento]**. Select selecciona los elementos que desea incluir en el fragmento, incluidos los campos de personalización y el contenido dinámico.
 
    >[!CAUTION]
    >
@@ -148,7 +154,7 @@ Para eliminar un fragmento de contenido, siga estos pasos:
 
 >[!CAUTION]
 >
->Al eliminar un fragmento, se actualizan los envíos y las plantillas que lo utilizan. El fragmento se eliminará del contenido, pero se seguirá haciendo referencia a él. Para mantener el contenido del fragmento en esas entregas y plantillas, interrumpa la herencia antes de eliminar el fragmento [&#x200B; tal como se detalla en esta sección &#x200B;](use-visual-fragments.md#break-inheritance).
+>Al eliminar un fragmento, se actualizan los envíos y las plantillas que lo utilizan. El fragmento se eliminará del contenido, pero se seguirá haciendo referencia a él. Para mantener el contenido del fragmento en esas entregas y plantillas, interrumpa la herencia antes de eliminar el fragmento [ tal como se detalla en esta sección ](use-visual-fragments.md#break-inheritance).
 
 ### Archivar un fragmento de contenido {#archive}
 
