@@ -7,10 +7,10 @@ TQID: https://experienceleague.adobe.com/6CerJ1hOBDDc3gAN-AQFuxkiBpbcxH-2YLPAXaB
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
-source-git-commit: 1c4cdd5164d0cf572e9b88881bbe240b06308866
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '528'
-ht-degree: 50%
+source-wordcount: '566'
+ht-degree: 46%
 ---
 # Generar público destinatario {#build-audience}
 
@@ -18,6 +18,12 @@ ht-degree: 50%
 >id="acw_orchestration_build_audience"
 >title="Actividad Crear público"
 >abstract="La actividad **Generar público** le permite definir la actividad que entrará en el flujo de trabajo. Al enviar mensajes en el contexto de un flujo de trabajo, el público del mensaje no se define en la actividad del canal, sino en la actividad **Generar publico**."
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a definir la población que entra en el flujo de trabajo con la audiencia de compilación, elija una audiencia existente o una selección basada en consultas y revise ejemplos que combinen audiencias con envíos de canal para llegar a los perfiles adecuados.
+
+>[!ENDSHADEBOX]
 
 La actividad **Generar público destinatario** es una actividad de **Segmentación**. Esta actividad le permite definir el público destinatario que entrará en el flujo de trabajo. Al enviar mensajes en el contexto de un flujo de trabajo, el público del mensaje no se define en la actividad del canal, sino en la actividad **Generar publico**.
 
