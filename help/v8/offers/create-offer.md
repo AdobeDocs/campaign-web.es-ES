@@ -73,13 +73,13 @@ Esta sección le permite controlar cuándo y a quién se puede presentar la ofer
   >
   >Se tienen en cuenta las intersecciones del periodo de elegibilidad con la categoría principal: incluso si el propio calendario de la oferta es más amplio, la oferta solo se presenta mientras que su categoría principal también es elegible.
 
-* **[!UICONTROL Filtros en el destino]** — Haga clic en **[!UICONTROL Crear filtro]** para abrir el generador de reglas y restringir la oferta a una audiencia específica. Deje el filtro vacío para que la oferta sea apta para toda la audiencia del entorno. Para reutilizar un **filtro predefinido** declarado a nivel de plataforma, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-predefined-filters.html){target="_blank"}. Los filtros predefinidos se crean desde la consola del cliente.
+* **[!UICONTROL Filtros en el destino]** — Haga clic en **[!UICONTROL Crear filtro]** para abrir el generador de reglas y restringir la oferta a una audiencia específica. Deje el filtro vacío para que la oferta sea apta para toda la audiencia del entorno. Para reutilizar un **filtro predefinido** declarado a nivel de plataforma, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-predefined-filters.html?lang=es){target="_blank"}. Los filtros predefinidos se crean desde la consola del cliente.
 
 * **[!UICONTROL Administración de la ponderación de la oferta]** — Haga clic en **[!UICONTROL Mostrar ponderación de la oferta]** y luego en **[!UICONTROL Agregar ponderación]** para influir en la prioridad de la oferta cuando varias ofertas sean elegibles al mismo tiempo. Cada ponderación tiene una fecha de inicio, una fecha de finalización y un filtro opcional.
 
 >[!NOTE]
 >
->El motor de oferta clasifica las ofertas aptas por peso descendente y devuelve primero las propuestas con peso más alto. La lógica de selección (denominada **arbitraje**) también tiene en cuenta las reglas de elegibilidad y las ponderaciones configuradas en la categoría principal y en el entorno. Obtenga más información acerca del principio de arbitraje en la [Documentación de Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-best-practices.html){target="_blank"}.
+>El motor de oferta clasifica las ofertas aptas por peso descendente y devuelve primero las propuestas con peso más alto. La lógica de selección (denominada **arbitraje**) también tiene en cuenta las reglas de elegibilidad y las ponderaciones configuradas en la categoría principal y en el entorno. Obtenga más información acerca del principio de arbitraje en la [Documentación de Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-best-practices.html?lang=es){target="_blank"}.
 
 ### Definición del contenido {#content}
 
@@ -149,5 +149,5 @@ Una vez que una oferta está activa, la modificación de cualquier configuració
 
 Cuando la oferta está activa, se puede seleccionar desde cualquier entrega orientado al espacio de oferta coincidente. Aprenda a configurar ofertas en una entrega de [Agregar ofertas a sus mensajes](../msg/offers.md).
 
-Para obtener la integración de la entrega saliente completa, incluido cómo se crea la llamada al motor y cómo se aplica el seguimiento a los vínculos de oferta, consulte las [ofertas de documentación de Campaign v8 en las entregas salientes](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-send-offers.html){target="_blank"}.
+Para obtener la integración de la entrega saliente completa, incluido cómo se crea la llamada al motor y cómo se aplica el seguimiento a los vínculos de oferta, consulte las [ofertas de documentación de Campaign v8 en las entregas salientes](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-send-offers.html?lang=es){target="_blank"}.
 
